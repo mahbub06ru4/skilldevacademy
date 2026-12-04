@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /pages/cart.html
+Disallow: /pages/checkout.html
+Disallow: /pages/favourites.html
+
+Sitemap: https://skilldevacademy.khoozo.com/sitemap.xml
