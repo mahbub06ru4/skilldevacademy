@@ -10,6 +10,7 @@ export const BADGES = [
   { i: 'award', k: 'ILO', t: L('সাবেক মাস্টার ট্রেইনার, ILO', 'Former Master Trainer, ILO') },
   { i: 'users', k: 'LICT', t: L('সাবেক ট্রেইনার, LICT প্রজেক্ট', 'Former Trainer, LICT Project') },
   { i: 'smartphone', k: 'BCC', t: L('BCC, ICT মন্ত্রণালয় — মোবাইল গেম ও অ্যাপ প্রজেক্ট', 'BCC, Ministry of ICT — Mobile Game & App Project') },
+  { i: 'plane', k: 'GDS', t: L('সার্টিফায়েড কনসালটেন্ট — ভিসা প্রসেস ও এয়ার টিকেটিং', 'Certified Consultant — Visa Process & Air Ticketing') },
   { i: 'globe', k: 'INTL', t: L('USA · China · Australia · UAE অভিজ্ঞতা', 'USA · China · Australia · UAE experience') },
 ];
 
@@ -197,12 +198,16 @@ export const FOUNDER = {
   pro: [
     L('প্রফেশনাল সফটওয়্যার ইঞ্জিনিয়ার', 'Professional Software Engineer'),
     L('USA, China, Australia ও UAE-সংশ্লিষ্ট আন্তর্জাতিক পেশাগত অভিজ্ঞতা', 'International professional experience involving USA, China, Australia, and UAE'),
+    L('সার্টিফায়েড কনসালটেন্ট — ভিসা প্রসেস', 'Certified Consultant — Visa Process'),
+    L('সার্টিফায়েড কনসালটেন্ট — এয়ার টিকেটিং (Sabre, Amadeus, Galileo)', 'Certified Consultant — Air Ticketing (Sabre, Amadeus, Galileo)'),
   ],
   skillsTitle: L('দক্ষতা ও বিশেষত্ব', 'Skills and expertise'),
   skills: [
     { i: 'code', t: L('সফটওয়্যার ইঞ্জিনিয়ারিং', 'Software engineering') },
     { i: 'users', t: L('টেকনিক্যাল ট্রেনিং ও স্কিল ডেভেলপমেন্ট', 'Technical training and skill development') },
     { i: 'smartphone', t: L('মোবাইল গেম ও অ্যাপ স্কিল ট্রেনিং', 'Mobile game and app skill training') },
+    { i: 'plane', t: L('ভিসা প্রসেস কনসালটেন্সি', 'Visa process consultancy') },
+    { i: 'file', t: L('এয়ার টিকেটিং — Sabre, Amadeus ও Galileo GDS', 'Air ticketing — Sabre, Amadeus and Galileo GDS') },
     { i: 'layers', t: L('ইলেকট্রিক্যাল ও ইলেকট্রনিক ইঞ্জিনিয়ারিং ব্যাকগ্রাউন্ড', 'Electrical and electronic engineering background') },
   ],
   skillsNote: L('এই তালিকা উপরের প্রদত্ত অভিজ্ঞতা থেকে সংক্ষেপে সাজানো।', 'This list is summarised from the experience supplied above.'),
@@ -214,6 +219,7 @@ export const FOUNDER = {
     { t: L('বিশ্ববিদ্যালয়', 'University'), d: L('ইউনিভার্সিটি অব রাজশাহী থেকে EEE-তে BSc ও MSc।', 'BSc and MSc in EEE from the University of Rajshahi.') },
     { t: L('প্রযুক্তি প্রশিক্ষণ', 'Technology training'), d: L('IAC, BUET; ILO-তে মাস্টার ট্রেইনার; LICT প্রজেক্টে ট্রেইনার; BCC-র মোবাইল গেম ও অ্যাপ্লিকেশন প্রজেক্টে স্কিল ডেভেলপমেন্ট; eShikhon-এ গেস্ট ট্রেইনার।', 'IAC, BUET; Master Trainer at ILO; Trainer at LICT Project; skill development for the BCC Mobile Game and Application Project; Guest Trainer at eShikhon.') },
     { t: L('প্রফেশনাল সফটওয়্যার ইঞ্জিনিয়ার', 'Professional software engineer'), d: L('USA, China, Australia ও UAE-সংশ্লিষ্ট আন্তর্জাতিক অভিজ্ঞতা।', 'International experience involving USA, China, Australia and UAE.') },
+    { t: L('ভিসা প্রসেস ও এয়ার টিকেটিং', 'Visa process & air ticketing'), d: L('ভিসা প্রসেস এবং এয়ার টিকেটিং (Sabre, Amadeus, Galileo)-এ সার্টিফায়েড কনসালটেন্ট।', 'Certified Consultant in Visa Process and Air Ticketing (Sabre, Amadeus, Galileo).') },
     { t: L('SkillDev Academy', 'SkillDev Academy'), d: L('স্কিল ট্রেনিং একাডেমির ফাউন্ডার ও লিড ট্রেইনার।', 'Founder and Lead Trainer of the academy.') },
   ],
   cta: L('ফাউন্ডারের সাথে কথা বলুন', 'Talk to the founder'),
