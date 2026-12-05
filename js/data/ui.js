@@ -2,6 +2,9 @@
 export const UI = {
   bn: {
     skip: 'মূল কন্টেন্টে যান',
+    sim_try: 'অ্যাবাকাস সিমুলেটর চালান',
+    sim_promo_title: 'অ্যাবাকাস সিমুলেটর',
+    sim_promo_text: 'বিনামূল্যে অনলাইনে সোরোবান অ্যাবাকাস চালিয়ে দেখুন — বিড সরান, সংখ্যা পড়ুন, যোগ-বিয়োগ অনুশীলন করুন।',
     nav_home: 'হোম',
     nav_about: 'আমাদের সম্পর্কে',
     nav_courses: 'কোর্সসমূহ',
@@ -179,6 +182,8 @@ export const UI = {
     office_address: 'অফিসের ঠিকানা',
     announce: 'নতুনদের জন্য ফ্রি ইন্ট্রোডাক্টরি ক্লাস — এখনই বুক করুন',
     announce_cta: 'ফ্রি ক্লাস বুক করুন',
+    hotline: 'হটলাইন',
+    whatsapp_available: 'WhatsApp আছে',
     placeholder: 'নমুনা',
     send: 'পাঠান',
     notFoundTitle: 'পেজটি পাওয়া যায়নি',
@@ -187,6 +192,9 @@ export const UI = {
 
   en: {
     skip: 'Skip to main content',
+    sim_try: 'Try Abacus Simulator',
+    sim_promo_title: 'Abacus Simulator',
+    sim_promo_text: 'Try a Soroban abacus online for free — move the beads, read numbers and practise addition and subtraction.',
     nav_home: 'Home',
     nav_about: 'About',
     nav_courses: 'Courses',
@@ -355,6 +363,8 @@ export const UI = {
     office_address: 'Office address',
     announce: 'Free introductory classes for new learners — book yours now',
     announce_cta: 'Book a Free Class',
+    hotline: 'Hotline',
+    whatsapp_available: 'WhatsApp available',
     placeholder: 'Sample',
     send: 'Send',
     notFoundTitle: 'Page not found',

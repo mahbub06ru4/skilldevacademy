@@ -130,6 +130,7 @@ const SCENES = {
   phonics,
   chinese: () => language('汉', '你好', B),
   korean: () => language('한', '안녕', O),
+  'korean-eps': () => language('한', 'EPS', B),
   japanese: () => language('あ', 'こんにちは', N),
   visa,
   ticketing,

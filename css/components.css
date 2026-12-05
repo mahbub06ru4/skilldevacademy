@@ -220,6 +220,36 @@ html[lang='bn'] .eyebrow {
 .announce a:hover {
   color: #fff;
 }
+/* hotline: sits beside the free-class message; wraps below it on small screens */
+.announce__row .announce__hotline {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 8px;
+  padding-inline-start: 14px;
+  border-inline-start: 1px solid rgba(255, 255, 255, 0.25);
+  font-weight: 600;
+}
+.announce__hotline > a {
+  color: #fff;
+  font-weight: 700;
+}
+.announce__hotline > a:hover,
+.announce__hotline > a:focus-visible {
+  color: var(--orange);
+}
+.announce__hotline .announce__wa {
+  color: #6ee7a8;
+  font-weight: 600;
+}
+.announce__hotline .announce__wa svg {
+  color: currentColor;
+}
+@media (max-width: 760px) {
+  .announce__row .announce__hotline {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+}
 @media (max-width: 560px) {
   .announce__row span {
     font-size: 0.82rem;

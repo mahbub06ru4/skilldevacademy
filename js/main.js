@@ -12,6 +12,7 @@ import { renderFooter } from './components/footer.js';
 import { initDrawer } from './components/cart-drawer.js';
 import { initAccordions } from './components/faq.js';
 import { initActions, syncButtons } from './actions.js';
+import { waLink } from './core/whatsapp.js';
 
 const LOADERS = {
   home: () => import('./pages/home.js'),
@@ -20,6 +21,7 @@ const LOADERS = {
   courses: () => import('./pages/courses.js'),
   course: () => import('./pages/course.js'),
   'free-class': () => import('./pages/free-class.js'),
+  'abacus-simulator': () => import('./pages/abacus-simulator.js'),
   cart: () => import('./pages/cart.js'),
   favourites: () => import('./pages/favourites.js'),
   checkout: () => import('./pages/checkout.js'),
@@ -167,7 +169,10 @@ function announceBar() {
   if (!host) return;
   const draw = () => {
     host.innerHTML = `<div class="container announce__row"><span>${icon('sparkles', 16)} ${t('announce')}</span>
-      <a href="${document.body.dataset.root ?? ''}pages/free-class.html">${t('announce_cta')} ${icon('arrow-right', 14)}</a></div>`;
+      <a href="${document.body.dataset.root ?? ''}pages/free-class.html">${t('announce_cta')} ${icon('arrow-right', 14)}</a>
+      <span class="announce__hotline">${icon('phone', 16)} ${t('hotline')}:
+        <a href="tel:+${SITE.whatsappNumber}" dir="ltr">${SITE.whatsappDisplay}</a>
+        <a class="announce__wa" href="${waLink()}" target="_blank" rel="noopener noreferrer">${icon('whatsapp', 16)} (${t('whatsapp_available')})</a></span></div>`;
   };
   draw();
   window.addEventListener('langchange', draw);

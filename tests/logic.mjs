@@ -12,13 +12,15 @@ const { waLink } = await import('../js/core/whatsapp.js');
 const { UI } = await import('../js/data/ui.js');
 const { SITE } = await import('../js/config.js');
 const { CATEGORIES } = await import('../js/data/categories.js');
+const { BENEFITS } = await import('../js/data/benefits.js');
+const { studentBenefits } = await import('../js/components/student-benefits.js');
 
 let n = 0;
 const test = (name, fn) => { try { fn(); n++; console.log(' ok  ' + name); } catch (e) { console.log('FAIL ' + name + '\n      ' + e.message); process.exitCode = 1; } };
 const get = (id) => COURSES.find((c) => c.id === id);
 
-test('exactly the 9 specified courses exist', () => {
-  assert.deepEqual(COURSES.map((c) => c.id), ['abacus', 'phonics', 'chinese', 'korean', 'japanese', 'visa', 'ticketing', 'school-programming', 'software']);
+test('exactly the specified courses exist', () => {
+  assert.deepEqual(COURSES.map((c) => c.id), ['abacus', 'phonics', 'chinese', 'korean', 'japanese', 'korean-eps', 'visa', 'ticketing', 'school-programming', 'software']);
 });
 test('fees match the specification', () => {
   assert.equal(get('abacus').price.amount, 1000);
@@ -34,6 +36,22 @@ test('fees match the specification', () => {
   assert.ok(get('software').variants.every((v) => v.amount === 10000 && v.from));
   assert.equal(get('phonics').price, undefined);
   assert.equal(unitPrice(get('phonics')), null);
+});
+test('Korean EPS-TOPIK course: fees, curriculum, disclaimer, no invented duration or guarantees', () => {
+  const c = get('korean-eps');
+  assert.equal(c.title.en, 'Korean Language & EPS-TOPIK Preparation (EPS-KLT)');
+  assert.equal(c.variants.find((v) => v.id === 'online').amount, 10000);
+  assert.equal(c.variants.find((v) => v.id === 'offline').amount, 30000);
+  assert.equal(c.curriculum.length, 9);
+  const topics = ['Hangul', 'Vocabulary', 'Grammar', 'Daily Conversation', 'Workplace Korean', 'Reading', 'Listening', 'Work Culture', 'Mock Tests'];
+  topics.forEach((tp, i) => assert.ok(c.curriculum[i].t.en.includes(tp), tp));
+  assert.equal(c.duration.en, 'Contact for details', 'duration must not be invented');
+  assert.equal(c.freeClass, false);
+  const en = JSON.stringify(c.notes.concat(c.faqs.map((f) => f.a))).toLowerCase();
+  assert.ok(en.includes('does not guarantee employment or a visa'));
+  assert.ok(en.includes('final selection depends on the official eps recruitment process'));
+  assert.ok(c.journey.steps.length >= 4 && c.intro.paras.length >= 3 && c.cta);
+  assert.equal(get('korean').price.amount, 5000, 'basic Korean course is unchanged');
 });
 test('abacus has 8 levels x 3 months', () => {
   const blob = JSON.stringify(get('abacus'));
@@ -134,6 +152,25 @@ test('every course has bilingual title/summary and a mega-menu entry resolves', 
 test('no unsafe marketing guarantees in course data', () => {
   const blob = JSON.stringify(COURSES).toLowerCase();
   for (const bad of ['guaranteed job', '100% visa', 'visa guarantee', 'job guarantee', 'guaranteed visa', 'certified by government']) assert.ok(!blob.includes(bad), bad);
+});
+
+test('student benefits: both in-house apps, FREE label, private access, no public links', () => {
+  const names = BENEFITS.apps.map((a) => a.name.en);
+  assert.deepEqual(names, ['Special Brain Development Games', 'IELTS & Spoken English App']);
+  assert.equal(BENEFITS.free.en, 'FREE for Enrolled Students');
+  for (const compact of [false, true]) {
+    const html = studentBenefits({ compact });
+    assert.match(html, /FREE for Enrolled Students|এনরোল্ড শিক্ষার্থীদের জন্য ফ্রি/);
+    assert.match(html, /app-card/);
+    assert.equal((html.match(/app-card__free/g) ?? []).length, 2);
+    assert.doesNotMatch(html, /\.apk|play\.google|apps\.apple|download=|https?:\/\//i, 'no APK / store / external links');
+    assert.equal(/<a /.test(html), !compact, 'only the full version has a (internal) call-to-action link');
+  }
+  const copy = JSON.stringify(BENEFITS);
+  for (const lang of ['en', 'bn']) assert.ok(copy.includes('"' + lang + '"'));
+  assert.match(BENEFITS.access.map((a) => a.t.en).join(' '), /privately by the Academy after enrollment/);
+  assert.match(BENEFITS.access.map((a) => a.t.en).join(' '), /not open to the public/);
+  assert.doesNotMatch(copy, /google play|play store|apk|app store/i);
 });
 
 console.log(`\n${n} checks passed${process.exitCode ? ' (with failures above)' : ''}`);

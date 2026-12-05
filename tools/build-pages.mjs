@@ -21,6 +21,7 @@ const PAGES = [
   { file: 'pages/founder.html', page: 'founder', title: 'ফাউন্ডার প্রোফাইল — মাহবুব মাহি', desc: 'মাহবুব মাহি — প্রফেশনাল সফটওয়্যার ইঞ্জিনিয়ার, ট্রেইনার ও SkillDev Academy-র ফাউন্ডার।', priority: '0.7' },
   { file: 'pages/courses.html', page: 'courses', title: 'সব কোর্স', desc: 'অ্যাবাকাস, ফনিক্স, ভাষা, ভিসা প্রসেস, এয়ার টিকেটিং, স্কুল প্রোগ্রামিং ও সফটওয়্যার ডেভেলপমেন্ট — সব কোর্স।', priority: '0.9' },
   { file: 'pages/course.html', page: 'course', title: 'কোর্সের বিস্তারিত', desc: 'SkillDev Academy কোর্সের বিস্তারিত — কারিকুলাম, ফি, সময়কাল ও ভর্তির তথ্য।', priority: '0.8', noSitemap: true },
+  { file: 'pages/abacus-simulator.html', page: 'abacus-simulator', title: 'অ্যাবাকাস সিমুলেটর', desc: 'বিনামূল্যে ইন্টারেক্টিভ সোরোবান অ্যাবাকাস সিমুলেটর: গাইডেড শেখা, সংখ্যা চেনা, যোগ-বিয়োগ অনুশীলন, র‍্যান্ডম প্রশ্ন ও স্কোর।', priority: '0.8', extraCss: ['css/abacus.css'] },
   { file: 'pages/free-class.html', page: 'free-class', title: 'ফ্রি ইন্ট্রোডাক্টরি ক্লাস', desc: 'নির্বাচিত কোর্সে ফ্রি ইন্ট্রোডাক্টরি ক্লাস বুক করুন — ফর্ম পূরণ করে বা WhatsApp-এ যোগাযোগ করে।', priority: '0.8' },
   { file: 'pages/cart.html', page: 'cart', title: 'আপনার কার্ট', desc: 'নির্বাচিত কোর্সগুলো দেখুন ও চেকআউটে যান।', priority: '0.3', noindex: true },
   { file: 'pages/favourites.html', page: 'favourites', title: 'প্রিয় কোর্সসমূহ', desc: 'আপনার সংরক্ষিত প্রিয় কোর্সের তালিকা।', priority: '0.3', noindex: true },
@@ -73,7 +74,7 @@ ${canonical ? `<meta property="og:url" content="${canonical}">\n` : ''}<meta pro
 <link rel="stylesheet" href="${r}css/base.css">
 <link rel="stylesheet" href="${r}css/components.css">
 <link rel="stylesheet" href="${r}css/pages.css">
-<noscript><style>body{opacity:1}</style></noscript>
+${(p.extraCss ?? []).map((f) => `<link rel="stylesheet" href="${r}${f}">\n`).join('')}<noscript><style>body{opacity:1}</style></noscript>
 <script>document.addEventListener('DOMContentLoaded',function(){setTimeout(function(){document.body.classList.add('is-ready')},2500)})</script>
 <script type="module" src="${r}js/main.js"></script>
 </head>

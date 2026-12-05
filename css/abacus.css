@@ -1,0 +1,442 @@
+/* Abacus Simulator — loaded only by pages/abacus-simulator.html. Uses the site's design tokens; flat colours, no gradients. */
+
+/* ---------- layout ---------- */
+.sim {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(300px, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.sim-board,
+.sim-panel {
+  min-width: 0;
+  padding: 1.25rem;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-sm);
+}
+.sim-panel {
+  padding: 1.5rem;
+}
+@media (max-width: 900px) {
+  .sim {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* instructions / question first, board right below */
+  .sim-panel {
+    order: -1;
+  }
+  .sim-board {
+    padding: 0.9rem;
+  }
+}
+
+/* ---------- tabs ---------- */
+.sim-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.sim-tab {
+  padding: 0.6rem 1.25rem;
+  background: #fff;
+  border: 2px solid var(--border-strong);
+  border-radius: 999px;
+  color: var(--navy);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+.sim-tab:hover {
+  border-color: var(--blue);
+}
+.sim-tab[aria-selected='true'] {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+
+/* ---------- toolbar ---------- */
+.sim-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.sim-toolbar__field {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--navy);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+.sim-toolbar__field .select {
+  width: auto;
+  min-width: 4.5rem;
+}
+.sim-toolbar .btn {
+  margin-inline-start: auto;
+}
+.sim-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.35rem 0.2rem;
+  background: none;
+  border: 0;
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+.sim-switch i {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  background: var(--border-strong);
+  border-radius: 999px;
+  transition: background-color 0.2s;
+}
+.sim-switch i::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.2s var(--ease);
+}
+.sim-switch[aria-checked='true'] i {
+  background: var(--blue);
+}
+.sim-switch[aria-checked='true'] i::after {
+  transform: translateX(18px);
+}
+
+/* ---------- value readout ---------- */
+.sim-readout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.75rem;
+  padding: 0.6rem 1rem;
+  background: var(--blue-50);
+  border: 1px solid var(--blue-100);
+  border-radius: var(--r-md);
+}
+.sim-readout__label {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.sim-readout__value {
+  color: var(--navy);
+  font-family: var(--font-head-en);
+  font-size: clamp(1.7rem, 4.5vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- the abacus (SVG) ---------- */
+.sim-scroll {
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+.sim-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.sim-frame {
+  fill: #fff;
+  stroke: var(--navy);
+  stroke-width: 10;
+}
+.sim-bar {
+  fill: var(--navy-700);
+}
+.sim-bar__dot {
+  fill: #fff;
+}
+.sim-rod {
+  fill: #98a2b3;
+}
+.rod-group {
+  outline: none;
+}
+.rod-focus {
+  fill: transparent;
+  stroke: transparent;
+  stroke-width: 2;
+}
+.rod-group:focus-visible .rod-focus {
+  fill: rgba(21, 94, 239, 0.07);
+  stroke: var(--blue);
+}
+.bead {
+  cursor: grab;
+  touch-action: none; /* dragging a bead must not scroll the page */
+  transition: transform 0.24s var(--ease);
+}
+.bead.is-grab {
+  cursor: grabbing;
+}
+.bead__body {
+  stroke-width: 2;
+  transition: stroke 0.2s, stroke-width 0.2s;
+}
+/* same colour logic as the site's course illustration: upper (5) beads blue, lower (1) beads orange */
+.bead--upper .bead__body {
+  fill: var(--blue);
+  stroke: var(--blue-700);
+}
+.bead--lower .bead__body {
+  fill: var(--orange);
+  stroke: var(--orange-700);
+}
+.bead.is-on .bead__body {
+  stroke: var(--navy);
+  stroke-width: 2.6;
+}
+.bead__shine {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  opacity: 0.5;
+  pointer-events: none;
+}
+.sim-digit {
+  fill: var(--navy);
+  font-family: var(--font-head-en);
+  font-size: 22px;
+  font-weight: 700;
+}
+.sim-place {
+  fill: var(--muted);
+  font-family: var(--font-en);
+  font-size: 12px;
+  font-weight: 600;
+}
+.sim-place.is-ones {
+  fill: var(--orange-700);
+}
+@media (prefers-reduced-motion: reduce) {
+  .bead,
+  .sim-switch i::after {
+    transition: none;
+  }
+}
+
+.sim-hint,
+.sim-places {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.9rem;
+  align-items: center;
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.sim-hint svg {
+  flex: none;
+}
+.sim-places span b {
+  color: var(--orange-700);
+}
+
+/* ---------- panel ---------- */
+.sim-panel__title {
+  margin: 0.7rem 0 0.5rem;
+  color: var(--navy);
+  font-size: 1.3rem;
+}
+.sim-panel p {
+  margin-bottom: 0.8rem;
+}
+.sim-goal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.6rem;
+  margin: 1rem 0;
+  padding: 0.8rem 1rem;
+  background: var(--orange-50);
+  border: 1px solid #fed7aa;
+  border-radius: var(--r-md);
+  color: var(--navy);
+}
+.sim-goal svg {
+  flex: none;
+  color: var(--orange-700);
+}
+.sim-feedback {
+  margin-top: 0.8rem;
+  padding: 0.7rem 1rem;
+  border-radius: var(--r-md);
+  font-weight: 600;
+}
+.sim-feedback:empty {
+  display: none;
+}
+.sim-feedback--ok {
+  background: var(--success-50);
+  color: var(--success);
+}
+.sim-feedback--bad {
+  background: var(--danger-50);
+  color: var(--danger);
+}
+.sim-feedback--info {
+  background: var(--blue-50);
+  color: var(--blue-700);
+}
+.sim-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+.sim-actions .btn {
+  flex: 1 1 auto;
+}
+.sim-actions .btn[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+.sim-dots {
+  display: flex;
+  gap: 6px;
+  margin-top: 1.25rem;
+}
+.sim-dots li {
+  width: 10px;
+  height: 10px;
+  background: var(--border);
+  border-radius: 999px;
+  transition: width 0.25s var(--ease), background-color 0.2s;
+}
+.sim-dots li.is-done {
+  background: var(--blue-100);
+}
+.sim-dots li.is-now {
+  width: 28px;
+  background: var(--blue);
+}
+
+/* practice */
+.sim-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+.sim-controls label span {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.sim-controls .select {
+  width: 100%;
+}
+.sim-check {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  margin: 0.9rem 0;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.sim-check input {
+  margin-top: 0.2rem;
+  accent-color: var(--blue);
+}
+.sim-q {
+  margin: 0.5rem 0;
+  padding: 1.1rem;
+  background: var(--blue-50);
+  border: 1px solid var(--blue-100);
+  border-radius: var(--r-lg);
+  text-align: center;
+}
+.sim-q .sim-q__label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.sim-q .sim-q__big {
+  margin: 0.25rem 0 0;
+  color: var(--navy);
+  font-family: var(--font-head-en);
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.sim-score {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+.sim-score small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.sim-score strong {
+  color: var(--navy);
+  font-family: var(--font-head-en);
+  font-size: 1.5rem;
+}
+.sim-score .btn {
+  margin-inline-start: auto;
+}
+
+/* free play */
+.sim-free__row {
+  display: flex;
+  gap: 0.6rem;
+}
+.sim-free__row .input {
+  flex: 1;
+  min-width: 0;
+}
+.sim-free .field__label {
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+/* how-to + CTA */
+.sim-how {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.2rem;
+}
+.sim-cta .free-inline {
+  margin: 0;
+}
+.sim-cta .free-inline .sim-cta__btns {
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}

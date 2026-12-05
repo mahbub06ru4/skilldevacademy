@@ -7,7 +7,7 @@ import { COURSES } from '../js/data/courses.js';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const pages = [
   ['index.html'], ['404.html'],
-  ...['about', 'founder', 'courses', 'free-class', 'cart', 'favourites', 'checkout', 'contact', 'privacy', 'terms', 'refund'].map((p) => [`pages/${p}.html`]),
+  ...['about', 'founder', 'courses', 'free-class', 'abacus-simulator', 'cart', 'favourites', 'checkout', 'contact', 'privacy', 'terms', 'refund'].map((p) => [`pages/${p}.html`]),
   ...COURSES.map((c) => ['pages/course.html', `?id=${c.id}`]),
   ['pages/course.html', '?id=does-not-exist'],
   ['pages/course.html', '?id=software&pkg=android'],

@@ -23,18 +23,18 @@ Premium, bilingual (বাংলা default + English) static website for **Skil
 │   ├── logo/                  logo (PNG/SVG), favicon, app icons, og-image
 │   ├── payment/bkash-qr.png   the supplied bKash Bangla QR (never generated)
 │   └── images/{hero,courses,founder}/
-├── css/                       tokens.css, base.css, components.css, pages.css
+├── css/                       tokens.css, base.css, components.css, pages.css, abacus.css (simulator page only)
 ├── js/
 │   ├── config.js              site constants: phone numbers, domain, MODES, social links, founder photo
 │   ├── main.js                bootstrap, SEO meta, JSON-LD, reveal animations
 │   ├── actions.js             global delegated actions (favourite / add to cart / qty / variant)
-│   ├── core/                  i18n, store (cart + favourites), pricing, modes, routes, icons, toast, whatsapp
+│   ├── core/                  abacus-engine (pure Soroban logic), abacus-sound, i18n, store (cart + favourites), pricing, modes, routes, icons, toast, whatsapp
 │   ├── data/                  courses.js, categories.js, content.js, ui.js  (all copy + fees live here)
 │   ├── components/            header + mega menu, footer, cart drawer, cards, faq, forms, illustrations
-│   ├── pages/                 one module per page (render / mount / meta / structuredData)
+│   ├── pages/                 one module per page (render / mount / meta / structuredData); abacus-simulator.js
 │   └── services/order.js      how an enrol request leaves the browser (WhatsApp today, API later)
 ├── tools/build-pages.mjs      regenerates the thin HTML shells + sitemap/robots/manifest/CNAME
-└── tests/                     jsdom smoke test + business-logic test (npm test)
+└── tests/                     jsdom smoke test, business-logic test, Soroban engine + simulator interaction test (npm test)
 ```
 
 ## Features
@@ -46,6 +46,9 @@ Premium, bilingual (বাংলা default + English) static website for **Skil
   Visa Process and Air Ticketing Online ৳5,000 / Offline ৳15,000 · School Programming ৳1,000/month (6 months) ·
   Software Development from ৳10,000 (6 packages). No price is invented — unpriced courses say "Contact for fee".
 - **Abacus & Phonics featured** on the home page; **Free Class booking** promoted in the announcement bar, hero, a dedicated home band, every course page and the footer.
+- **Korean Language & EPS-TOPIK Preparation (EPS-KLT)** (`korean-eps` in `js/data/courses.js`): a separate course next to the basic Korean course, with an EPS introduction, 9 modules (Hangul → mock tests), a beginner-to-exam learning path, fees Online ৳10,000 / Offline ৳30,000 (offline stays "coming soon" until `SITE.modes.offline` is enabled), an enrolment CTA and a clear "no employment / visa guarantee" notice. Duration is intentionally "Contact for details".
+- **Interactive Abacus Simulator** (`pages/abacus-simulator.html`): a Soroban with 1 upper (5) + 4 lower (1) beads per rod, 3-13 configurable place-value rods, mouse / touch / keyboard control, live numeric display, a 10-step guided lesson, practice (show the number, addition, subtraction, random mix) with instant feedback, score and streak, free play, reset and an optional sound toggle. Linked from the Abacus course page and the Abacus card on the home page.
+- **Exclusive Free Student Benefits** (home page + every course page, `js/components/student-benefits.js`, copy in `js/data/benefits.js`): enrolled students get free, privately provided access to the Academy's own *Special Brain Development Games* and *IELTS & Spoken English* apps. Shown as app-style cards with a "FREE for Enrolled Students" label. There are deliberately **no** APK / Google Play / download links; `tests/logic.mjs` enforces that. Access is handed out by the Academy after enrolment (no login or backend).
 - **Founder profile** (Mahbub Mahi) with BUET / ILO / LICT / BCC / international experience.
 - **Course modes: Online · Offline · Hybrid** built in from day one. Only **Online** is open today (`SITE.modes` in `js/config.js`). Closed modes show "Coming soon" and cannot be added to the cart.
 - **Cart & favourites** in LocalStorage (no duplicates, months selector for monthly courses, variants, cross-tab sync, instant header counters), cart drawer, toasts.
@@ -67,7 +70,7 @@ Optional tests (Node 18+):
 
 ```bash
 npm install
-npm test        # renders every page in both languages, checks links/assets, cart/pricing/i18n logic
+npm test        # every page in both languages + links/assets, cart/pricing/i18n, Soroban engine, simulator mouse/touch/keyboard
 ```
 
 ## Deploy to GitHub Pages
@@ -99,6 +102,7 @@ npm test        # renders every page in both languages, checks links/assets, car
 | Add the founder portrait | put the file in `assets/images/founder/` and set `founderPhoto` in `js/config.js` |
 | Add social links | `social` in `js/config.js` (empty ones are hidden) |
 | Replace placeholder testimonials | `HOME.testimonials` in `js/data/content.js` — only add real, permitted testimonials |
+| Change simulator lessons / wording | `LESSONS` in `js/core/abacus-engine.js` and the copy in `js/data/abacus-sim.js` |
 | Add a new page | add it to `tools/build-pages.mjs` + `js/pages/` + `LOADERS` in `js/main.js`, then `node tools/build-pages.mjs` |
 
 ## Honest limitations of a static site

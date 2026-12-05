@@ -31,6 +31,7 @@ export const CATEGORIES = [
     links: [
       course('chinese', 'চাইনিজ (বেসিক)', 'Chinese (Basic)'),
       course('korean', 'কোরিয়ান (বেসিক)', 'Korean (Basic)'),
+      course('korean-eps', 'কোরিয়ান ও EPS-TOPIK প্রস্তুতি', 'Korean & EPS-TOPIK Prep'),
       course('japanese', 'জাপানি (বেসিক)', 'Japanese (Basic)'),
     ],
   },

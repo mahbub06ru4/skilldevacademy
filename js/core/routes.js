@@ -14,6 +14,7 @@ export const routes = {
   privacy: url('pages/privacy.html'),
   terms: url('pages/terms.html'),
   refund: url('pages/refund.html'),
+  abacusSim: url('pages/abacus-simulator.html'),
 };
 
 export const courseUrl = (id, extra = '') => url(`pages/course.html?id=${encodeURIComponent(id)}${extra}`);

@@ -11,6 +11,7 @@ import { courseScene } from '../components/illustrations.js';
 import { accordion } from '../components/faq.js';
 import { sectionHead, checkList } from '../components/sections.js';
 import { activeModesText } from '../core/modes.js';
+import { studentBenefits } from '../components/student-benefits.js';
 
 export const meta = () => ({
   title: { bn: 'SkillDev Academy — দক্ষতা দিয়ে গড়ুন ভবিষ্যৎ', en: 'SkillDev Academy — Build your future with skills' },
@@ -57,6 +58,7 @@ function flagshipCard(id, points) {
         <a class="btn btn--accent" href="${freeUrl(id)}">${icon('sparkles', 18)} ${esc(t('book_free_class'))}</a>
         <a class="btn btn--outline" href="${courseUrl(id)}">${esc(t('view_details'))}</a>
         <button type="button" class="btn btn--ghost ${cart.has(id) ? 'is-in-cart' : ''}" data-add-cart="${id}">${cartButtonInner(id)}</button>
+        ${id === 'abacus' ? `<a class="btn btn--outline" href="${routes.abacusSim}">${icon('abacus', 18)} ${esc(t('sim_try'))}</a>` : ''}
       </div>
     </div>
   </article>`;
@@ -130,6 +132,11 @@ export function render() {
       <div class="grid grid--courses">${order.map((id, i) => courseCard(getCourse(id), { delay: (i % 3) * 80 })).join('')}</div>
       <p class="center mt-lg"><a class="btn btn--outline btn--lg" href="${routes.courses}">${esc(t('all_courses_link'))} ${icon('arrow-right', 18)}</a></p>
     </div>
+  </section>
+
+  <!-- EXCLUSIVE STUDENT BENEFITS -->
+  <section class="section section--tight">
+    <div class="container">${studentBenefits()}</div>
   </section>
 
   <!-- WHY -->

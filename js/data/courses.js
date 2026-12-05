@@ -330,7 +330,7 @@ export const COURSES = [
       ),
       script: L('হাঙ্গুল বর্ণমালা পড়া ও লেখা', 'Reading and writing the Hangul alphabet'),
       tones: L('উচ্চারণ ও ধ্বনি-নিয়ম', 'Pronunciation and sound rules'),
-      related: ['chinese', 'japanese', 'visa'],
+      related: ['korean-eps', 'chinese', 'japanese'],
     },
     {
       id: 'japanese',
@@ -445,6 +445,232 @@ export const COURSES = [
       ),
     ],
   })),
+
+  /* ============================ KOREAN — EPS-TOPIK (EPS-KLT) ============================ */
+  {
+    id: 'korean-eps',
+    cat: 'language',
+    icon: 'languages',
+    glyph: '한',
+    tone: 'blue',
+    title: L('কোরিয়ান ভাষা ও EPS-TOPIK প্রস্তুতি (EPS-KLT)', 'Korean Language & EPS-TOPIK Preparation (EPS-KLT)'),
+    short: L(
+      'হাঙ্গুল থেকে শুরু করে কর্মক্ষেত্রের কোরিয়ান ও EPS-TOPIK মক টেস্ট পর্যন্ত — ধাপে ধাপে পরীক্ষা-কেন্দ্রিক প্রস্তুতি।',
+      'From Hangul to workplace Korean and EPS-TOPIK mock tests — step-by-step, exam-oriented preparation.'
+    ),
+    overview: L(
+      'এই কোর্সটি তাদের জন্য, যারা দক্ষিণ কোরিয়ার EPS (Employment Permit System) প্রক্রিয়ার অংশ হিসেবে কোরিয়ান ভাষা পরীক্ষা EPS-TOPIK (EPS-KLT)-এর জন্য নিজেকে প্রস্তুত করতে চান। শুরুর বর্ণমালা হাঙ্গুল থেকে ভোকাবুলারি, ব্যাকরণ, দৈনন্দিন ও কর্মক্ষেত্রের কথোপকথন, Reading, Listening এবং কোরিয়ান কর্মসংস্কৃতি — এরপর নিয়মিত মক টেস্টের মাধ্যমে পরীক্ষার ধরনের সঙ্গে অভ্যস্ত হওয়ার সুযোগ রয়েছে।',
+      'This course is for learners preparing for the EPS-TOPIK (EPS-KLT) Korean language test as part of South Korea\'s EPS (Employment Permit System) process. It runs from the Hangul alphabet through vocabulary, grammar, daily and workplace conversation, Reading, Listening and Korean work culture, followed by regular mock tests to get you used to the exam format.'
+    ),
+    intro: {
+      title: L('EPS ও কোরিয়ান ভাষার গুরুত্ব', 'EPS and why Korean matters'),
+      paras: list(
+        [
+          'EPS (Employment Permit System) হলো দক্ষিণ কোরিয়ার সরকারের নির্ধারিত কাঠামোয় বিদেশি কর্মী নিয়োগের একটি সরকারি-পর্যায়ের (G2G) ব্যবস্থা। বাংলাদেশসহ কয়েকটি দেশ এই ব্যবস্থার আওতায় কর্মী পাঠানোর চুক্তির অংশ।',
+          'South Korea\'s EPS (Employment Permit System) is a government-to-government (G2G) framework for hiring foreign workers. Bangladesh is one of several countries covered by this framework.',
+        ],
+        [
+          'এই প্রক্রিয়ায় কোরিয়ান ভাষার পরীক্ষা EPS-TOPIK (EPS-KLT) একটি গুরুত্বপূর্ণ ধাপ। ভালো কোরিয়ান ভাষাদক্ষতা শুধু পরীক্ষার জন্য নয় — কাজের নির্দেশনা বোঝা, নিরাপত্তা-বার্তা অনুসরণ এবং সহকর্মীদের সঙ্গে স্পষ্টভাবে যোগাযোগের জন্যও প্রয়োজনীয়।',
+          'The Korean language test, EPS-TOPIK (EPS-KLT), is an important step in this process. Good Korean is useful beyond the exam too: understanding work instructions, following safety messages and communicating clearly with colleagues.',
+        ],
+        [
+          'পরীক্ষার নিয়ম, যোগ্যতা, সময়সূচি, আবেদন ও নির্বাচন সংক্রান্ত সব তথ্য সংশ্লিষ্ট সরকারি কর্তৃপক্ষের ঘোষণা অনুযায়ী চলে। ভর্তির আগে ও পরে অফিসিয়াল ঘোষণা নিজে যাচাই করে নিন।',
+          'Exam rules, eligibility, schedules, applications and selection follow the official announcements of the responsible government authorities. Please check the official announcements yourself before and after enrolling.',
+        ]
+      ),
+    },
+    duration: L('যোগাযোগ করে জানুন', 'Contact for details'),
+    variantTitle: L('লার্নিং মোড নির্বাচন করুন', 'Choose learning mode'),
+    variants: [
+      { id: 'online', mode: 'online', label: L('অনলাইন', 'Online'), amount: 10000, unit: 'course' },
+      { id: 'offline', mode: 'offline', label: L('অফলাইন', 'Offline'), amount: 30000, unit: 'course' },
+    ],
+    feesTitle: L('কোর্স ফি', 'Course fees'),
+    learn: list(
+      ['হাঙ্গুল পড়া, লেখা ও উচ্চারণ', 'Reading, writing and pronouncing Hangul'],
+      ['প্রয়োজনীয় ভোকাবুলারি', 'Essential vocabulary'],
+      ['কোরিয়ান ব্যাকরণ ও বাক্যগঠন', 'Korean grammar and sentence building'],
+      ['দৈনন্দিন কথোপকথন', 'Daily conversation'],
+      ['কর্মক্ষেত্রের কোরিয়ান (Workplace Korean)', 'Workplace Korean'],
+      ['Reading — পড়ে বোঝার দক্ষতা', 'Reading comprehension'],
+      ['Listening — শুনে বোঝার দক্ষতা', 'Listening comprehension'],
+      ['কোরিয়ান কর্মসংস্কৃতি', 'Korean work culture'],
+      ['EPS-TOPIK মক টেস্ট অনুশীলন', 'EPS-TOPIK mock-test practice']
+    ),
+    curriculum: [
+      {
+        t: L('মডিউল ১ — হাঙ্গুল', 'Module 1 — Hangul'),
+        items: list(
+          ['স্বরবর্ণ ও ব্যঞ্জনবর্ণ পড়া ও লেখা', 'Reading and writing vowels and consonants'],
+          ['উচ্চারণ ও ধ্বনি-নিয়ম', 'Pronunciation and sound rules']
+        ),
+      },
+      {
+        t: L('মডিউল ২ — ভোকাবুলারি', 'Module 2 — Vocabulary'),
+        items: list(
+          ['দৈনন্দিন ও কাজ-সংশ্লিষ্ট প্রয়োজনীয় শব্দ', 'Essential everyday and work-related words'],
+          ['নিয়মিত শব্দ রিভিশন ও কুইজ', 'Regular vocabulary revision and quizzes']
+        ),
+      },
+      {
+        t: L('মডিউল ৩ — ব্যাকরণ', 'Module 3 — Grammar'),
+        items: list(
+          ['মৌলিক বাক্যগঠন ও কণা (particles)', 'Basic sentence structure and particles'],
+          ['ক্রিয়ার রূপ ও সাধারণ ব্যাকরণ-প্যাটার্ন', 'Verb forms and common grammar patterns']
+        ),
+      },
+      {
+        t: L('মডিউল ৪ — দৈনন্দিন কথোপকথন', 'Module 4 — Daily Conversation'),
+        items: list(
+          ['পরিচয়, অভিবাদন ও দৈনন্দিন প্রয়োজনের কথোপকথন', 'Introductions, greetings and everyday conversation'],
+          ['জোড়ায় ও দলে বলার অনুশীলন', 'Pair and group speaking practice']
+        ),
+      },
+      {
+        t: L('মডিউল ৫ — কর্মক্ষেত্রের কোরিয়ান', 'Module 5 — Workplace Korean'),
+        items: list(
+          ['কাজের নির্দেশনা, নিরাপত্তা-বার্তা ও সাধারণ কর্মক্ষেত্রের শব্দ', 'Work instructions, safety messages and common workplace words'],
+          ['সহকর্মী ও সুপারভাইজারের সঙ্গে সৌজন্যমূলক কথোপকথন', 'Polite conversation with colleagues and supervisors']
+        ),
+      },
+      {
+        t: L('মডিউল ৬ — Reading', 'Module 6 — Reading'),
+        items: list(
+          ['ছোট বাক্য, নোটিশ ও নির্দেশনা পড়ে বোঝা', 'Understanding short sentences, notices and instructions'],
+          ['পরীক্ষার ধরনের Reading অনুশীলন', 'Exam-style Reading practice']
+        ),
+      },
+      {
+        t: L('মডিউল ৭ — Listening', 'Module 7 — Listening'),
+        items: list(
+          ['কোরিয়ান অডিও শুনে বোঝার অনুশীলন', 'Practising understanding of spoken Korean audio'],
+          ['পরীক্ষার ধরনের Listening অনুশীলন', 'Exam-style Listening practice']
+        ),
+      },
+      {
+        t: L('মডিউল ৮ — কোরিয়ান কর্মসংস্কৃতি', 'Module 8 — Korean Work Culture'),
+        items: list(
+          ['কাজের শৃঙ্খলা, সময়ানুবর্তিতা ও সম্মানসূচক আচরণ', 'Work discipline, punctuality and respectful behaviour'],
+          ['কর্মক্ষেত্রে যোগাযোগের শিষ্টাচার', 'Communication etiquette at work']
+        ),
+      },
+      {
+        t: L('মডিউল ৯ — EPS-TOPIK মক টেস্ট', 'Module 9 — EPS-TOPIK Mock Tests'),
+        items: list(
+          ['সময় ধরে মক টেস্ট অনুশীলন', 'Timed mock-test practice'],
+          ['ভুল বিশ্লেষণ ও ফিডব্যাক', 'Mistake review and feedback']
+        ),
+      },
+    ],
+    curriculumTitle: L('কোর্স মডিউল', 'Course modules'),
+    curriculumNote: L(
+      'কোর্সের সময়কাল ও ব্যাচ-সূচি যোগাযোগের মাধ্যমে নির্ধারিত হয়।',
+      'Course duration and batch schedule are confirmed on enquiry.'
+    ),
+    journey: {
+      title: L('SkillDev Academy কীভাবে আপনাকে প্রস্তুত করে', 'How SkillDev Academy helps you prepare'),
+      steps: [
+        {
+          t: L('ধাপ ১ — একদম শুরু থেকে', 'Step 1 — From the very beginning'),
+          items: list(['হাঙ্গুল ও উচ্চারণ দিয়ে শুরু; কোনো পূর্ব অভিজ্ঞতা লাগে না', 'Start with Hangul and pronunciation; no prior knowledge needed']),
+        },
+        {
+          t: L('ধাপ ২ — ভিত্তি গড়া', 'Step 2 — Building the base'),
+          items: list(['ভোকাবুলারি, ব্যাকরণ ও দৈনন্দিন কথোপকথনে ধীরে ধীরে আত্মবিশ্বাস', 'Gradually build confidence in vocabulary, grammar and daily conversation']),
+        },
+        {
+          t: L('ধাপ ৩ — কর্মক্ষেত্রের ভাষা ও সংস্কৃতি', 'Step 3 — Workplace language and culture'),
+          items: list(['কাজের কোরিয়ান ও কর্মসংস্কৃতির সঙ্গে পরিচিতি', 'Get familiar with workplace Korean and work culture']),
+        },
+        {
+          t: L('ধাপ ৪ — Reading ও Listening দক্ষতা', 'Step 4 — Reading and Listening skills'),
+          items: list(['পরীক্ষার ধরনের প্রশ্নে নিয়মিত অনুশীলন', 'Regular practice with exam-style questions']),
+        },
+        {
+          t: L('ধাপ ৫ — পরীক্ষা-কেন্দ্রিক অনুশীলন', 'Step 5 — Exam-oriented practice'),
+          items: list(['মক টেস্ট, ভুল বিশ্লেষণ ও ফিডব্যাকের মাধ্যমে নিজের দুর্বল জায়গা চিনে উন্নতি', 'Mock tests, mistake review and feedback to find and improve weak areas']),
+        },
+      ],
+    },
+    outcomes: list(
+      ['হাঙ্গুল পড়া ও লেখায় স্বচ্ছন্দ হওয়া', 'Becoming comfortable reading and writing Hangul'],
+      ['প্রয়োজনীয় ভোকাবুলারি ও ব্যাকরণের শক্ত ভিত্তি', 'A solid base in essential vocabulary and grammar'],
+      ['কর্মক্ষেত্রের সহজ কোরিয়ান বুঝতে ও ব্যবহার করতে পারা', 'Understanding and using simple workplace Korean'],
+      ['EPS-TOPIK-ধাঁচের প্রশ্নে অনুশীলনের অভিজ্ঞতা', 'Experience practising with EPS-TOPIK-style questions']
+    ),
+    whoFor: list(
+      ['যারা EPS-TOPIK পরীক্ষার জন্য প্রস্তুতি নিতে চান', 'Learners preparing for the EPS-TOPIK test'],
+      ['যারা কোরিয়ান ভাষা শুরু থেকে শিখতে চান', 'Anyone who wants to learn Korean from scratch'],
+      ['যারা কোরিয়ায় কাজের পরিকল্পনা নিয়ে ভাষা ও কর্মসংস্কৃতি জানতে চান', 'People planning to work in Korea who want language and work-culture knowledge']
+    ),
+    prereq: list(
+      ['কোনো পূর্ব কোরিয়ান ভাষার জ্ঞান লাগবে না', 'No prior Korean knowledge needed'],
+      ['ইন্টারনেট সংযোগসহ ডিভাইস (হেডফোনসহ)', 'A device with internet (headphones recommended)'],
+      ['নিয়মিত অনুশীলনের আগ্রহ', 'Willingness to practise regularly']
+    ),
+    structure: list(
+      ['লাইভ ক্লাস ও কথোপকথন অনুশীলন', 'Live classes and conversation practice'],
+      ['Reading ও Listening অনুশীলন সেশন', 'Reading and Listening practice sessions'],
+      ['নিয়মিত মক টেস্ট ও ফিডব্যাক', 'Regular mock tests and feedback'],
+      ['শব্দ ও ব্যাকরণ রিভিশন টাস্ক', 'Vocabulary and grammar revision tasks']
+    ),
+    cta: {
+      title: L('আজই EPS-TOPIK প্রস্তুতি শুরু করুন', 'Start your EPS-TOPIK preparation today'),
+      text: L(
+        'অনলাইন ব্যাচে এনরোল করুন — ফি মাত্র ৳১০,০০০। কোনো প্রশ্ন থাকলে WhatsApp-এ জানান।',
+        'Enrol in the online batch — fee ৳10,000. Message us on WhatsApp with any questions.'
+      ),
+      label: L('এখনই এনরোল করুন', 'Enrol now'),
+    },
+    faqs: [
+      {
+        q: L('EPS-TOPIK পাস করলে কি চাকরি বা ভিসার নিশ্চয়তা আছে?', 'Does passing EPS-TOPIK guarantee a job or a visa?'),
+        a: L(
+          'না। EPS-TOPIK পাস করা চাকরি বা ভিসার নিশ্চয়তা দেয় না। চূড়ান্ত নির্বাচন অফিসিয়াল EPS নিয়োগ প্রক্রিয়ার ওপর নির্ভর করে। SkillDev Academy কেবল ভাষা ও পরীক্ষা-প্রস্তুতির প্রশিক্ষণ দেয়।',
+          'No. Passing EPS-TOPIK does not guarantee employment or a visa. Final selection depends on the official EPS recruitment process. SkillDev Academy provides language and exam-preparation training only.'
+        ),
+      },
+      {
+        q: L('কোর্স ফি কত?', 'What is the course fee?'),
+        a: L('অনলাইন ৳১০,০০০ এবং অফলাইন ৳৩০,০০০।', 'Online ৳10,000 and offline ৳30,000.'),
+      },
+      {
+        q: L('এই কোর্স কি পরীক্ষার সনদ দেয়?', 'Does this course give an exam certificate?'),
+        a: L(
+          'না। এটি একটি প্রস্তুতিমূলক প্রশিক্ষণ কোর্স। আনুষ্ঠানিক EPS-TOPIK পরীক্ষা সংশ্লিষ্ট সরকারি কর্তৃপক্ষ পরিচালনা করে; আমরা কোনো সরকারি সনদ দেওয়ার দাবি করি না।',
+          'No. This is a preparation training course. The official EPS-TOPIK exam is run by the responsible government authorities; we do not claim to issue any official certificate.'
+        ),
+      },
+      {
+        q: L('একদম নতুনরাও কি ভর্তি হতে পারবেন?', 'Can complete beginners join?'),
+        a: L(
+          'হ্যাঁ। কোর্স হাঙ্গুল বর্ণমালা থেকে শুরু হয়, তাই পূর্ব অভিজ্ঞতা লাগে না।',
+          'Yes. The course starts from the Hangul alphabet, so no prior experience is required.'
+        ),
+      },
+      {
+        q: L('অফলাইন ক্লাস কোথায় হয়?', 'Where are offline classes held?'),
+        a: L(
+          'অফলাইন ব্যাচ এখনও চালু হয়নি। চালু হলে স্থান ও সময়সূচি জানাতে WhatsApp-এ যোগাযোগ করুন।',
+          'The offline batch has not started yet. Please contact us on WhatsApp for location and schedule once it opens.'
+        ),
+      },
+      faqOnline,
+      faqPay,
+    ],
+    freeClass: false,
+    related: ['korean', 'japanese', 'visa'],
+    notes: [
+      L(
+        'EPS-TOPIK পাস করা চাকরি বা ভিসার নিশ্চয়তা দেয় না। চূড়ান্ত নির্বাচন অফিসিয়াল EPS নিয়োগ প্রক্রিয়ার ওপর নির্ভর করে।',
+        'Passing EPS-TOPIK does not guarantee employment or a visa. Final selection depends on the official EPS recruitment process.'
+      ),
+      L(
+        'এই কোর্স একটি প্রস্তুতিমূলক প্রশিক্ষণ; আসল পরীক্ষার প্রশ্ন বা ফলাফলের কোনো নিশ্চয়তা নয়।',
+        'This is a preparation course; it does not promise actual exam questions or results.'
+      ),
+    ],
+  },
 
   /* ============================ VISA ============================ */
   {

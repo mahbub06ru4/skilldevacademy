@@ -11,6 +11,7 @@ import { CATEGORIES } from '../data/categories.js';
 import { courseCard, favButton, cartButtonInner } from '../components/course-card.js';
 import { courseScene } from '../components/illustrations.js';
 import { accordion } from '../components/faq.js';
+import { studentBenefits } from '../components/student-benefits.js';
 import { pageHero, checkList, emptyState } from '../components/sections.js';
 
 const current = () => getCourse(qs('id'));
@@ -71,6 +72,7 @@ function sidebar(c, vid) {
         ${favButton(c.id, 'fav-btn--box')}
       </div>
       ${c.freeClass ? `<a class="btn btn--accent btn--block" href="${freeUrl(c.id)}">${icon('sparkles', 18)} ${esc(t('cd_free_cta'))}</a>` : ''}
+      ${c.id === 'abacus' ? `<a class="btn btn--outline btn--block" href="${routes.abacusSim}">${icon('abacus', 18)} ${esc(t('sim_try'))}</a>` : ''}
       <a class="btn btn--wa btn--block" href="${waLink(`Hello SkillDev Academy, I want to know more about: ${c.title.en}`)}" target="_blank" rel="noopener noreferrer">${icon('whatsapp', 18)} ${esc(t('whatsapp_us'))}</a>
     </div>
   </aside>`;
@@ -123,9 +125,18 @@ export function render() {
           ${c.languagesTaught ? `<p class="tags"><strong>${esc(t('cd_langs'))}:</strong> ${c.languagesTaught.map((s) => `<span class="tag">${esc(s)}</span>`).join('')}</p>` : ''}
         </section>
 
+        ${c.intro ? `<section class="block reveal" id="intro"><h2>${esc(tr(c.intro.title))}</h2>${c.intro.paras.map((p) => `<p>${esc(tr(p))}</p>`).join('')}</section>` : ''}
+
+        ${c.feesTitle && c.variants ? `<section class="block reveal" id="fees"><h2>${esc(tr(c.feesTitle))}</h2>${feesTable(c)}</section>` : ''}
+
+        ${c.id === 'abacus' ? `<div class="free-inline free-inline--lg reveal"><div>${icon('abacus', 28)}<div><strong>${esc(t('sim_promo_title'))}</strong><span>${esc(t('sim_promo_text'))}</span></div></div>
+          <a class="btn btn--primary" href="${routes.abacusSim}">${esc(t('sim_try'))}</a></div>` : ''}
+
         <section class="block reveal" id="learn"><h2>${esc(t('cd_learn'))}</h2>${checkList(c.learn, 'check-list--grid')}</section>
 
         <section class="block" id="curriculum"><h2 class="reveal">${esc(t('cd_curriculum'))}${c.curriculumTitle ? ` — <span class="h2-sub">${esc(tr(c.curriculumTitle))}</span>` : ''}</h2>${curriculum(c)}</section>
+
+        ${c.journey ? `<section class="block" id="journey"><h2 class="reveal">${esc(tr(c.journey.title))}</h2>${curriculum({ curriculum: c.journey.steps })}</section>` : ''}
 
         <section class="block reveal" id="outcomes"><h2>${esc(t('cd_outcomes'))}</h2>${checkList(c.outcomes)}</section>
 
@@ -138,8 +149,13 @@ export function render() {
 
         <section class="block reveal"><h2>${esc(t('cd_availability'))}</h2>${modesBlock(c)}</section>
 
+        ${c.cta ? `<section class="free-inline free-inline--lg reveal"><div>${icon('languages', 28)}<div><strong>${esc(tr(c.cta.title))}</strong><span>${esc(tr(c.cta.text))}</span></div></div>
+          <button type="button" class="btn btn--primary btn--lg" data-enroll="${esc(c.id)}">${esc(tr(c.cta.label))}</button></section>` : ''}
+
         ${c.freeClass ? `<section class="free-inline free-inline--lg reveal"><div>${icon('sparkles', 28)}<div><strong>${esc(t('cd_free_title'))}</strong><span>${esc(tr(c.freeNote))}</span></div></div>
           <a class="btn btn--accent" href="${freeUrl(c.id)}">${esc(t('cd_free_cta'))}</a></section>` : ''}
+
+        <div class="block">${studentBenefits({ compact: true })}</div>
 
         <section class="block reveal" id="faq"><h2>${esc(t('cd_faq'))}</h2>${accordion(c.faqs)}</section>
       </div>
