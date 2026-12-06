@@ -1,0 +1,15 @@
+export const PHASES = [
+  { n: 1, title: 'Architecture and scaffold', done: true },
+  { n: 2, title: 'Design system and responsive shell', done: true },
+  { n: 3, title: '180-day curriculum structure and validation', done: true },
+  { n: 4, title: 'Trilingual lesson engine', done: true },
+  { n: 5, title: 'Pinyin and pronunciation', done: true },
+  { n: 6, title: 'Hanzi and stroke order', done: true },
+  { n: 7, title: 'Vocabulary and grammar', done: true },
+  { n: 8, title: 'Audio and listening', done: true },
+  { n: 9, title: 'Interactive exercises', done: true },
+  { n: 10, title: 'Assessments', done: true },
+  { n: 11, title: 'Dashboard and progress', done: true },
+  { n: 12, title: 'Accessibility, performance, QA', done: false },
+  { n: 13, title: 'GitHub Pages deployment', done: false },
+];

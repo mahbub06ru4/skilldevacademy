@@ -1,0 +1,171 @@
+[
+  {
+    "id": "zh-v-009",
+    "text": "爸爸",
+    "reading": "bà ba",
+    "en": "dad; father",
+    "bn": "বাবা",
+    "bnPron": "বা বা",
+    "category": "noun",
+    "audioId": null,
+    "example": {
+      "text": "我爸爸很高。",
+      "reading": "Wǒ bàba hěn gāo.",
+      "en": "My dad is tall.",
+      "bn": "আমার বাবা লম্বা।",
+      "audioId": null
+    },
+    "sourceId": "src-authored-mm180",
+    "verification": "needs-review",
+    "extra": {
+      "tones": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "zh-v-010",
+    "text": "摸",
+    "reading": "mō",
+    "en": "to touch; to stroke",
+    "bn": "স্পর্শ করা; ছোঁয়া",
+    "bnPron": "মো",
+    "category": "verb",
+    "audioId": null,
+    "example": {
+      "text": "请不要摸。",
+      "reading": "Qǐng bú yào mō.",
+      "en": "Please do not touch.",
+      "bn": "দয়া করে ছোঁবেন না।",
+      "audioId": null
+    },
+    "sourceId": "src-authored-mm180",
+    "verification": "needs-review",
+    "extra": {
+      "tones": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "zh-v-011",
+    "text": "喝",
+    "reading": "hē",
+    "en": "to drink",
+    "bn": "পান করা",
+    "bnPron": "হ্‌অ",
+    "category": "verb",
+    "audioId": null,
+    "example": {
+      "text": "我喝水。",
+      "reading": "Wǒ hē shuǐ.",
+      "en": "I drink water.",
+      "bn": "আমি পানি খাই।",
+      "audioId": null
+    },
+    "sourceId": "src-authored-mm180",
+    "verification": "needs-review",
+    "extra": {
+      "tones": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "zh-v-012",
+    "text": "米",
+    "reading": "mǐ",
+    "en": "uncooked rice; (also) metre",
+    "bn": "চাল; (আরও) মিটার",
+    "bnPron": "মি",
+    "category": "noun",
+    "audioId": null,
+    "example": {
+      "text": "我吃米饭。",
+      "reading": "Wǒ chī mǐfàn.",
+      "en": "I eat (cooked) rice.",
+      "bn": "আমি ভাত খাই।",
+      "audioId": null
+    },
+    "sourceId": "src-authored-mm180",
+    "verification": "needs-review",
+    "extra": {
+      "tones": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "zh-v-013",
+    "text": "五",
+    "reading": "wǔ",
+    "en": "five",
+    "bn": "পাঁচ",
+    "bnPron": "উ",
+    "category": "number",
+    "audioId": null,
+    "example": {
+      "text": "我有五本书。",
+      "reading": "Wǒ yǒu wǔ běn shū.",
+      "en": "I have five books.",
+      "bn": "আমার পাঁচটি বই আছে।",
+      "audioId": null
+    },
+    "sourceId": "src-authored-mm180",
+    "verification": "needs-review",
+    "extra": {
+      "tones": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "zh-v-014",
+    "text": "鱼",
+    "reading": "yú",
+    "en": "fish",
+    "bn": "মাছ",
+    "bnPron": "ইউ",
+    "category": "noun",
+    "audioId": null,
+    "example": {
+      "text": "我喜欢吃鱼。",
+      "reading": "Wǒ xǐhuan chī yú.",
+      "en": "I like eating fish.",
+      "bn": "আমি মাছ খেতে পছন্দ করি।",
+      "audioId": null
+    },
+    "sourceId": "src-authored-mm180",
+    "verification": "needs-review",
+    "extra": {
+      "tones": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "zh-v-015",
+    "text": "女",
+    "reading": "nǚ",
+    "en": "female; woman",
+    "bn": "নারী; মহিলা",
+    "bnPron": "নিউ",
+    "category": "noun / adjective",
+    "audioId": null,
+    "example": {
+      "text": "她是女生。",
+      "reading": "Tā shì nǚshēng.",
+      "en": "She is a girl (a female student).",
+      "bn": "সে একজন মেয়ে (ছাত্রী)।",
+      "audioId": null
+    },
+    "sourceId": "src-authored-mm180",
+    "verification": "needs-review",
+    "extra": {
+      "tones": [
+        3
+      ]
+    }
+  }
+]

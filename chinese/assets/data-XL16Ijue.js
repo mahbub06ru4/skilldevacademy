@@ -1,0 +1,1 @@
+import{b as e,t,x as n}from"./index-omlX8sA5.js";var r=n(e(),1),i,a=()=>i??=t(()=>import(`./dialogues-BQNEdZpQ.js`).then(e=>e.default),[]);function o(){let[e,t]=(0,r.useState)(null),[n,i]=(0,r.useState)(!1);return(0,r.useEffect)(()=>{a().then(t,()=>i(!0))},[]),{data:e,failed:n}}var s=e=>[...e].filter(e=>/[一-鿿]/.test(e));export{s as n,o as r,a as t};

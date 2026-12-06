@@ -1,0 +1,1 @@
+import{g as e,h as t,l as n}from"./index-omlX8sA5.js";var r=e();function i({value:e,className:i,as:a=`p`}){let{prefs:o}=t(),s=o.explanationLanguage;return(0,r.jsxs)(r.Fragment,{children:[s!==`bn`&&(0,r.jsx)(a,{className:i,children:e.en}),s!==`en`&&(0,r.jsx)(a,{lang:`bn`,className:n(`font-bangla`,i,s===`both`&&`text-muted-foreground`),children:e.bn})]})}export{i as t};

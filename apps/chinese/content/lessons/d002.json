@@ -1,0 +1,546 @@
+{
+  "id": "mm180-l002",
+  "dayId": "mm180-d002",
+  "day": 2,
+  "reviewStatus": "needs-review",
+  "completion": {
+    "assessmentPassPct": 70,
+    "exercisePassPct": 60
+  },
+  "title": {
+    "en": "The four tones and the neutral tone",
+    "bn": "চারটি টোন ও নিরপেক্ষ টোন"
+  },
+  "objectives": [
+    {
+      "en": "Describe the pitch shape of the four tones and the neutral tone.",
+      "bn": "চারটি টোন ও নিরপেক্ষ টোনের সুরের আকৃতি বর্ণনা করতে পারা।"
+    },
+    {
+      "en": "Tell mā, má, mǎ and mà apart when you hear them.",
+      "bn": "mā, má, mǎ ও mà শুনে আলাদা করতে পারা।"
+    },
+    {
+      "en": "Read the tone marks on Pinyin syllables and name the tone.",
+      "bn": "পিনইনের টোন চিহ্ন পড়ে টোনের নাম বলতে পারা।"
+    }
+  ],
+  "revision": {
+    "summary": {
+      "en": "Yesterday you learned how Putonghua, Hanzi and Pinyin fit together.",
+      "bn": "গতকাল আপনি শিখেছেন পুতংহুয়া, হানজি ও পিনইন কীভাবে মিলে কাজ করে।"
+    },
+    "items": [
+      {
+        "en": "Pinyin spells Mandarin sounds with Latin letters; it does not replace characters.",
+        "bn": "পিনইন লাতিন অক্ষরে মান্দারিনের ধ্বনি বানান করে; এটি অক্ষরের বিকল্প নয়।"
+      },
+      {
+        "en": "中文 zhōngwén = Chinese language; 汉字 hànzì = Chinese characters; 普通话 pǔtōnghuà = standard Mandarin.",
+        "bn": "中文 zhōngwén = চীনা ভাষা; 汉字 hànzì = চীনা অক্ষর; 普通话 pǔtōnghuà = প্রমিত মান্দারিন।"
+      }
+    ]
+  },
+  "introduction": {
+    "en": "Mandarin is a tonal language: the pitch pattern of a syllable is part of the word. The same letters, ma, form four different words depending on the tone. Today you learn to hear and produce the four tones and the neutral tone.",
+    "bn": "মান্দারিন একটি টোনভিত্তিক ভাষা: শব্দাংশের সুরের ধরন শব্দেরই অংশ। একই অক্ষর ma টোন অনুযায়ী চারটি আলাদা শব্দ হয়। আজ আপনি চারটি টোন ও নিরপেক্ষ টোন শুনতে ও বলতে শিখবেন।"
+  },
+  "theory": [
+    {
+      "heading": {
+        "en": "What a tone is",
+        "bn": "টোন কী"
+      },
+      "body": {
+        "en": "A tone is the pitch movement of a syllable. Pitch is relative to your own voice: a high pitch for you is not the same as for another speaker.",
+        "bn": "টোন হলো শব্দাংশের সুরের গতিপথ। সুর আপেক্ষিক—আপনার কাছে যা উঁচু, অন্য বক্তার কাছে তা একই নয়।"
+      }
+    },
+    {
+      "heading": {
+        "en": "The four tones and the neutral tone",
+        "bn": "চারটি টোন ও নিরপেক্ষ টোন"
+      },
+      "body": {
+        "en": "First tone ā: high and level. Second tone á: rising, like a question \"what?\". Third tone ǎ: low, dipping down and rising. Fourth tone à: sharp falling. Neutral tone: no mark, short and light; its pitch depends on the tone before it.",
+        "bn": "প্রথম টোন ā: উঁচু ও সমতল। দ্বিতীয় টোন á: ওপরে ওঠা, যেমন প্রশ্নের \"কী?\"-র মতো। তৃতীয় টোন ǎ: নিচু, নিচে নেমে আবার ওঠে। চতুর্থ টোন à: তীব্রভাবে নেমে যাওয়া। নিরপেক্ষ টোন: কোনো চিহ্ন নেই, ছোট ও হালকা; এর সুর আগের টোনের ওপর নির্ভর করে।"
+      }
+    },
+    {
+      "heading": {
+        "en": "Tone marks",
+        "bn": "টোন চিহ্ন"
+      },
+      "body": {
+        "en": "In Pinyin the tone is written as a mark above the vowel: ¯ (first), ´ (second), ˇ (third), ` (fourth). The neutral tone has no mark.",
+        "bn": "পিনইনে টোন স্বরবর্ণের ওপরে চিহ্ন দিয়ে লেখা হয়: ¯ (প্রথম), ´ (দ্বিতীয়), ˇ (তৃতীয়), ` (চতুর্থ)। নিরপেক্ষ টোনে কোনো চিহ্ন নেই।"
+      }
+    }
+  ],
+  "vocabIds": [
+    "zh-v-005",
+    "zh-v-006",
+    "zh-v-007",
+    "zh-v-008"
+  ],
+  "pronunciation": [
+    {
+      "heading": {
+        "en": "Pitch contours",
+        "bn": "সুরের রেখা"
+      },
+      "body": {
+        "en": "Teachers often describe the contours on a five-level pitch scale: first tone 55, second tone 35, third tone 214 (full form), fourth tone 51. In normal speech the third tone is often only the low part. Keep the first tone high and steady for its whole length.",
+        "bn": "শিক্ষকরা প্রায়ই পাঁচ-স্তরের সুরমানে রেখাগুলো বর্ণনা করেন: প্রথম টোন ৫৫, দ্বিতীয় ৩৫, তৃতীয় ২১৪ (পূর্ণ রূপ), চতুর্থ ৫১। স্বাভাবিক কথায় তৃতীয় টোনে প্রায়ই শুধু নিচু অংশটুকু থাকে। প্রথম টোন পুরো সময় উঁচু ও স্থির রাখুন।"
+      },
+      "examples": [
+        "mā",
+        "má",
+        "mǎ",
+        "mà"
+      ]
+    },
+    {
+      "heading": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      },
+      "body": {
+        "en": "Learners often confuse the second and third tones, start the first tone too low, or do not fall far enough in the fourth tone. Do not raise your voice at the end of a statement: tones are not question intonation.",
+        "bn": "শিক্ষার্থীরা প্রায়ই দ্বিতীয় ও তৃতীয় টোন গুলিয়ে ফেলেন, প্রথম টোন খুব নিচু থেকে শুরু করেন, বা চতুর্থ টোনে যথেষ্ট নামেন না। বিবৃতির শেষে গলা তুলবেন না: টোন মানে প্রশ্নের সুর নয়।"
+      }
+    }
+  ],
+  "characters": [
+    {
+      "text": "马",
+      "reading": "mǎ",
+      "note": {
+        "en": "\"horse\". It began as a picture of a horse.",
+        "bn": "\"ঘোড়া\"। এটি প্রথমে ঘোড়ার ছবি থেকে এসেছে।"
+      }
+    },
+    {
+      "text": "妈",
+      "reading": "mā",
+      "note": {
+        "en": "\"mum\". It has the woman radical 女 on the left and 马 on the right, which hints at the sound mǎ/mā.",
+        "bn": "\"মা\"। বাঁয়ে নারী-মূলবর্ণ 女 এবং ডানে 马, যা mǎ/mā ধ্বনির ইঙ্গিত দেয়।"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh-gr-002",
+      "heading": {
+        "en": "Language note: tone changes the word",
+        "bn": "ভাষা-টীকা: টোন শব্দ বদলে দেয়"
+      },
+      "body": {
+        "en": "Tone is part of a syllable’s identity. mā (mum), má (hemp), mǎ (horse) and mà (to scold) are four different words. Tone does not mark questions or feelings.",
+        "bn": "টোন শব্দাংশের পরিচয়ের অংশ। mā (মা), má (শণ), mǎ (ঘোড়া) ও mà (বকা দেওয়া)—চারটি আলাদা শব্দ। টোন প্রশ্ন বা অনুভূতি বোঝায় না।"
+      },
+      "examples": [
+        "mā",
+        "má",
+        "mǎ",
+        "mà"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "e1",
+      "text": "我妈妈很好。",
+      "reading": "Wǒ māma hěn hǎo.",
+      "en": "My mum is well.",
+      "bn": "আমার মা ভালো আছেন।",
+      "audioId": null
+    },
+    {
+      "id": "e2",
+      "text": "花椒很麻。",
+      "reading": "Huājiāo hěn má.",
+      "en": "Sichuan peppercorns are mouth-numbing.",
+      "bn": "সিচুয়ান গোলমরিচ মুখ অসাড় করে দেয়।",
+      "audioId": null
+    },
+    {
+      "id": "e3",
+      "text": "这是一匹马。",
+      "reading": "Zhè shì yì pǐ mǎ.",
+      "en": "This is a horse.",
+      "bn": "এটি একটি ঘোড়া।",
+      "audioId": null
+    },
+    {
+      "id": "e4",
+      "text": "不要骂人。",
+      "reading": "Bú yào mà rén.",
+      "en": "Do not swear at people.",
+      "bn": "মানুষকে গালি দিও না।",
+      "audioId": null
+    }
+  ],
+  "explanation": {
+    "en": "There are four full tones and a neutral tone. Say them with a clear shape: high level, rising, low dipping, falling. Always check the tone mark when you read Pinyin, because a different tone is a different word.",
+    "bn": "চারটি পূর্ণ টোন ও একটি নিরপেক্ষ টোন আছে। স্পষ্ট আকৃতিতে বলুন: উঁচু সমতল, ওঠা, নিচু-বাঁকা, নামা। পিনইন পড়ার সময় সবসময় টোন চিহ্ন দেখুন, কারণ আলাদা টোন মানে আলাদা শব্দ।"
+  },
+  "audioPractice": {
+    "instruction": {
+      "en": "Listen to each word and copy the pitch shape with your hand, moving it high-level, up, down-up and down.",
+      "bn": "প্রতিটি শব্দ শুনে হাত দিয়ে সুরের আকৃতি নকল করুন: উঁচু সমতল, ওপরে, নিচে-ওপরে, নিচে।"
+    },
+    "vocabIds": [
+      "zh-v-005",
+      "zh-v-006",
+      "zh-v-007",
+      "zh-v-008"
+    ]
+  },
+  "listening": [
+    {
+      "id": "zh-q-0201",
+      "kind": "mcq",
+      "skill": "listening",
+      "prompt": {
+        "en": "Listen and choose the syllable you hear.",
+        "bn": "শুনে যে শব্দাংশ শুনলেন তা বেছে নিন।"
+      },
+      "audioText": "马",
+      "options": [
+        "mā",
+        "má",
+        "mǎ",
+        "mà"
+      ],
+      "answer": [
+        "mǎ"
+      ],
+      "explanation": {
+        "en": "The character is 马, third tone: mǎ.",
+        "bn": "অক্ষরটি 马, তৃতীয় টোন: mǎ।"
+      }
+    },
+    {
+      "id": "zh-q-0202",
+      "kind": "mcq",
+      "skill": "listening",
+      "prompt": {
+        "en": "Listen and choose the syllable you hear.",
+        "bn": "শুনে যে শব্দাংশ শুনলেন তা বেছে নিন।"
+      },
+      "audioText": "骂",
+      "options": [
+        "mā",
+        "má",
+        "mǎ",
+        "mà"
+      ],
+      "answer": [
+        "mà"
+      ],
+      "explanation": {
+        "en": "The character is 骂, fourth tone: mà.",
+        "bn": "অক্ষরটি 骂, চতুর্থ টোন: mà।"
+      }
+    }
+  ],
+  "speaking": [
+    {
+      "id": "s1",
+      "prompt": {
+        "en": "Say the four tones in order, with a clear pitch shape.",
+        "bn": "স্পষ্ট সুরের আকৃতিতে চারটি টোন ক্রমানুসারে বলুন।"
+      },
+      "target": "妈 麻 马 骂",
+      "reading": "mā má mǎ mà",
+      "en": "mum, hemp, horse, to scold",
+      "bn": "মা, শণ, ঘোড়া, বকা দেওয়া"
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "en": "Say the sentence aloud.",
+        "bn": "বাক্যটি জোরে বলুন।"
+      },
+      "target": "这是一匹马。",
+      "reading": "Zhè shì yì pǐ mǎ.",
+      "en": "This is a horse.",
+      "bn": "এটি একটি ঘোড়া।"
+    }
+  ],
+  "reading": {
+    "passage": {
+      "text": "这是一匹马。我妈妈很好。",
+      "reading": "Zhè shì yì pǐ mǎ. Wǒ māma hěn hǎo.",
+      "en": "This is a horse. My mum is well.",
+      "bn": "এটি একটি ঘোড়া। আমার মা ভালো আছেন।"
+    },
+    "questions": [
+      {
+        "id": "zh-q-0203",
+        "kind": "mcq",
+        "skill": "reading",
+        "prompt": {
+          "en": "Which animal is mentioned?",
+          "bn": "কোন প্রাণীর কথা বলা হয়েছে?"
+        },
+        "options": [
+          "A horse",
+          "A fish",
+          "A dog",
+          "A cat"
+        ],
+        "answer": [
+          "A horse"
+        ],
+        "explanation": {
+          "en": "这是一匹马: this is a horse (马).",
+          "bn": "这是一匹马: এটি একটি ঘোড়া (马)।"
+        }
+      },
+      {
+        "id": "zh-q-0204",
+        "kind": "mcq",
+        "skill": "reading",
+        "prompt": {
+          "en": "Which tone does 马 have?",
+          "bn": "马-এর টোন কোনটি?"
+        },
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "answer": [
+          "Third"
+        ],
+        "explanation": {
+          "en": "马 is mǎ: the mark ˇ is the third tone.",
+          "bn": "马 হলো mǎ: ˇ চিহ্ন মানে তৃতীয় টোন।"
+        }
+      }
+    ]
+  },
+  "writing": [
+    {
+      "id": "zh-q-0205",
+      "kind": "typed",
+      "skill": "writing",
+      "prompt": {
+        "en": "Type the Pinyin with a tone mark or number for 骂.",
+        "bn": "骂-এর পিনইন টোন চিহ্ন বা সংখ্যাসহ টাইপ করুন।"
+      },
+      "answer": [
+        "mà"
+      ],
+      "explanation": {
+        "en": "骂 is mà, fourth tone (falling).",
+        "bn": "骂 হলো mà, চতুর্থ টোন (নামতি)।"
+      }
+    },
+    {
+      "id": "zh-q-0206",
+      "kind": "typed",
+      "skill": "writing",
+      "prompt": {
+        "en": "Type the tone number (1-4) of 麻 (má).",
+        "bn": "麻 (má)-এর টোন সংখ্যা (১-৪) টাইপ করুন।"
+      },
+      "answer": [
+        "2"
+      ],
+      "explanation": {
+        "en": "má has the rising mark ´: second tone.",
+        "bn": "má-তে ওঠার চিহ্ন ´ আছে: দ্বিতীয় টোন।"
+      }
+    },
+    {
+      "id": "zh-q-0207",
+      "kind": "typed",
+      "skill": "writing",
+      "prompt": {
+        "en": "Type the Chinese character for \"horse\" (use a Chinese input method).",
+        "bn": "\"ঘোড়া\"-র চীনা অক্ষর টাইপ করুন (চীনা ইনপুট পদ্ধতি ব্যবহার করুন)।"
+      },
+      "answer": [
+        "马"
+      ],
+      "explanation": {
+        "en": "\"Horse\" is 马 (mǎ).",
+        "bn": "\"ঘোড়া\" হলো 马 (mǎ)।"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "zh-q-0208",
+      "kind": "mcq",
+      "skill": "pronunciation",
+      "prompt": {
+        "en": "Which tone is ǎ?",
+        "bn": "ǎ কোন টোন?"
+      },
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "answer": [
+        "Third"
+      ],
+      "explanation": {
+        "en": "The mark ˇ is the third tone.",
+        "bn": "ˇ চিহ্ন মানে তৃতীয় টোন।"
+      }
+    },
+    {
+      "id": "zh-q-0209",
+      "kind": "mcq",
+      "skill": "pronunciation",
+      "prompt": {
+        "en": "Which tone is high and level?",
+        "bn": "কোন টোন উঁচু ও সমতল?"
+      },
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "answer": [
+        "First"
+      ],
+      "explanation": {
+        "en": "The first tone (ā) stays high and level.",
+        "bn": "প্রথম টোন (ā) উঁচু ও সমতল থাকে।"
+      }
+    },
+    {
+      "id": "zh-q-0210",
+      "kind": "mcq",
+      "skill": "vocabulary",
+      "prompt": {
+        "en": "Which syllable means \"horse\"?",
+        "bn": "কোন শব্দাংশের অর্থ \"ঘোড়া\"?"
+      },
+      "options": [
+        "mā",
+        "má",
+        "mǎ",
+        "mà"
+      ],
+      "answer": [
+        "mǎ"
+      ],
+      "explanation": {
+        "en": "马 (mǎ) means horse.",
+        "bn": "马 (mǎ) মানে ঘোড়া।"
+      }
+    },
+    {
+      "id": "zh-q-0211",
+      "kind": "order",
+      "skill": "pronunciation",
+      "prompt": {
+        "en": "Put the syllables in tone order: first, second, third, fourth.",
+        "bn": "শব্দাংশগুলো টোনের ক্রমে সাজান: প্রথম, দ্বিতীয়, তৃতীয়, চতুর্থ।"
+      },
+      "tokens": [
+        "mǎ",
+        "mā",
+        "mà",
+        "má"
+      ],
+      "answer": [
+        "mā",
+        "má",
+        "mǎ",
+        "mà"
+      ],
+      "explanation": {
+        "en": "The order is mā (1), má (2), mǎ (3), mà (4).",
+        "bn": "ক্রম হলো mā (১), má (২), mǎ (৩), mà (৪)।"
+      }
+    }
+  ],
+  "homework": [
+    {
+      "en": "Say mā má mǎ mà ten times, in order, then in a random order you choose.",
+      "bn": "mā má mǎ mà ক্রমানুসারে দশবার বলুন, তারপর নিজের ইচ্ছামতো এলোমেলো ক্রমে বলুন।"
+    },
+    {
+      "en": "Draw the four contours on paper (level, rising, dipping, falling) and write the matching syllable under each.",
+      "bn": "কাগজে চারটি সুররেখা আঁকুন (সমতল, ওঠা, বাঁকা, নামা) এবং প্রতিটির নিচে মিলিয়ে শব্দাংশ লিখুন।"
+    },
+    {
+      "en": "Listen to the four words again tomorrow morning before starting Day 3.",
+      "bn": "তৃতীয় দিন শুরুর আগে কাল সকালে চারটি শব্দ আবার শুনুন।"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "zh-q-0212",
+      "kind": "mcq",
+      "skill": "pronunciation",
+      "prompt": {
+        "en": "What does the fourth tone do?",
+        "bn": "চতুর্থ টোন কী করে?"
+      },
+      "options": [
+        "It falls sharply",
+        "It rises",
+        "It stays level and high",
+        "It dips and rises"
+      ],
+      "answer": [
+        "It falls sharply"
+      ],
+      "explanation": {
+        "en": "The fourth tone (à) is a sharp fall.",
+        "bn": "চতুর্থ টোন (à) তীব্রভাবে নামে।"
+      }
+    },
+    {
+      "id": "zh-q-0213",
+      "kind": "mcq",
+      "skill": "vocabulary",
+      "prompt": {
+        "en": "Which word means \"to scold\"?",
+        "bn": "কোন শব্দের অর্থ \"বকা দেওয়া\"?"
+      },
+      "options": [
+        "mā",
+        "má",
+        "mǎ",
+        "mà"
+      ],
+      "answer": [
+        "mà"
+      ],
+      "explanation": {
+        "en": "骂 (mà) means to scold.",
+        "bn": "骂 (mà) মানে বকা দেওয়া।"
+      }
+    },
+    {
+      "id": "zh-q-0214",
+      "kind": "typed",
+      "skill": "pronunciation",
+      "prompt": {
+        "en": "Type the tone number (1-4) of mā.",
+        "bn": "mā-এর টোন সংখ্যা (১-৪) টাইপ করুন।"
+      },
+      "answer": [
+        "1"
+      ],
+      "explanation": {
+        "en": "mā has the level mark ¯: first tone.",
+        "bn": "mā-তে সমতল চিহ্ন ¯ আছে: প্রথম টোন।"
+      }
+    }
+  ]
+}

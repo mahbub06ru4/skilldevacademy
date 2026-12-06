@@ -1,0 +1,536 @@
+{
+  "id": "mm180-l001",
+  "dayId": "mm180-d001",
+  "day": 1,
+  "reviewStatus": "needs-review",
+  "completion": {
+    "assessmentPassPct": 70,
+    "exercisePassPct": 60
+  },
+  "title": {
+    "en": "Welcome: Mandarin, Putonghua and the Chinese writing system",
+    "bn": "স্বাগতম: মান্দারিন, পুতংহুয়া ও চীনা লেখনপদ্ধতি"
+  },
+  "objectives": [
+    {
+      "en": "Explain the difference between Mandarin (Putonghua), Pinyin and Hanzi.",
+      "bn": "মান্দারিন (পুতংহুয়া), পিনইন ও হানজির মধ্যে পার্থক্য ব্যাখ্যা করতে পারা।"
+    },
+    {
+      "en": "Describe how the 180-day course is organised.",
+      "bn": "১৮০ দিনের কোর্সটি কীভাবে সাজানো তা বর্ণনা করতে পারা।"
+    },
+    {
+      "en": "Recognise and say four key terms: 中文, 汉字, 拼音 and 普通话.",
+      "bn": "চারটি মূল শব্দ চিনতে ও বলতে পারা: 中文, 汉字, 拼音 ও 普通话।"
+    }
+  ],
+  "revision": null,
+  "introduction": {
+    "en": "Chinese is a family of related languages and dialects. In this course you will learn Standard Mandarin, called Putonghua (普通话, \"common speech\"), the official standard spoken language of mainland China. It is written with Chinese characters (汉字), and Pinyin (拼音) is the system that spells its sounds with the Latin alphabet.",
+    "bn": "চীনা ভাষা পরস্পর সম্পর্কিত বহু ভাষা ও উপভাষার একটি পরিবার। এই কোর্সে আপনি প্রমিত মান্দারিন শিখবেন, যাকে বলা হয় পুতংহুয়া (普通话, \"সাধারণ কথ্যভাষা\")—মূল চীনের সরকারি প্রমিত কথ্যভাষা। এটি লেখা হয় চীনা অক্ষর (汉字) দিয়ে, আর পিনইন (拼音) হলো লাতিন বর্ণমালা দিয়ে এর ধ্বনি বানান করার পদ্ধতি।"
+  },
+  "theory": [
+    {
+      "heading": {
+        "en": "Spoken and written Chinese",
+        "bn": "কথ্য ও লেখ্য চীনা"
+      },
+      "body": {
+        "en": "Mandarin is the spoken language; Hanzi are the written characters. This course teaches Simplified characters, which are used in mainland China.",
+        "bn": "মান্দারিন হলো কথ্য ভাষা; হানজি হলো লেখার অক্ষর। এই কোর্সে সরলীকৃত (Simplified) অক্ষর শেখানো হয়, যা মূল চীনে ব্যবহৃত হয়।"
+      }
+    },
+    {
+      "heading": {
+        "en": "What Pinyin is",
+        "bn": "পিনইন কী"
+      },
+      "body": {
+        "en": "Pinyin spells Mandarin sounds using Latin letters and tone marks. It is a pronunciation tool for learners; it does not replace Chinese characters.",
+        "bn": "পিনইন লাতিন অক্ষর ও টোন চিহ্ন দিয়ে মান্দারিনের ধ্বনি বানান করে। এটি শিক্ষার্থীর জন্য উচ্চারণের সহায়ক; এটি চীনা অক্ষরের বিকল্প নয়।"
+      }
+    },
+    {
+      "heading": {
+        "en": "Tones",
+        "bn": "টোন (সুরভেদ)"
+      },
+      "body": {
+        "en": "Mandarin syllables carry a tone, a pitch pattern that is part of the word. You will study the four tones and the neutral tone tomorrow.",
+        "bn": "মান্দারিনের প্রতিটি শব্দাংশে একটি টোন থাকে, যা শব্দের অংশ। আগামীকাল আপনি চারটি টোন ও নিরপেক্ষ টোন শিখবেন।"
+      }
+    },
+    {
+      "heading": {
+        "en": "How this course works",
+        "bn": "কোর্সটি কীভাবে চলে"
+      },
+      "body": {
+        "en": "Each day has one lesson of about 60–90 minutes with revision, exercises and a completion assessment. Each week ends with a weekly assessment, and each month with a cumulative examination. You open the next lesson by completing the previous one.",
+        "bn": "প্রতিদিন প্রায় ৬০–৯০ মিনিটের একটি পাঠ থাকে—পুনরালোচনা, অনুশীলনী ও সমাপ্তি মূল্যায়নসহ। প্রতি সপ্তাহের শেষে সাপ্তাহিক মূল্যায়ন এবং প্রতি মাসের শেষে সমষ্টিগত পরীক্ষা হয়। আগের পাঠ শেষ করলে পরের পাঠ খোলে।"
+      }
+    }
+  ],
+  "vocabIds": [
+    "zh-v-001",
+    "zh-v-002",
+    "zh-v-003",
+    "zh-v-004"
+  ],
+  "pronunciation": [
+    {
+      "heading": {
+        "en": "Pinyin letters are not English letters",
+        "bn": "পিনইনের অক্ষর ইংরেজির মতো নয়"
+      },
+      "body": {
+        "en": "Some Pinyin letters sound different from English: for example q and x are not like English \"k\" or \"ks\". You will learn every initial and final step by step in Weeks 1–3. Until then, rely on the audio and on the Pinyin, not on guesses from English spelling.",
+        "bn": "পিনইনের কিছু অক্ষর ইংরেজির চেয়ে আলাদা শোনায়: যেমন q ও x ইংরেজি \"k\" বা \"ks\"-এর মতো নয়। প্রথম থেকে তৃতীয় সপ্তাহে আপনি প্রতিটি ধ্বনি ধাপে ধাপে শিখবেন। ততদিন অনুমান না করে অডিও ও পিনইনের ওপর নির্ভর করুন।"
+      },
+      "examples": [
+        "pīnyīn",
+        "pǔtōnghuà"
+      ]
+    },
+    {
+      "heading": {
+        "en": "About the Bangla pronunciation guide",
+        "bn": "বাংলা উচ্চারণ-নির্দেশিকা সম্পর্কে"
+      },
+      "body": {
+        "en": "The Bangla spelling beside each word is only an approximation. Bangla has no tones, so it cannot show them. Pinyin and the audio are the reliable guides.",
+        "bn": "প্রতিটি শব্দের পাশে বাংলা বানান শুধু আনুমানিক। বাংলায় টোন নেই, তাই তা দেখানো যায় না। নির্ভরযোগ্য নির্দেশিকা হলো পিনইন ও অডিও।"
+      }
+    }
+  ],
+  "characters": [
+    {
+      "text": "中",
+      "reading": "zhōng",
+      "note": {
+        "en": "\"middle, centre\". In 中文 it is part of the word for \"Chinese\".",
+        "bn": "\"মধ্য, কেন্দ্র\"। 中文 শব্দে এটি \"চীনা\" অর্থের অংশ।"
+      }
+    },
+    {
+      "text": "文",
+      "reading": "wén",
+      "note": {
+        "en": "\"writing, language, culture\". 中文 means the Chinese language.",
+        "bn": "\"লিখন, ভাষা, সংস্কৃতি\"। 中文 মানে চীনা ভাষা।"
+      }
+    },
+    {
+      "text": "汉",
+      "reading": "hàn",
+      "note": {
+        "en": "\"Han (the main Chinese ethnic group)\". 汉字 means \"Chinese characters\".",
+        "bn": "\"হান (প্রধান চীনা জাতিগোষ্ঠী)\"। 汉字 মানে \"চীনা অক্ষর\"।"
+      }
+    },
+    {
+      "text": "字",
+      "reading": "zì",
+      "note": {
+        "en": "\"character, written word\".",
+        "bn": "\"অক্ষর, লিখিত শব্দ\"।"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh-gr-001",
+      "heading": {
+        "en": "Language note: Chinese verbs do not conjugate",
+        "bn": "ভাষা-টীকা: চীনা ক্রিয়া রূপ বদলায় না"
+      },
+      "body": {
+        "en": "In Chinese the verb keeps the same form for every person: 我学 (I study) and 他学 (he studies) use the same verb 学. You show who does the action with a separate word, not by changing the verb.",
+        "bn": "চীনা ভাষায় ক্রিয়া সব পুরুষের জন্য একই থাকে: 我学 (আমি শিখি) ও 他学 (সে শেখে)—দুটোতেই একই ক্রিয়া 学। কে কাজটি করছে তা আলাদা শব্দে বোঝানো হয়, ক্রিয়ার রূপ বদলে নয়।"
+      },
+      "examples": [
+        "我学中文。",
+        "他学中文。"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "e1",
+      "text": "我学中文。",
+      "reading": "Wǒ xué Zhōngwén.",
+      "en": "I am learning Chinese.",
+      "bn": "আমি চীনা ভাষা শিখি।",
+      "audioId": null
+    },
+    {
+      "id": "e2",
+      "text": "汉字很有意思。",
+      "reading": "Hànzì hěn yǒu yìsi.",
+      "en": "Chinese characters are very interesting.",
+      "bn": "চীনা অক্ষরগুলো খুব মজার।",
+      "audioId": null
+    },
+    {
+      "id": "e3",
+      "text": "拼音帮助我们读汉字。",
+      "reading": "Pīnyīn bāngzhù wǒmen dú Hànzì.",
+      "en": "Pinyin helps us read Chinese characters.",
+      "bn": "পিনইন আমাদের চীনা অক্ষর পড়তে সাহায্য করে।",
+      "audioId": null
+    },
+    {
+      "id": "e4",
+      "text": "他说普通话。",
+      "reading": "Tā shuō pǔtōnghuà.",
+      "en": "He speaks Putonghua (standard Mandarin).",
+      "bn": "সে পুতংহুয়া (প্রমিত মান্দারিন) বলে।",
+      "audioId": null
+    },
+    {
+      "id": "e5",
+      "text": "他学中文。",
+      "reading": "Tā xué Zhōngwén.",
+      "en": "He is learning Chinese.",
+      "bn": "সে চীনা ভাষা শেখে।",
+      "audioId": null
+    }
+  ],
+  "explanation": {
+    "en": "Today you met the three parts of written and spoken Chinese: Putonghua is the standard spoken language, Hanzi are the characters you read and write, and Pinyin is the Latin-letter spelling that helps you pronounce them. Pinyin supports characters; it does not replace them.",
+    "bn": "আজ আপনি চীনা ভাষার তিনটি অংশ চিনলেন: পুতংহুয়া হলো প্রমিত কথ্যভাষা, হানজি হলো যে অক্ষর পড়া ও লেখা হয়, আর পিনইন হলো লাতিন অক্ষরের বানান যা উচ্চারণে সাহায্য করে। পিনইন অক্ষরকে সহায়তা করে, প্রতিস্থাপন করে না।"
+  },
+  "audioPractice": {
+    "instruction": {
+      "en": "Listen to each word, then repeat it aloud. Use the slow button for a second listen.",
+      "bn": "প্রতিটি শব্দ শুনুন, তারপর জোরে পুনরাবৃত্তি করুন। আবার শুনতে ধীর বোতাম ব্যবহার করুন।"
+    },
+    "vocabIds": [
+      "zh-v-001",
+      "zh-v-002",
+      "zh-v-003",
+      "zh-v-004"
+    ]
+  },
+  "listening": [
+    {
+      "id": "zh-q-0101",
+      "kind": "mcq",
+      "skill": "listening",
+      "prompt": {
+        "en": "Listen and choose the Pinyin you hear.",
+        "bn": "শুনে যে পিনইন শুনলেন তা বেছে নিন।"
+      },
+      "audioText": "中文",
+      "options": [
+        "zhōngwén",
+        "pīnyīn",
+        "hànzì",
+        "pǔtōnghuà"
+      ],
+      "answer": [
+        "zhōngwén"
+      ],
+      "explanation": {
+        "en": "The word is 中文 (zhōngwén), \"Chinese language\".",
+        "bn": "শব্দটি 中文 (zhōngwén), \"চীনা ভাষা\"।"
+      }
+    },
+    {
+      "id": "zh-q-0102",
+      "kind": "mcq",
+      "skill": "listening",
+      "prompt": {
+        "en": "Listen and choose the Pinyin you hear.",
+        "bn": "শুনে যে পিনইন শুনলেন তা বেছে নিন।"
+      },
+      "audioText": "普通话",
+      "options": [
+        "zhōngwén",
+        "pīnyīn",
+        "hànzì",
+        "pǔtōnghuà"
+      ],
+      "answer": [
+        "pǔtōnghuà"
+      ],
+      "explanation": {
+        "en": "The word is 普通话 (pǔtōnghuà), three syllables.",
+        "bn": "শব্দটি 普通话 (pǔtōnghuà), তিন শব্দাংশের।"
+      }
+    }
+  ],
+  "speaking": [
+    {
+      "id": "s1",
+      "prompt": {
+        "en": "Read the four key terms aloud, slowly.",
+        "bn": "চারটি মূল শব্দ ধীরে ধীরে জোরে পড়ুন।"
+      },
+      "target": "中文 汉字 拼音 普通话",
+      "reading": "Zhōngwén, hànzì, pīnyīn, pǔtōnghuà",
+      "en": "Chinese language, Chinese characters, Pinyin, Putonghua",
+      "bn": "চীনা ভাষা, চীনা অক্ষর, পিনইন, পুতংহুয়া"
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "en": "Say the sentence aloud.",
+        "bn": "বাক্যটি জোরে বলুন।"
+      },
+      "target": "他说普通话。",
+      "reading": "Tā shuō pǔtōnghuà.",
+      "en": "He speaks Putonghua.",
+      "bn": "সে পুতংহুয়া বলে।"
+    }
+  ],
+  "reading": {
+    "passage": {
+      "text": "我学中文。他说普通话。拼音帮助我们读汉字。",
+      "reading": "Wǒ xué Zhōngwén. Tā shuō pǔtōnghuà. Pīnyīn bāngzhù wǒmen dú Hànzì.",
+      "en": "I am learning Chinese. He speaks Putonghua. Pinyin helps us read Chinese characters.",
+      "bn": "আমি চীনা ভাষা শিখি। সে পুতংহুয়া বলে। পিনইন আমাদের চীনা অক্ষর পড়তে সাহায্য করে।"
+    },
+    "questions": [
+      {
+        "id": "zh-q-0103",
+        "kind": "mcq",
+        "skill": "reading",
+        "prompt": {
+          "en": "What does he speak?",
+          "bn": "সে কী বলে?"
+        },
+        "options": [
+          "Putonghua (standard Mandarin)",
+          "Pinyin",
+          "Hanzi",
+          "English"
+        ],
+        "answer": [
+          "Putonghua (standard Mandarin)"
+        ],
+        "explanation": {
+          "en": "The second sentence says 他说普通话: he speaks Putonghua.",
+          "bn": "দ্বিতীয় বাক্যে বলা হয়েছে 他说普通话: সে পুতংহুয়া বলে।"
+        }
+      },
+      {
+        "id": "zh-q-0104",
+        "kind": "mcq",
+        "skill": "reading",
+        "prompt": {
+          "en": "What does Pinyin help us do?",
+          "bn": "পিনইন আমাদের কী করতে সাহায্য করে?"
+        },
+        "options": [
+          "Read Chinese characters",
+          "Cook food",
+          "Count money",
+          "Travel by train"
+        ],
+        "answer": [
+          "Read Chinese characters"
+        ],
+        "explanation": {
+          "en": "拼音帮助我们读汉字: Pinyin helps us read Chinese characters.",
+          "bn": "拼音帮助我们读汉字: পিনইন আমাদের চীনা অক্ষর পড়তে সাহায্য করে।"
+        }
+      }
+    ]
+  },
+  "writing": [
+    {
+      "id": "zh-q-0105",
+      "kind": "typed",
+      "skill": "writing",
+      "prompt": {
+        "en": "Type the Pinyin for 汉字 (tone marks or tone numbers, e.g. han4zi4).",
+        "bn": "汉字-এর পিনইন টাইপ করুন (টোন চিহ্ন বা টোন সংখ্যা, যেমন han4zi4)।"
+      },
+      "answer": [
+        "hànzì"
+      ],
+      "explanation": {
+        "en": "汉字 is hànzì: both syllables take the fourth tone.",
+        "bn": "汉字 হলো hànzì: দুটি শব্দাংশেই চতুর্থ টোন।"
+      }
+    },
+    {
+      "id": "zh-q-0106",
+      "kind": "typed",
+      "skill": "writing",
+      "prompt": {
+        "en": "Type the Chinese characters for \"Chinese language\" (use a Chinese input method).",
+        "bn": "\"চীনা ভাষা\"-র চীনা অক্ষর টাইপ করুন (চীনা ইনপুট পদ্ধতি ব্যবহার করুন)।"
+      },
+      "answer": [
+        "中文"
+      ],
+      "explanation": {
+        "en": "The characters are 中文 (zhōngwén). Stroke-by-stroke writing practice comes later in the course.",
+        "bn": "অক্ষরগুলো 中文 (zhōngwén)। স্ট্রোক ধরে লেখার অনুশীলন কোর্সের পরের অংশে আসবে।"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "zh-q-0107",
+      "kind": "mcq",
+      "skill": "vocabulary",
+      "prompt": {
+        "en": "What is Pinyin?",
+        "bn": "পিনইন কী?"
+      },
+      "options": [
+        "A system that spells Mandarin sounds with Latin letters",
+        "A type of Chinese character",
+        "A regional Chinese dialect",
+        "A tone mark"
+      ],
+      "answer": [
+        "A system that spells Mandarin sounds with Latin letters"
+      ],
+      "explanation": {
+        "en": "Pinyin is a phonetic spelling system, not a script that replaces characters.",
+        "bn": "পিনইন একটি ধ্বনিভিত্তিক বানান পদ্ধতি; এটি অক্ষরের বিকল্প লিপি নয়।"
+      }
+    },
+    {
+      "id": "zh-q-0108",
+      "kind": "mcq",
+      "skill": "vocabulary",
+      "prompt": {
+        "en": "Which word means \"Chinese characters\"?",
+        "bn": "কোন শব্দের অর্থ \"চীনা অক্ষর\"?"
+      },
+      "options": [
+        "hànzì",
+        "pīnyīn",
+        "pǔtōnghuà",
+        "zhōngwén"
+      ],
+      "answer": [
+        "hànzì"
+      ],
+      "explanation": {
+        "en": "汉字 (hànzì) means Chinese characters; 中文 means the language.",
+        "bn": "汉字 (hànzì) মানে চীনা অক্ষর; 中文 মানে ভাষা।"
+      }
+    },
+    {
+      "id": "zh-q-0109",
+      "kind": "mcq",
+      "skill": "grammar",
+      "prompt": {
+        "en": "Which script does this course teach?",
+        "bn": "এই কোর্সে কোন লিপি শেখানো হয়?"
+      },
+      "options": [
+        "Simplified Chinese characters",
+        "Traditional Chinese characters",
+        "Pinyin only",
+        "Latin letters only"
+      ],
+      "answer": [
+        "Simplified Chinese characters"
+      ],
+      "explanation": {
+        "en": "The course uses Simplified characters, as used in mainland China.",
+        "bn": "কোর্সটি সরলীকৃত অক্ষর ব্যবহার করে, যা মূল চীনে প্রচলিত।"
+      }
+    },
+    {
+      "id": "zh-q-0110",
+      "kind": "typed",
+      "skill": "characters",
+      "prompt": {
+        "en": "Type the Pinyin for 普通话.",
+        "bn": "普通话-এর পিনইন টাইপ করুন।"
+      },
+      "answer": [
+        "pǔtōnghuà"
+      ],
+      "explanation": {
+        "en": "普通话 is pǔtōnghuà: third, first and fourth tones.",
+        "bn": "普通话 হলো pǔtōnghuà: তৃতীয়, প্রথম ও চতুর্থ টোন।"
+      }
+    }
+  ],
+  "homework": [
+    {
+      "en": "Say the four key terms aloud five times, using the audio as a model.",
+      "bn": "অডিওকে আদর্শ ধরে চারটি মূল শব্দ পাঁচবার জোরে বলুন।"
+    },
+    {
+      "en": "Write the Pinyin of each term on paper from memory, then check it against the vocabulary list.",
+      "bn": "কাগজে স্মৃতি থেকে প্রতিটি শব্দের পিনইন লিখুন, তারপর শব্দতালিকার সঙ্গে মিলিয়ে দেখুন।"
+    },
+    {
+      "en": "Think of one reason you are learning Chinese and say it in your own language: it will be your goal for the 180 days.",
+      "bn": "আপনি কেন চীনা শিখছেন তার একটি কারণ নিজের ভাষায় বলুন: এটিই হবে ১৮০ দিনের লক্ষ্য।"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "zh-q-0111",
+      "kind": "mcq",
+      "skill": "vocabulary",
+      "prompt": {
+        "en": "Which statement is true?",
+        "bn": "কোন বিবৃতিটি সত্য?"
+      },
+      "options": [
+        "Pinyin helps you pronounce Chinese but does not replace characters",
+        "Pinyin replaces Chinese characters",
+        "Putonghua is a kind of character",
+        "Hanzi is a tone mark"
+      ],
+      "answer": [
+        "Pinyin helps you pronounce Chinese but does not replace characters"
+      ],
+      "explanation": {
+        "en": "Pinyin is a pronunciation aid; Hanzi are the writing system.",
+        "bn": "পিনইন উচ্চারণের সহায়ক; হানজি হলো লেখনপদ্ধতি।"
+      }
+    },
+    {
+      "id": "zh-q-0112",
+      "kind": "typed",
+      "skill": "characters",
+      "prompt": {
+        "en": "Type the Pinyin for 中文.",
+        "bn": "中文-এর পিনইন টাইপ করুন।"
+      },
+      "answer": [
+        "zhōngwén"
+      ],
+      "explanation": {
+        "en": "中文 is zhōngwén: first tone then second tone.",
+        "bn": "中文 হলো zhōngwén: প্রথম টোন, তারপর দ্বিতীয় টোন।"
+      }
+    },
+    {
+      "id": "zh-q-0113",
+      "kind": "mcq",
+      "skill": "vocabulary",
+      "prompt": {
+        "en": "Which term means the standard spoken Mandarin of mainland China?",
+        "bn": "মূল চীনের প্রমিত কথ্য মান্দারিনকে কোন শব্দ বোঝায়?"
+      },
+      "options": [
+        "pǔtōnghuà",
+        "hànzì",
+        "pīnyīn",
+        "zhōng"
+      ],
+      "answer": [
+        "pǔtōnghuà"
+      ],
+      "explanation": {
+        "en": "普通话 (pǔtōnghuà) is Putonghua, standard Mandarin.",
+        "bn": "普通话 (pǔtōnghuà) মানে পুতংহুয়া, প্রমিত মান্দারিন।"
+      }
+    }
+  ]
+}

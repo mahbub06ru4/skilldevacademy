@@ -1,0 +1,99 @@
+[
+  {
+    "id": "zh-v-005",
+    "text": "妈妈",
+    "reading": "mā ma",
+    "en": "mum; mother",
+    "bn": "মা",
+    "bnPron": "মা মা",
+    "category": "noun",
+    "audioId": null,
+    "example": {
+      "text": "我妈妈很好。",
+      "reading": "Wǒ māma hěn hǎo.",
+      "en": "My mum is well.",
+      "bn": "আমার মা ভালো আছেন।",
+      "audioId": null
+    },
+    "sourceId": "src-authored-mm180",
+    "verification": "needs-review",
+    "extra": {
+      "tones": [
+        1,
+        5
+      ]
+    }
+  },
+  {
+    "id": "zh-v-006",
+    "text": "麻",
+    "reading": "má",
+    "en": "hemp; numb, tingling",
+    "bn": "শণ; অসাড়, ঝিনঝিনে",
+    "bnPron": "মা (সুর ওপরে ওঠে)",
+    "category": "noun / adjective",
+    "audioId": null,
+    "example": {
+      "text": "花椒很麻。",
+      "reading": "Huājiāo hěn má.",
+      "en": "Sichuan peppercorns are mouth-numbing.",
+      "bn": "সিচুয়ান গোলমরিচ মুখ অসাড় করে দেয়।",
+      "audioId": null
+    },
+    "sourceId": "src-authored-mm180",
+    "verification": "needs-review",
+    "extra": {
+      "tones": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "zh-v-007",
+    "text": "马",
+    "reading": "mǎ",
+    "en": "horse",
+    "bn": "ঘোড়া",
+    "bnPron": "মা (সুর নিচে নেমে আবার ওঠে)",
+    "category": "noun",
+    "audioId": null,
+    "example": {
+      "text": "这是一匹马。",
+      "reading": "Zhè shì yì pǐ mǎ.",
+      "en": "This is a horse.",
+      "bn": "এটি একটি ঘোড়া।",
+      "audioId": null
+    },
+    "sourceId": "src-authored-mm180",
+    "verification": "needs-review",
+    "extra": {
+      "tones": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "zh-v-008",
+    "text": "骂",
+    "reading": "mà",
+    "en": "to scold; to swear at",
+    "bn": "বকা দেওয়া; গালি দেওয়া",
+    "bnPron": "মা (সুর ওপর থেকে নিচে নামে)",
+    "category": "verb",
+    "audioId": null,
+    "example": {
+      "text": "不要骂人。",
+      "reading": "Bú yào mà rén.",
+      "en": "Do not swear at people.",
+      "bn": "মানুষকে গালি দিও না।",
+      "audioId": null
+    },
+    "sourceId": "src-authored-mm180",
+    "verification": "needs-review",
+    "extra": {
+      "tones": [
+        4
+      ]
+    }
+  }
+]
