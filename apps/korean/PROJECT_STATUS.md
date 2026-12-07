@@ -90,3 +90,10 @@ All of it: unit titles for Book 1 (English titles are ours), culture topics read
 - Everything is draft and needs Korean and Bangla review. No audio.
 
 ## Next: lessons 9 to 30 (rest of Book 1), then Phase 5 (Book 2, lessons 31 to 60)
+
+## Assessment pages (built 2026-12-07, not yet deployed)
+- [x] `/weekly`: 24 weekly tests (10 questions each, 8 in week 1) built from the lessons taught in that week's plan days; weeks 22 to 24 and month-6 padding use earlier lessons. Saved as `exam-asm-wN`.
+- [x] `/monthly`: 6 monthly assessments (20 questions: up to 14 from the month's lessons, the rest from earlier months). Saved as `exam-asm-mN`.
+- [x] `/exam`: 5 reading-section practice papers, 20 questions in 25 minutes (6 vocabulary, 8 grammar, 6 reading), no feedback until hand-in, auto hand-in at time-out, marks estimated out of 50 (unofficial). Saved as `exam-mock-reading-N`; the dashboard counts them as practice exams.
+- Limits: no listening section (no audio); no official reading passages or pictures; the reading pool is only the 58 short reading questions of the lessons, so papers repeat questions across papers; all questions are our own drafts. Sets are deterministic (same every time).
+- Still not built: Listening, Reading, Picture Learning, Workplace Korean, Safety, Flashcards, Progress and Badges, Notebook.
