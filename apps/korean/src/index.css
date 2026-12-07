@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens. Colours are space-separated RGB triplets so Tailwind opacity utilities work. */
+@layer base {
+  :root {
+    --background: 250 249 247;
+    --foreground: 28 25 23;
+    --card: 255 255 255;
+    --muted: 241 238 234;
+    --muted-foreground: 87 83 78;
+    --border: 226 221 214;
+    --primary: 30 64 175;          /* deep blue, about 8.7:1 on white */
+    --primary-foreground: 255 255 255;
+    --accent: 185 28 28;           /* Korean-flag-inspired red, AA on card */
+    --accent-soft: 254 226 226;
+    --success: 22 101 52;
+    --danger: 185 28 28;
+    --ring: 30 64 175;
+  }
+  .dark {
+    --background: 20 18 17;
+    --foreground: 245 242 238;
+    --card: 31 28 26;
+    --muted: 44 40 37;
+    --muted-foreground: 190 183 175;
+    --border: 63 58 53;
+    --primary: 147 197 253;
+    --primary-foreground: 15 23 42;
+    --accent: 252 165 165;
+    --accent-soft: 69 26 26;
+    --success: 110 214 150;
+    --danger: 248 150 150;
+    --ring: 147 197 253;
+  }
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter Variable', 'Noto Sans KR Variable', 'Noto Sans Bengali Variable', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+  :lang(ko), .font-hangul { font-family: 'Noto Sans KR Variable', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+  :lang(bn), .font-bangla { font-family: 'Noto Sans Bengali Variable', 'Inter Variable', sans-serif; }
+  :focus-visible { @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer utilities {
+  }

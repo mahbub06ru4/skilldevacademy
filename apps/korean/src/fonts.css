@@ -1,0 +1,4 @@
+/* Self-hosted OFL fonts. Loaded after first paint (see main.tsx) so the unicode-range @font-face rules never block rendering. */
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/noto-sans-kr';
+@import '@fontsource-variable/noto-sans-bengali';

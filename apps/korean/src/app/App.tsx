@@ -1,0 +1,46 @@
+import { lazy } from 'react';
+import { Route, Routes } from 'react-router-dom';
+import { AppShell } from '@/app/AppShell';
+import { NAV } from '@/app/nav';
+import { Home } from '@/pages/Home';
+import { ComingSoon } from '@/pages/ComingSoon';
+import { NotFound } from '@/pages/NotFound';
+
+const Curriculum = lazy(() => import('@/pages/Curriculum').then((m) => ({ default: m.Curriculum })));
+const HangulPage = lazy(() => import('@/features/hangul/HangulPage').then((m) => ({ default: m.HangulPage })));
+const LessonIndex = lazy(() => import('@/features/lessons/LessonPages').then((m) => ({ default: m.LessonIndex })));
+const LessonPage = lazy(() => import('@/features/lessons/LessonPages').then((m) => ({ default: m.LessonPage })));
+const VocabularyPage = lazy(() => import('@/features/lessons/ReferencePages').then((m) => ({ default: m.VocabularyPage })));
+const GrammarPage = lazy(() => import('@/features/lessons/ReferencePages').then((m) => ({ default: m.GrammarPage })));
+const QuizPage = lazy(() => import('@/features/lessons/ReferencePages').then((m) => ({ default: m.QuizPage })));
+const BanglaKorean = lazy(() => import('@/pages/BanglaKorean').then((m) => ({ default: m.BanglaKorean })));
+const Dashboard = lazy(() => import('@/features/progress/Dashboard').then((m) => ({ default: m.Dashboard })));
+const EpsInfo = lazy(() => import('@/pages/EpsInfo').then((m) => ({ default: m.EpsInfo })));
+const ExamFormat = lazy(() => import('@/pages/ExamFormat').then((m) => ({ default: m.ExamFormat })));
+const Settings = lazy(() => import('@/pages/Settings').then((m) => ({ default: m.Settings })));
+
+export function App() {
+  return (
+    <Routes>
+      <Route element={<AppShell />}>
+        <Route index element={<Home />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/curriculum" element={<Curriculum />} />
+        <Route path="/lesson" element={<LessonIndex />} />
+        <Route path="/lesson/:unit" element={<LessonPage />} />
+        <Route path="/vocabulary" element={<VocabularyPage />} />
+        <Route path="/grammar" element={<GrammarPage />} />
+        <Route path="/quiz" element={<QuizPage />} />
+        <Route path="/bangla-korean" element={<BanglaKorean />} />
+        <Route path="/hangul" element={<HangulPage />} />
+        <Route path="/eps-info" element={<EpsInfo />} />
+        <Route path="/exam-format" element={<ExamFormat />} />
+        <Route path="/settings" element={<Settings />} />
+        {NAV.filter((n) => n.phase).map((n) => (
+          <Route key={n.path} path={n.path} element={<ComingSoon item={n} />} />
+        ))}
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
+  );
+}

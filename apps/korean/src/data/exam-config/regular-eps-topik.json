@@ -1,0 +1,30 @@
+{
+  "id": "regular-eps-topik",
+  "name": "Regular EPS-TOPIK",
+  "version": "portal-page-2026-12-07",
+  "effectiveDate": null,
+  "lastVerified": "2026-12-07",
+  "sourceUrls": [
+    "https://epstopik.hrdkorea.or.kr/epstopik/abot/exam/selectTopikDesc.do?lang=en",
+    "https://epstopik.hrdkorea.or.kr/epstopik/abot/exam/selectStandardDesc.do?lang=en"
+  ],
+  "totalQuestions": 40,
+  "totalMarks": 100,
+  "totalMinutes": 50,
+  "sections": [
+    {
+      "id": "reading", "questions": 20, "marks": 50, "minutes": 25,
+      "questionTypes": ["object-situation-description", "vocabulary-grammar", "practical-data-information", "comprehension"]
+    },
+    {
+      "id": "listening", "questions": 20, "marks": 50, "minutes": 25,
+      "questionTypes": ["sound-notation", "visual-material", "conversation", "conversation-story"]
+    }
+  ],
+  "notes": [
+    "Four-option multiple choice in both sections.",
+    "The official pages show no effective date for this format.",
+    "Industry-specific rules are not stated for the regular test on the pages read."
+  ],
+  "passRule": "Relative evaluation: score above the lowest score per industry, then in order of merit within the selecting number. This course does not predict or promise results."
+}

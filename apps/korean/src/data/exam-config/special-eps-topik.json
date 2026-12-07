@@ -1,0 +1,24 @@
+{
+  "id": "special-eps-topik",
+  "name": "Special EPS-TOPIK",
+  "version": "portal-page-2026-12-07",
+  "effectiveDate": null,
+  "lastVerified": "2026-12-07",
+  "sourceUrls": ["https://epstopik.hrdkorea.or.kr/epstopik/abot/exam/selectTopikDescSpecial.do?lang=en"],
+  "totalQuestions": 40,
+  "totalMarks": 200,
+  "totalMinutes": 50,
+  "sections": [
+    {
+      "id": "reading", "questions": 20, "marks": 100, "minutes": 25,
+      "questionTypes": ["job-related (8, manufacturing only)", "common (12; all 20 for other industries)"]
+    },
+    { "id": "listening", "questions": 20, "marks": 100, "minutes": 25, "questionTypes": ["listening"] }
+  ],
+  "notes": [
+    "For re-employed workers who left voluntarily within their stay period (departure on or after 2010-01-01).",
+    "Job-related questions come from 8 job classification categories (names not yet read from the official job-question file).",
+    "Delivered as CBT and UBT per the portal page."
+  ],
+  "passRule": "Candidates scoring 120 points or higher are selected by quota. Read the full official page before relying on this."
+}
