@@ -1,6 +1,6 @@
 # PROJECT_STATUS: Mandarin Mastery 180
 
-Last updated: Phase 13 built and locally verified (awaiting approval to commit/push)
+Last updated: Phase 13 complete: committed (e4e6241), pushed, live at skilldevacademy.khoozo.com/chinese/
 
 ## Decisions
 - Four separate sites (chinese, japanese, korean, german) sharing `../packages/core` (types, validators; engines move there as they are built).
