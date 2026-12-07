@@ -556,6 +556,19 @@ Do not create fake audio controls that do nothing.
 
 If browser speech synthesis is used, explain its limitations and avoid presenting it as native German-speaker audio.
 
+## AUDIO & VOICE STANDARD (applies to every SkillDev language site; highest priority for language learning)
+
+Hearing and speaking the language is the most important part of learning it. Every German word, example sentence, grammar example and dialogue line must have working audio. The same implementation is used on the Chinese and Korean sites (`src/lib/audio.ts`, a `Speak`/audio control component, `content/audio-manifest.json`) and must be reused here:
+
+1. Listen and Slow buttons next to every German word, example sentence, grammar example, dialogue line and flashcard.
+2. Playback order: (a) a recorded native file from the audio manifest; else (b) the browser's `de-DE` speech voice, clearly labelled "Synthetic voice, not a native recording"; else (c) an explicit "Audio unavailable on this device" message. Never silently substitute another language's voice. Never show a control that does nothing.
+3. Slow speed uses a learner setting (default 0.6x), with pitch preserved for files.
+4. The audio manifest starts empty; native recordings can be dropped in later with no code change. Never create or claim fake or official recordings.
+5. Listening exercises must be honest about voice quality: synthetic voices can mispronounce, so exercises whose answers depend on the sound must say so, and real recordings take priority when they exist.
+6. Tests: the no-voice message, the de-DE voice selection, the Slow rate, and the synthetic label (using a mocked speech engine, as on the Chinese and Korean sites). Do not claim to have heard the voice unless it was actually heard.
+7. Do not claim pronunciation scoring. Recording and self-check only, unless a real assessment engine is integrated.
+
+
 ## C. SCHREIBEN — WRITING
 
 Teach progressive writing.

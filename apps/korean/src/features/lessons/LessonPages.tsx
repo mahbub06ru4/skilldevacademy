@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
+import { Speak } from '@/components/Speak';
 import { BD_LESSONS, bdLesson, lessonDay } from '@/data/curriculum/bd-edition';
 import { LESSONS, lessonByUnit } from '@/data/lessons';
 import { getAllLessonProgress, saveLessonProgress } from '@/lib/db';
@@ -99,9 +100,9 @@ export function LessonPage() {
           {lesson.vocabulary.map((v) => (
             <li key={v.id}>
               <Card className="h-full space-y-1 p-3">
-                <p><Ko className="text-2xl font-semibold">{v.ko}</Ko> <span className="text-sm text-muted-foreground">{v.romanization}</span></p>
+                <p><Ko className="text-2xl font-semibold">{v.ko}</Ko> <span className="text-sm text-muted-foreground">{v.romanization}</span> <Speak text={v.ko} /></p>
                 <p className="text-sm"><Tr bn={v.bn} en={v.en} /></p>
-                <p className="border-t border-border pt-1 text-sm"><Ko>{v.example.ko}</Ko><Tr bn={v.example.bn} en={v.example.en} /></p>
+                <p className="border-t border-border pt-1 text-sm"><Ko>{v.example.ko}</Ko> <Speak text={v.example.ko} /><Tr bn={v.example.bn} en={v.example.en} /></p>
               </Card>
             </li>
           ))}
@@ -116,7 +117,7 @@ export function LessonPage() {
             <p className="text-sm"><strong>Form:</strong> <Ko>{g.form}</Ko></p>
             <p className="text-sm"><Tr bn={g.bn} en={g.en} /></p>
             {!l.en && <p className="sr-only">{g.en}</p>}
-            <ul className="space-y-1 text-sm">{g.examples.map((x) => <li key={x.ko}><Ko className="text-lg">{x.ko}</Ko><Tr bn={x.bn} en={x.en} /></li>)}</ul>
+            <ul className="space-y-1 text-sm">{g.examples.map((x) => <li key={x.ko}><Ko className="text-lg">{x.ko}</Ko> <Speak text={x.ko} /><Tr bn={x.bn} en={x.en} /></li>)}</ul>
             <div className="text-sm"><strong>Common mistakes</strong><ul className="list-disc pl-5">{g.commonMistakes.map((m) => <li key={m}>{m}</li>)}</ul></div>
           </Card>
         ))}
@@ -127,7 +128,7 @@ export function LessonPage() {
         {lesson.dialogues.map((d) => (
           <Card key={d.id} className="space-y-2">
             <h3 className="font-semibold">{d.title}</h3>
-            <ul className="space-y-2">{d.lines.map((ln, n) => <li key={n}><span className="mr-2 text-sm font-semibold">{ln.speaker}</span><Ko className="text-lg">{ln.ko}</Ko><Tr bn={ln.bn} en={ln.en} /></li>)}</ul>
+            <ul className="space-y-2">{d.lines.map((ln, n) => <li key={n}><span className="mr-2 text-sm font-semibold">{ln.speaker}</span><Ko className="text-lg">{ln.ko}</Ko> <Speak text={ln.ko} label={`${ln.speaker}: ${ln.ko}`} /><Tr bn={ln.bn} en={ln.en} /></li>)}</ul>
           </Card>
         ))}
       </section>

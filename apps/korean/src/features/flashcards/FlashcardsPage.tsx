@@ -6,6 +6,7 @@ import { ALL_VOCAB, LESSONS } from '@/data/lessons';
 import { bdLesson } from '@/data/curriculum/bd-edition';
 import { getAllSrs, putSrs } from '@/lib/db';
 import { Ko, Tr } from '@/features/lessons/show';
+import { Speak } from '@/components/Speak';
 import { buildQueue, cardId, GRADES, newCard, previewDays, review, studyWords, type Grade } from './srs';
 
 const STUDY_WORDS = studyWords(ALL_VOCAB);
@@ -105,11 +106,12 @@ function Session({ ids, saved, onSaved, onExit }: { ids: string[]; saved: SrsCar
       <p className="text-sm text-muted-foreground" aria-live="polite">{queue.length} {queue.length === 1 ? 'card' : 'cards'} left · {card.reps === 0 && card.intervalDays === 0 && !card.lastReviewedAt ? 'new word' : 'review'}</p>
       <div className="rounded-xl border border-border p-6 text-center" data-testid="card">
         <Ko className="text-4xl">{v.ko}</Ko>
+        <div className="mt-2"><Speak text={v.ko} /></div>
         {shown && (
           <div className="mt-4 space-y-1">
             <p className="text-muted-foreground">{v.romanization}</p>
             <Tr bn={v.bn} en={v.en} />
-            <p className="pt-2 text-sm"><Ko className="text-lg">{v.example.ko}</Ko></p>
+            <p className="pt-2 text-sm"><Ko className="text-lg">{v.example.ko}</Ko> <Speak text={v.example.ko} /></p>
             <Tr bn={v.example.bn} en={v.example.en} />
           </div>
         )}

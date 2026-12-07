@@ -911,7 +911,7 @@ Implement:
 
 Use official IRODORI audio where licensing permits.
 Use verified Japanese native recordings for additional content.
-Do not use generic browser TTS as a replacement for authentic Japanese listening material.
+Browser TTS may be used only as the clearly labelled fallback described in the AUDIO & VOICE STANDARD below, never as a replacement for authentic Japanese listening material and never presented as official audio.
 If an audio file is unavailable:
 
 * Mark it as unavailable.
@@ -931,6 +931,18 @@ Each record should include:
 * License status.
 * Related lesson.
 * Verification status.
+
+## AUDIO & VOICE STANDARD (applies to every SkillDev language site; highest priority for language learning)
+
+Hearing and speaking the language is the most important part of learning it. Every Japanese word, example sentence, grammar example and dialogue line must have working audio. The same implementation is used on the Chinese and Korean sites (`src/lib/audio.ts`, a `Speak`/audio control component, `content/audio-manifest.json`) and must be reused here:
+
+1. Listen and Slow buttons next to every Japanese word, example sentence, grammar example, dialogue line and flashcard.
+2. Playback order: (a) a recorded native file from the audio manifest; else (b) the browser's `ja-JP` speech voice, clearly labelled "Synthetic voice, not a native recording"; else (c) an explicit "Audio unavailable on this device" message. Never silently substitute another language's voice. Never show a control that does nothing.
+3. Slow speed uses a learner setting (default 0.6x), with pitch preserved for files.
+4. The audio manifest starts empty; native recordings can be dropped in later with no code change. Never create or claim fake or official recordings.
+5. Listening exercises must be honest about voice quality: synthetic voices can mispronounce, so exercises whose answers depend on the sound must say so, and real recordings take priority when they exist.
+6. Tests: the no-voice message, the ja-JP voice selection, the Slow rate, and the synthetic label (using a mocked speech engine, as on the Chinese and Korean sites). Do not claim to have heard the voice unless it was actually heard.
+7. Do not claim pronunciation scoring. Recording and self-check only, unless a real assessment engine is integrated.
 
 Speaking practice
 Although JLPT and JFT-Basic are not oral examinations, include speaking practice for practical communication.
