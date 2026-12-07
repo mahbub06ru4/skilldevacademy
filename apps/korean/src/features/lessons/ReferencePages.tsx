@@ -25,7 +25,7 @@ export function VocabularyPage() {
           {LESSONS.map((x) => <option key={x.id} value={x.id}>{unitName(x.id)}</option>)}
         </select>
       </label>
-      <div className="overflow-x-auto">
+      <div className="overflow-x-auto" role="region" aria-label="Vocabulary table" tabIndex={0}>
         <table className="w-full text-left text-sm">
           <caption className="sr-only">Vocabulary list</caption>
           <thead><tr className="border-b border-border"><th scope="col" className="py-1 pr-3">Korean</th><th scope="col" className="pr-3">Romanization</th>{l.bn && <th scope="col" className="pr-3">বাংলা</th>}{l.en && <th scope="col" className="pr-3">English</th>}<th scope="col">Unit</th></tr></thead>

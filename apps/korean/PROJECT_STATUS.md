@@ -106,3 +106,6 @@ All of it: unit titles for Book 1 (English titles are ours), culture topics read
 
 ## Progress & Badges
 `/progress` (`src/features/progress/badges.ts`, `ProgressPage.tsx`): 6 skill bars and 17 milestone badges computed from saved lessons, attempts, flashcards and notes. Pass mark 70% is our own. Badges are motivation only, not certificates. The dashboard's syllabus card now shows the real written count (58) and links here. Fixed a race in the flashcards test and added a double-click guard on grading. Not deployed yet.
+
+## Reading, Workplace Korean, Safety
+`/reading`, `/workplace`, `/safety` (`src/features/topics`): fixed 10-question sets cut from the existing lesson questions, no new content. Reading = the 59 reading-skill questions (dialogue/notice comprehension) from all lessons. Workplace = lessons 36-47 and 50 (104 questions, 156 words). Safety = lessons 48, 49, 59, 60 (32 questions, 48 words); the page says it is language practice, not safety training, and explains no safety-sign meaning. Laws and pay (lessons 51-58) are in none of these. Attempts are saved as `topic-<name>-set<N>`. Limits: no real notices, signs, schedules or pictures yet; no audio. Not deployed yet.

@@ -19,6 +19,9 @@ const ExamPage = lazy(() => import('@/features/assess/AssessPages').then((m) => 
 const FlashcardsPage = lazy(() => import('@/features/flashcards/FlashcardsPage').then((m) => ({ default: m.FlashcardsPage })));
 const NotebookPage = lazy(() => import('@/features/notebook/NotebookPage').then((m) => ({ default: m.NotebookPage })));
 const ProgressPage = lazy(() => import('@/features/progress/ProgressPage').then((m) => ({ default: m.ProgressPage })));
+const ReadingPage = lazy(() => import('@/features/topics/TopicPages').then((m) => ({ default: m.ReadingPage })));
+const WorkplacePage = lazy(() => import('@/features/topics/TopicPages').then((m) => ({ default: m.WorkplacePage })));
+const SafetyPage = lazy(() => import('@/features/topics/TopicPages').then((m) => ({ default: m.SafetyPage })));
 const BanglaKorean = lazy(() => import('@/pages/BanglaKorean').then((m) => ({ default: m.BanglaKorean })));
 const Dashboard = lazy(() => import('@/features/progress/Dashboard').then((m) => ({ default: m.Dashboard })));
 const EpsInfo = lazy(() => import('@/pages/EpsInfo').then((m) => ({ default: m.EpsInfo })));
@@ -40,6 +43,9 @@ export function App() {
         <Route path="/weekly" element={<WeeklyPage />} />
         <Route path="/monthly" element={<MonthlyPage />} />
         <Route path="/exam" element={<ExamPage />} />
+        <Route path="/reading" element={<ReadingPage />} />
+        <Route path="/workplace" element={<WorkplacePage />} />
+        <Route path="/safety" element={<SafetyPage />} />
         <Route path="/progress" element={<ProgressPage />} />
         <Route path="/notebook" element={<NotebookPage />} />
         <Route path="/flashcards" element={<FlashcardsPage />} />
