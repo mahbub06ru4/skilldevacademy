@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { SrsCard } from '@skilldev/core';
 import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
@@ -69,12 +69,14 @@ function Session({ ids, saved, onSaved, onExit }: { ids: string[]; saved: SrsCar
   const [shown, setShown] = useState(false);
   const [reviewed, setReviewed] = useState(0);
   const [cards, setCards] = useState(() => new Map(saved.map((c) => [c.itemId, c])));
+  const busy = useRef(false);
   const id = queue[0];
   const v = ALL_VOCAB.find((x) => x.id === id);
   const card = v ? (cards.get(cardId(v)) ?? newCard(cardId(v), Date.now())) : undefined;
 
   const grade = useCallback(async (g: Grade) => {
-    if (!v || !card) return;
+    if (!v || !card || busy.current) return;
+    busy.current = true;
     const next = review(card, g, Date.now());
     await putSrs(next);
     const map = new Map(cards).set(next.itemId, next);
@@ -84,6 +86,7 @@ function Session({ ids, saved, onSaved, onExit }: { ids: string[]; saved: SrsCar
     setShown(false);
     // "Again" goes to the back of this session's queue; everything else leaves it.
     setQueue((q) => (g === 'again' ? [...q.slice(1), q[0]] : q.slice(1)));
+    busy.current = false;
   }, [v, card, cards, onSaved]);
 
   if (!v || !card) {

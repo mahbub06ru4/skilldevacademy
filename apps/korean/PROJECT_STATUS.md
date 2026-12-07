@@ -103,3 +103,6 @@ All of it: unit titles for Book 1 (English titles are ours), culture topics read
 
 ## Notebook
 `/notebook` (`src/features/notebook`): personal notes in the `notebook` store (already in backup/restore). Add, edit, search, delete with inline confirmation. A note may name a Korean word; if it matches a lesson word its Bangla/English meaning is shown. Limits: text only, no tags or folders, local to one browser. Not deployed yet.
+
+## Progress & Badges
+`/progress` (`src/features/progress/badges.ts`, `ProgressPage.tsx`): 6 skill bars and 17 milestone badges computed from saved lessons, attempts, flashcards and notes. Pass mark 70% is our own. Badges are motivation only, not certificates. The dashboard's syllabus card now shows the real written count (58) and links here. Fixed a race in the flashcards test and added a double-click guard on grading. Not deployed yet.

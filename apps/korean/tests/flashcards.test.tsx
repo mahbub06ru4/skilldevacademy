@@ -73,13 +73,14 @@ describe('flashcards page', () => {
     await user.click(screen.getByRole('button', { name: /^Good/ }));
     await waitFor(async () => expect(await (await getDb()).getAll('srs')).toHaveLength(1));
     // an "Again" card returns to the same session
-    await user.click(screen.getByRole('button', { name: 'Show answer' }));
+    await user.click(await screen.findByRole('button', { name: 'Show answer' }));
     await user.click(screen.getByRole('button', { name: /^Again/ }));
-    expect(screen.getByText(/9 cards left/)).toBeTruthy();
+    expect(await screen.findByText(/9 cards left/)).toBeTruthy();
     // finish the rest
     for (let i = 0; i < 40 && !screen.queryByTestId('finished'); i++) {
-      await user.click(screen.getByRole('button', { name: 'Show answer' }));
+      await user.click(await screen.findByRole('button', { name: 'Show answer' }));
       await user.click(screen.getByRole('button', { name: /^Good/ }));
+      await waitFor(() => expect(screen.queryByRole('button', { name: /^Good/ })).toBeNull());
     }
     expect(screen.getByTestId('finished').textContent).toMatch(/Session finished/);
     const saved = await (await getDb()).getAll('srs');

@@ -65,7 +65,7 @@ export function DashboardView({ s }: { s: ProgressStats }) {
 
       <Card className="space-y-1">
         <h2 className="font-semibold">Official syllabus coverage</h2>
-        <p className="text-sm">0 of {total} official items have a written lesson. Lessons are not written yet.</p>
+        <p className="text-sm">{s.authored} of {total} course items have a written lesson (all drafts awaiting review). <Link className="font-medium text-primary underline" to="/progress">See skills and badges</Link>.</p>
         <p className="text-xs text-muted-foreground">{EXAM_NOTICE}</p>
       </Card>
     </div>
