@@ -56,7 +56,7 @@ export const l24: Lesson = {
     ] },
     { id: 'd2', title: 'Hard and easy', lines: [
       { speaker: 'A', ko: '문법이 어려워요?', bn: 'ব্যাকরণ কি কঠিন?', en: 'Is grammar hard?' },
-      { speaker: 'B', ko: '아니요, 읽기 쉬워요.', bn: 'না, পড়া সহজ।', en: 'No, it is easy to read.' },
+      { speaker: 'B', ko: '아니요, 배우기 쉬워요.', bn: 'না, শেখা সহজ।', en: 'No, it is easy to learn.' },
       { speaker: 'A', ko: '단어는요?', bn: 'শব্দ?', en: 'And words?' },
       { speaker: 'B', ko: '외우기 어려워요.', bn: 'মুখস্থ করা কঠিন।', en: 'They are hard to memorise.' },
     ] },

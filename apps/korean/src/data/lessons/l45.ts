@@ -7,14 +7,14 @@ export const l45: Lesson = {
   id: U, unit: 45,
   objectives: ['Talk about farm work and what to bring', 'Soften a statement with -는데요', 'Say "before doing" with -기 전에'],
   vocabulary: [
-    vocab(U, 1, '호미', 'homi', 'কোদাল (ছোট হাতের)', 'hoe, hand hoe', 'Farm', ['호미가 있어요.', 'কোদাল আছে।', 'There is a hoe.']),
+    vocab(U, 1, '호미', 'homi', 'খুরপি (ছোট হাতের কোদাল)', 'hoe, hand hoe', 'Farm', ['호미가 있어요.', 'খুরপি আছে।', 'There is a hoe.']),
     vocab(U, 2, '농장', 'nongjang', 'খামার', 'farm', 'Farm', ['농장에서 일해요.', 'খামারে কাজ করি।', 'I work on a farm.']),
     vocab(U, 3, '밭', 'bat', 'ক্ষেত', 'field', 'Farm', ['밭에 가요.', 'ক্ষেতে যাই।', 'I go to the field.']),
     vocab(U, 4, '씨앗', 'ssiat', 'বীজ', 'seed', 'Farm', ['씨앗을 사요.', 'বীজ কিনি।', 'I buy seeds.']),
     vocab(U, 5, '심다', 'simda', 'রোপণ করা', 'to plant', 'Verbs', ['씨앗을 심어요.', 'বীজ বপন করি।', 'I plant seeds.']),
     vocab(U, 6, '비료', 'biryo', 'সার', 'fertiliser', 'Farm', ['비료가 있어요.', 'সার আছে।', 'There is fertiliser.']),
     vocab(U, 7, '수확하다', 'suhwakhada', 'ফসল তোলা', 'to harvest', 'Farm', ['가을에 수확해요.', 'শরতে ফসল তুলি।', 'I harvest in autumn.']),
-    vocab(U, 8, '챙기다', 'chaenggida', 'গুছিয়ে নেওয়া', 'to pack, to take along', 'Verbs', ['호미를 챙기고 가요.', 'কোদাল নিয়ে যাই।', 'I take the hoe and go.']),
+    vocab(U, 8, '챙기다', 'chaenggida', 'গুছিয়ে নেওয়া', 'to pack, to take along', 'Verbs', ['호미를 챙기고 가요.', 'খুরপি নিয়ে যাই।', 'I take the hoe and go.']),
     vocab(U, 9, '준비물', 'junbimul', 'প্রস্তুতির জিনিস', 'things to prepare', 'Farm', ['준비물이 있어요.', 'প্রস্তুতির জিনিস আছে।', 'There are things to prepare.']),
     vocab(U, 10, '장화', 'janghwa', 'গামবুট', 'rubber boots', 'Farm', ['장화를 신어요.', 'গামবুট পরি।', 'I wear rubber boots.']),
     vocab(U, 11, '부족하다', 'bujokhada', 'কম পড়া', 'to be insufficient', 'States', ['비료가 부족해요.', 'সার কম পড়েছে।', 'There is not enough fertiliser.']),
@@ -27,7 +27,7 @@ export const l45: Lesson = {
       en: 'Softens a statement, leaving room for the listener to reply: "..., but ...". Verbs take 는데요; vowel adjectives take ㄴ데요 (바쁜데요); consonant adjectives take 은데요 (좋은데요). For the past use 았/었는데요 (챙겼는데요).',
       whenToUse: 'Making a polite correction, a request or a complaint.',
       examples: [
-        { ko: '호미를 챙겼는데요.', bn: 'কোদাল নিয়েছি তো...', en: 'I packed a hoe, but...', kind: 'positive' },
+        { ko: '호미를 챙겼는데요.', bn: 'খুরপি নিয়েছি তো...', en: 'I packed a hoe, but...', kind: 'positive' },
         { ko: '비료가 부족한데요.', bn: 'সার কম পড়েছে তো...', en: 'There is not enough fertiliser, though.', kind: 'positive' },
         { ko: '지금 가고 싶은데요.', bn: 'এখন যেতে চাই, তবে...', en: 'I would like to go now, but...', kind: 'positive' },
       ],
@@ -48,7 +48,7 @@ export const l45: Lesson = {
   ],
   dialogues: [
     { id: 'd1', title: 'Going to the field', lines: [
-      { speaker: 'A', ko: '호미를 챙겼어요?', bn: 'কোদাল নিয়েছেন?', en: 'Did you pack the hoe?' },
+      { speaker: 'A', ko: '호미를 챙겼어요?', bn: 'খুরপি নিয়েছেন?', en: 'Did you pack the hoe?' },
       { speaker: 'B', ko: '네, 챙겼는데요.', bn: 'হ্যাঁ, নিয়েছি তো...', en: 'Yes, I did...' },
       { speaker: 'A', ko: '장화는요?', bn: 'গামবুট?', en: 'And the boots?' },
       { speaker: 'B', ko: '아, 빠뜨렸어요.', bn: 'ওহ, ভুলে গেছি।', en: 'Oh, I forgot them.' },

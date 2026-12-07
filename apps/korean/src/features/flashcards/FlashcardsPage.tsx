@@ -6,7 +6,9 @@ import { ALL_VOCAB, LESSONS } from '@/data/lessons';
 import { bdLesson } from '@/data/curriculum/bd-edition';
 import { getAllSrs, putSrs } from '@/lib/db';
 import { Ko, Tr } from '@/features/lessons/show';
-import { buildQueue, cardId, GRADES, newCard, previewDays, review, type Grade } from './srs';
+import { buildQueue, cardId, GRADES, newCard, previewDays, review, studyWords, type Grade } from './srs';
+
+const STUDY_WORDS = studyWords(ALL_VOCAB);
 
 const btn = 'min-h-11 rounded-lg px-4 font-medium';
 const GRADE_LABEL: Record<Grade, string> = { again: 'Again', hard: 'Hard', good: 'Good', easy: 'Easy' };
@@ -20,7 +22,7 @@ export function FlashcardsPage() {
   const [now, setNow] = useState(() => Date.now());
 
   useEffect(() => { getAllSrs().then(setSaved); }, []);
-  const vocab = useMemo(() => ALL_VOCAB.filter((v) => unit === 'all' || v.unitId === unit), [unit]);
+  const vocab = useMemo(() => STUDY_WORDS.filter((v) => unit === 'all' || v.unitId === unit), [unit]);
   const queue = useMemo(() => (saved ? buildQueue(vocab, saved, now) : null), [vocab, saved, now]);
 
   const start = () => {
@@ -35,7 +37,7 @@ export function FlashcardsPage() {
     <div className="mx-auto max-w-3xl space-y-4">
       <header className="space-y-2">
         <h1 className="text-2xl font-bold">Flashcards</h1>
-        <p className="text-muted-foreground">Spaced repetition for the {ALL_VOCAB.length} words in the lessons written so far. Cards you find hard come back sooner. Progress is saved only in this browser. No audio exists yet.</p>
+        <p className="text-muted-foreground">Spaced repetition for the {STUDY_WORDS.length} different words in the lessons written so far (a word taught in two lessons is one card). Cards you find hard come back sooner. Progress is saved only in this browser. No audio exists yet.</p>
         <Badge>Draft, needs review</Badge>
       </header>
       {session

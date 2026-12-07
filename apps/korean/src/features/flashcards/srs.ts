@@ -44,3 +44,17 @@ export function buildQueue(vocab: VocabularyEntry[], saved: SrsCard[], now: numb
   const fresh = vocab.filter((v) => !byId.has(cardId(v))).slice(0, limit);
   return { due, fresh };
 }
+
+const STOP = new Set(['to', 'be', 'the', 'a', 'an', 'of', 'in']);
+const words = (en: string) => en.toLowerCase().replace(/[(),]/g, ' ').split(/\s+/).filter((w) => w && !STOP.has(w));
+const sameMeaning = (a: string, b: string) => { const wb = new Set(words(b)); return words(a).some((w) => wb.has(w)); };
+
+/**
+ * Words to study: the same Korean word taught again in a later lesson is one card, so you do not review it twice.
+ * A word with a clearly different meaning (보내다 "to spend" and "to send") keeps one card for each meaning.
+ */
+export function studyWords(vocab: VocabularyEntry[]): VocabularyEntry[] {
+  const kept: VocabularyEntry[] = [];
+  for (const v of vocab) if (!kept.some((k) => k.ko === v.ko && sameMeaning(k.en, v.en))) kept.push(v);
+  return kept;
+}

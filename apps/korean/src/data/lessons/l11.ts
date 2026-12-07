@@ -31,7 +31,7 @@ export const l11: Lesson = {
         { ko: '사과 다섯 개 주세요.', bn: 'পাঁচটা আপেল দিন।', en: 'Five apples, please.', kind: 'positive' },
         { ko: '우유 두 개 주세요.', bn: 'দুটো দুধ দিন।', en: 'Two milks, please.', kind: 'positive' },
       ],
-      commonMistakes: ['Using the Chinese-origin numbers with 개: say 다섯 개, not 오 개.', 'Putting the number before the item: say 사과 다섯 개 주세요.'],
+      commonMistakes: ['Using the Chinese-origin numbers with 개: say 다섯 개, not 오 개.', 'Putting the number before the item: say 사과 다섯 개 주세요, not 다섯 개 사과 주세요.'],
     }),
     grammar(U, 2, {
       name: 'Please do for me: -아/어 주세요', form: 'Verb stem + 아 주세요 (last vowel ㅏ or ㅗ) / 어 주세요 (other vowels); 하다 becomes 해 주세요',

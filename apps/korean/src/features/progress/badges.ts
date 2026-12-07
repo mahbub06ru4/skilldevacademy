@@ -1,9 +1,11 @@
 import { ALL_VOCAB } from '@/data/lessons';
+import { studyWords } from '@/features/flashcards/srs';
 import { computeProgress, type ProgressInput } from './stats';
 
 // Milestones earned from the learner's own saved activity. They are motivation only: not certificates and not a
 // prediction of the EPS-TOPIK result. Pass mark 70% is our own choice.
 
+const STUDY_WORDS = studyWords(ALL_VOCAB);
 export const PASS_PCT = 70;
 export interface Badge { id: string; title: string; how: string; have: number; need: number; earned: boolean }
 export interface SkillRow { id: string; label: string; done: number; total: number; note?: string; percent?: boolean }
@@ -41,7 +43,7 @@ export function milestones(input: ProgressInput & { notes: number }): Milestones
 
   const skills: SkillRow[] = [
     { id: 'lessons', label: 'Lessons completed', done: s.completed, total: s.authored, note: 'of the written lessons' },
-    { id: 'vocab', label: 'Vocabulary started', done: s.vocabStarted, total: ALL_VOCAB.length, note: `${s.vocabMastered} mastered` },
+    { id: 'vocab', label: 'Vocabulary started', done: s.vocabStarted, total: STUDY_WORDS.length, note: `${s.vocabMastered} mastered` },
     { id: 'hangul', label: 'Hangul check, best score', done: s.hangulCheckBest ?? 0, total: 100, percent: true },
     { id: 'weekly', label: 'Weekly tests passed', done: weeksPassed, total: 24 },
     { id: 'monthly', label: 'Monthly assessments passed', done: monthsPassed, total: 6 },

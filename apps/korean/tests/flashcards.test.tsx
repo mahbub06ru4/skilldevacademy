@@ -8,7 +8,7 @@ import { App } from '@/app/App';
 import { PrefsProvider } from '@/lib/prefs-context';
 import { getDb } from '@/lib/db';
 import { ALL_VOCAB } from '@/data/lessons';
-import { buildQueue, cardId, newCard, previewDays, review, NEW_PER_SESSION } from '@/features/flashcards/srs';
+import { buildQueue, cardId, newCard, previewDays, review, studyWords, NEW_PER_SESSION } from '@/features/flashcards/srs';
 import { computeProgress } from '@/features/progress/stats';
 
 const DAY = 86_400_000;
@@ -39,6 +39,18 @@ describe('scheduler', () => {
     expect(h).toBeLessThan(g);
     expect(g).toBeLessThan(e);
     expect(previewDays(base, 'again', now)).toBe(0);
+  });
+});
+
+describe('study words', () => {
+  it('merges a word taught twice with the same meaning, but keeps different meanings apart', () => {
+    const w = studyWords(ALL_VOCAB);
+    expect(w.length).toBeLessThan(ALL_VOCAB.length);
+    expect(w.filter((v) => v.ko === '책')).toHaveLength(1);
+    expect(w.filter((v) => v.ko === '보내다').map((v) => v.en).sort()).toEqual(['to send', 'to spend (time)']);
+    expect(w.filter((v) => v.ko === '괜찮다')).toHaveLength(1);
+    // the first lesson that teaches a word is the one kept
+    expect(w.find((v) => v.ko === '책')!.unitId).toBe('l03');
   });
 });
 

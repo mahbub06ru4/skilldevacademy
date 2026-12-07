@@ -51,9 +51,9 @@ export const l51: Lesson = {
   dialogues: [
     { id: 'd1', title: 'Asking at the office', lines: [
       { speaker: 'A', ko: '한국에 가서 일을 하고 싶은데요.', bn: 'কোরিয়ায় গিয়ে কাজ করতে চাই।', en: 'I would like to go to Korea and work.' },
-      { speaker: 'B', ko: '네, 어떻게 지원하나요?', bn: 'হ্যাঁ, কীভাবে আবেদন করব?', en: 'Yes, how do I apply?' },
-      { speaker: 'A', ko: '담당자에게 문의하세요.', bn: 'দায়িত্বপ্রাপ্ত ব্যক্তির কাছে জিজ্ঞাসা করুন।', en: 'Please ask the person in charge.' },
-      { speaker: 'B', ko: '다시 설명해 주시겠어요?', bn: 'আবার বুঝিয়ে বলবেন কি?', en: 'Would you explain it again?' },
+      { speaker: 'A', ko: '어떻게 지원하나요?', bn: 'কীভাবে আবেদন করব?', en: 'How do I apply?' },
+      { speaker: 'B', ko: '담당자에게 문의하세요.', bn: 'দায়িত্বপ্রাপ্ত ব্যক্তির কাছে জিজ্ঞাসা করুন।', en: 'Please ask the person in charge.' },
+      { speaker: 'A', ko: '다시 설명해 주시겠어요?', bn: 'আবার বুঝিয়ে বলবেন কি?', en: 'Would you explain it again?' },
     ] },
     { id: 'd2', title: 'Documents', lines: [
       { speaker: 'A', ko: '서류가 필요한가요?', bn: 'কাগজপত্র কি দরকার?', en: 'Are documents needed?' },

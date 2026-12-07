@@ -7,7 +7,7 @@ import { App } from '@/app/App';
 import { PrefsProvider } from '@/lib/prefs-context';
 import { getDb } from '@/lib/db';
 import { milestones } from '@/features/progress/badges';
-import { newCard } from '@/features/flashcards/srs';
+import { newCard, studyWords } from '@/features/flashcards/srs';
 import { ALL_VOCAB } from '@/data/lessons';
 
 const DAY = 86_400_000;
@@ -25,7 +25,7 @@ describe('milestones', () => {
     const m = milestones({ lessons: [], attempts: [], srs: [], notes: 0, now });
     expect(m.earned).toBe(0);
     expect(m.badges.every((b) => !b.earned && b.have === 0)).toBe(true);
-    expect(m.skills.find((k) => k.id === 'vocab')!.total).toBe(ALL_VOCAB.length);
+    expect(m.skills.find((k) => k.id === 'vocab')!.total).toBe(studyWords(ALL_VOCAB).length);
   });
   it('earns lesson, streak, vocabulary, test and notebook badges from real data', () => {
     const lessons = Array.from({ length: 10 }, (_, i) => lesson(i + 1));

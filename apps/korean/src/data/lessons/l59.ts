@@ -42,7 +42,7 @@ export const l59: Lesson = {
       whenToUse: 'Announcements and posted warnings.',
       examples: [
         { ko: '여기에 들어가지 마십시오.', bn: 'এখানে ঢুকবেন না।', en: 'Please do not enter here.', kind: 'negative' },
-        { ko: '연기가 나면 뛰지 마십시오.', bn: 'ধোঁয়া হলে দৌড়াবেন না।', en: 'If there is smoke, do not run.', kind: 'negative' },
+        { ko: '비상구를 막지 마십시오.', bn: 'জরুরি বহির্গমন পথ আটকাবেন না।', en: 'Please do not block the emergency exit.', kind: 'negative' },
         { ko: '소화기를 만지지 마십시오.', bn: 'অগ্নিনির্বাপক ছোঁবেন না।', en: 'Please do not touch the extinguisher.', kind: 'negative' },
       ],
       commonMistakes: ['Writing 들어가 마십시오: it needs 지: 들어가지 마십시오.', 'Using it with friends: it is very formal.'],

@@ -18,7 +18,7 @@ export const l09: Lesson = {
     vocab(U, 9, '있다', 'itda', 'আছে', 'to be (there), to have', 'Verbs', ['가족이 있어요.', 'পরিবার আছে।', 'I have a family.']),
     vocab(U, 10, '크다', 'keuda', 'বড় / লম্বা', 'to be big, tall', 'Appearance', ['동생은 키가 크고 친절해요.', 'ছোট ভাই লম্বা ও বন্ধুসুলভ।', 'My younger brother is tall and kind.']),
     vocab(U, 11, '작다', 'jakda', 'ছোট / বেঁটে', 'to be small, short', 'Appearance', ['아이가 작아요.', 'শিশুটি ছোট।', 'The child is small.']),
-    vocab(U, 12, '친절하다', 'chinjeolhada', 'বন্ধুসুলভ / ভদ্র', 'to be kind', 'Character', ['아버지가 친절해요.', 'বাবা ভদ্র ও দয়ালু।', 'My father is kind.']),
+    vocab(U, 12, '친절하다', 'chinjeolhada', 'সদয় / অমায়িক', 'to be kind', 'Character', ['아버지가 친절해요.', 'বাবা ভদ্র ও দয়ালু।', 'My father is kind.']),
   ],
   grammar: [
     grammar(U, 1, {

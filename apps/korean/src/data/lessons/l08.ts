@@ -9,7 +9,7 @@ export const l08: Lesson = {
   vocabulary: [
     vocab(U, 1, '아침', 'achim', 'সকাল / সকালের নাস্তা', 'morning, breakfast', 'Time', ['아침에 일어나요.', 'সকালে ঘুম থেকে উঠি।', 'I get up in the morning.']),
     vocab(U, 2, '점심', 'jeomsim', 'দুপুর / দুপুরের খাবার', 'noon, lunch', 'Time', ['점심을 먹어요.', 'দুপুরের খাবার খাই।', 'I eat lunch.']),
-    vocab(U, 3, '저녁', 'jeonyeok', 'সন্ধ্যা / রাতের খাবার', 'evening, dinner', 'Time', ['저녁에 자요.', 'রাতে ঘুমাই।', 'I sleep at night.']),
+    vocab(U, 3, '저녁', 'jeonyeok', 'সন্ধ্যা / রাতের খাবার', 'evening, dinner', 'Time', ['저녁에 밥을 먹어요.', 'সন্ধ্যায় ভাত খাই।', 'I eat dinner in the evening.']),
     vocab(U, 4, '시', 'si', '...টা (ঘণ্টা)', "o'clock, hour", 'Time', ['일곱 시에 일어나요.', 'সাতটায় ঘুম থেকে উঠি।', 'I get up at seven.']),
     vocab(U, 5, '분', 'bun', 'মিনিট', 'minute', 'Time', ['열두 시 삼십 분이에요.', 'বারোটা ত্রিশ মিনিট।', "It is 12:30."]),
     vocab(U, 6, '몇', 'myeot', 'কত / কয়', 'how many, what (number)', 'Questions', ['몇 시에 일어나요?', 'কয়টায় ঘুম থেকে উঠেন?', 'What time do you get up?']),
@@ -40,7 +40,7 @@ export const l08: Lesson = {
       whenToUse: 'After a clock time or a part of the day.',
       examples: [
         { ko: '일곱 시에 일어나요.', bn: 'সাতটায় ঘুম থেকে উঠি।', en: 'I get up at seven.', kind: 'positive' },
-        { ko: '저녁에 자요.', bn: 'রাতে ঘুমাই।', en: 'I sleep at night.', kind: 'positive' },
+        { ko: '저녁에 밥을 먹어요.', bn: 'সন্ধ্যায় ভাত খাই।', en: 'I eat dinner in the evening.', kind: 'positive' },
         { ko: '몇 시에 퇴근해요?', bn: 'কয়টায় কাজ থেকে ফেরেন?', en: 'What time do you leave work?', kind: 'question' },
       ],
       commonMistakes: ['Leaving out 에: say 일곱 시에 일어나요, not 일곱 시 일어나요.', 'Clock hours use the native numbers (한, 두, 세 ... 일곱, 여덟 ...); minutes use 일, 이, 삼 ... 삼십.'],

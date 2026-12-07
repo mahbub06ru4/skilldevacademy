@@ -56,7 +56,7 @@ export const l27: Lesson = {
     ] },
     { id: 'd2', title: 'Advice', lines: [
       { speaker: 'A', ko: '목이 아프고 기침을 합니다.', bn: 'গলা ব্যথা আর কাশি হচ্ছে।', en: 'My throat hurts and I have a cough.' },
-      { speaker: 'B', ko: '약을 먹습니다. 많이 아프면 다시 오세요.', bn: 'ওষুধ খান। বেশি ব্যথা হলে আবার আসুন।', en: 'Take the medicine. If it hurts a lot, come back.' },
+      { speaker: 'B', ko: '약을 드세요. 많이 아프면 다시 오세요.', bn: 'ওষুধ খান। বেশি ব্যথা হলে আবার আসুন।', en: 'Take the medicine. If it hurts a lot, come back.' },
       { speaker: 'A', ko: '주사도 맞습니까?', bn: 'ইনজেকশনও নিতে হবে?', en: 'Do I need an injection too?' },
       { speaker: 'B', ko: '아니요, 괜찮아요.', bn: 'না, ঠিক আছে।', en: 'No, it is fine.' },
     ] },

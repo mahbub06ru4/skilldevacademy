@@ -12,7 +12,7 @@ export const l34: Lesson = {
     vocab(U, 3, '선물', 'seonmul', 'উপহার', 'gift', 'Things', ['선물을 사요.', 'উপহার কিনি।', 'I buy a gift.']),
     vocab(U, 4, '생일', 'saengil', 'জন্মদিন', 'birthday', 'Celebration', ['생일을 축하해요.', 'জন্মদিনের শুভেচ্ছা জানাই।', 'I celebrate a birthday.']),
     vocab(U, 5, '결혼', 'gyeolhon', 'বিয়ে', 'marriage, wedding', 'Celebration', ['결혼을 축하해요.', 'বিয়ের শুভেচ্ছা জানাই।', 'I congratulate on the wedding.']),
-    vocab(U, 6, '축하하다', 'chukhahada', 'শুভেচ্ছা জানানো', 'to congratulate', 'Celebration', ['생일을 축하해요.', 'জন্মদিনের শুভেচ্ছা জানাই।', 'I congratulate on a birthday.']),
+    vocab(U, 6, '축하하다', 'chukhahada', 'অভিনন্দন জানানো', 'to congratulate', 'Celebration', ['생일을 축하해요.', 'জন্মদিনের শুভেচ্ছা জানাই।', 'I congratulate on a birthday.']),
     vocab(U, 7, '돌잔치', 'doljanchi', 'শিশুর প্রথম জন্মদিনের অনুষ্ঠান', 'first birthday party', 'Celebration', ['돌잔치에 가요.', 'প্রথম জন্মদিনের অনুষ্ঠানে যাই।', 'I go to a first birthday party.']),
     vocab(U, 8, '카드', 'kadeu', 'কার্ড', 'card', 'Things', ['카드를 보내요.', 'কার্ড পাঠাই।', 'I send a card.']),
     vocab(U, 9, '포장하다', 'pojanghada', 'মোড়ানো', 'to wrap', 'Verbs', ['선물을 포장해요.', 'উপহার মুড়ি।', 'I wrap the gift.']),
@@ -43,7 +43,7 @@ export const l34: Lesson = {
         { ko: '밥을 먹고 나서 약을 먹어요.', bn: 'ভাত খেয়ে তারপর ওষুধ খাই।', en: 'After eating I take medicine.', kind: 'positive' },
         { ko: '카드를 쓰고 나서 보내요.', bn: 'কার্ড লিখে তারপর পাঠাই।', en: 'After writing the card, I send it.', kind: 'positive' },
       ],
-      commonMistakes: ['Writing 사고서 only: 고 나서 is the full form.', 'Adding the past tense: 샀고 나서 is wrong.'],
+      commonMistakes: ['Dropping 고: 사 나서 is wrong; say 사고 나서.', 'Adding the past tense: 샀고 나서 is wrong.'],
     }),
   ],
   dialogues: [

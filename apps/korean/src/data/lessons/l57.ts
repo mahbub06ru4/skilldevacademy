@@ -31,7 +31,7 @@ export const l57: Lesson = {
       examples: [
         { ko: '문제가 생길까 봐 미리 확인해요.', bn: 'সমস্যা হতে পারে ভেবে আগে থেকে দেখি।', en: 'I check in advance in case a problem comes up.', kind: 'positive' },
         { ko: '늦을까 봐 걱정해요.', bn: 'দেরি হবে ভেবে চিন্তা করি।', en: 'I worry that I will be late.', kind: 'positive' },
-        { ko: '실수할까 봐 다시 봐요.', bn: 'ভুল হতে পারে ভেবে আবার দেখি।', en: 'I look again in case I made a mistake.', kind: 'positive' },
+        { ko: '실수할까 봐 다시 봐요.', bn: 'ভুল হতে পারে ভেবে আবার দেখি।', en: 'I look again in case I make a mistake.', kind: 'positive' },
       ],
       commonMistakes: ['Writing 늦ㄹ까 봐: 늦 ends in a consonant, so 늦을까 봐.', 'Using it for a real wish: it expresses a worry.'],
     }),

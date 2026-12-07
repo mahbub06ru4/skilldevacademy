@@ -43,7 +43,7 @@ export const l19: Lesson = {
         { ko: '전화를 받고 메시지를 보내요.', bn: 'ফোন ধরে বার্তা পাঠাই।', en: 'I answer the phone and send a message.', kind: 'positive' },
         { ko: '가구가 크고 좋아요.', bn: 'আসবাব বড় এবং ভালো।', en: 'The furniture is big and good.', kind: 'positive' },
       ],
-      commonMistakes: ['Adding 어 before it: 걸어고 is wrong.', 'Writing 걸어고: 고 attaches straight to the stem: 걸고.'],
+      commonMistakes: ['Using 고 to mean "because": it only joins actions or states, it gives no reason.', 'Writing 걸어고: 고 attaches straight to the stem: 걸고.'],
     }),
   ],
   dialogues: [

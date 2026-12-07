@@ -57,7 +57,7 @@ export const l13: Lesson = {
     { id: 'd2', title: 'Tired', lines: [
       { speaker: 'A', ko: '주말에 뭐 하고 싶어요?', bn: 'সপ্তাহান্তে কী করতে চান?', en: 'What do you want to do at the weekend?' },
       { speaker: 'B', ko: '쉬고 싶어요. 피곤해요.', bn: 'বিশ্রাম নিতে চাই। ক্লান্ত লাগছে।', en: 'I want to rest. I am tired.' },
-      { speaker: 'A', ko: '괜찮아요. 다음에 같이 볼까요?', bn: 'ঠিক আছে। পরে একসাথে দেখি?', en: 'That is fine. Shall we go another time?' },
+      { speaker: 'A', ko: '괜찮아요. 다음에 같이 볼까요?', bn: 'ঠিক আছে। পরে একসাথে দেখি?', en: 'That is fine. Shall we watch one together another time?' },
       { speaker: 'B', ko: '네, 좋아요.', bn: 'হ্যাঁ, ভালো।', en: 'Yes, good.' },
     ] },
   ],

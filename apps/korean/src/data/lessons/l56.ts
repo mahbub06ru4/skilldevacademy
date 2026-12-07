@@ -45,7 +45,7 @@ export const l56: Lesson = {
         { ko: '나는 일요일에 돌아올 거야.', bn: 'আমি রবিবার ফিরে আসব।', en: 'I will come back on Sunday.', kind: 'positive' },
         { ko: '저녁에 도착할 거야.', bn: 'সন্ধ্যায় পৌঁছাব।', en: 'I will arrive in the evening.', kind: 'positive' },
       ],
-      commonMistakes: ['Using 자 with a senior: use -(으)ㅂ시다 or polite forms.', 'Writing 먹ㄹ 거야: 먹 ends in a consonant, so 먹을 거야.'],
+      commonMistakes: ['Using 자 with a senior: use a polite form such as -(으)ㄹ까요? instead.', 'Writing 먹ㄹ 거야: 먹 ends in a consonant, so 먹을 거야.'],
     }),
   ],
   dialogues: [

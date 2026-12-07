@@ -18,7 +18,7 @@ export const l17: Lesson = {
     vocab(U, 9, '예약하다', 'yeyakhada', 'বুক করা', 'to reserve, to book', 'Travel', ['표를 예약해요.', 'টিকিট বুক করি।', 'I book the ticket.']),
     vocab(U, 10, '구경하다', 'gugyeonghada', 'ঘুরে দেখা', 'to look around, to sightsee', 'Travel', ['제주도를 구경해요.', 'জেজু দ্বীপ ঘুরে দেখি।', 'I look around Jeju Island.']),
     vocab(U, 11, '타다', 'tada', 'চড়া', 'to ride, to take (transport)', 'Verbs', ['비행기를 타요.', 'বিমানে চড়ি।', 'I take the plane.']),
-    vocab(U, 12, '다녀오다', 'danyeoda', 'ঘুরে আসা', 'to go and come back', 'Verbs', ['제주도에 다녀오고 싶어요.', 'জেজু দ্বীপ ঘুরে আসতে চাই।', 'I want to go to Jeju Island and come back.']),
+    vocab(U, 12, '다녀오다', 'danyeooda', 'ঘুরে আসা', 'to go and come back', 'Verbs', ['제주도에 다녀오고 싶어요.', 'জেজু দ্বীপ ঘুরে আসতে চাই।', 'I want to go to Jeju Island and come back.']),
   ],
   grammar: [
     grammar(U, 1, {

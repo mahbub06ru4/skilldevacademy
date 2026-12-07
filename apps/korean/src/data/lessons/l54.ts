@@ -14,7 +14,7 @@ export const l54: Lesson = {
     vocab(U, 3, '병원비', 'byeongwonbi', 'চিকিৎসার খরচ', 'hospital bill', 'Insurance', ['병원비가 많아요.', 'চিকিৎসার খরচ অনেক।', 'The hospital bill is large.']),
     vocab(U, 4, '영수증', 'yeongsujeung', 'রশিদ', 'receipt', 'Documents', ['영수증을 받아요.', 'রশিদ নিই।', 'I take the receipt.']),
     vocab(U, 5, '진단서', 'jindanseo', 'ডাক্তারের সার্টিফিকেট', 'medical certificate', 'Documents', ['진단서가 필요해요.', 'ডাক্তারের সার্টিফিকেট দরকার।', 'A medical certificate is needed.']),
-    vocab(U, 6, '청구하다', 'cheonggu', 'দাবি করা', 'to claim', 'Insurance', ['보험금을 청구해요.', 'বিমার টাকা দাবি করি।', 'I claim the payout.']),
+    vocab(U, 6, '청구하다', 'cheongguhada', 'দাবি করা', 'to claim', 'Insurance', ['보험금을 청구해요.', 'বিমার টাকা দাবি করি।', 'I claim the payout.']),
     vocab(U, 7, '지급', 'jigeup', 'প্রদান (টাকা)', 'payment, payout', 'Insurance', ['지급을 기다려요.', 'টাকা পাওয়ার অপেক্ষা করি।', 'I wait for the payout.']),
     vocab(U, 8, '심사', 'simsa', 'যাচাই', 'review, screening', 'Insurance', ['심사가 있어요.', 'যাচাই হয়।', 'There is a review.']),
     vocab(U, 9, '연락처', 'yeonrakcheo', 'যোগাযোগের ঠিকানা', 'contact details', 'Documents', ['연락처를 써요.', 'যোগাযোগের ঠিকানা লিখি।', 'I write my contact details.']),
