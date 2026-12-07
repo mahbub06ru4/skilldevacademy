@@ -1,5 +1,5 @@
 import {
-  BarChart3, BookA, BookOpen, CalendarCheck, CalendarDays, FileText, GraduationCap, HardHat, Headphones,
+  AlertCircle, Flag, BarChart3, BookA, BookOpen, CalendarCheck, CalendarDays, FileText, GraduationCap, HardHat, Headphones,
   Home, Image, Info, Landmark, Languages, Layers, ListChecks, NotebookPen, ShieldAlert, SpellCheck, Settings,
   Timer, Trophy, type LucideIcon,
 } from 'lucide-react';
@@ -33,6 +33,8 @@ export const NAV: NavItem[] = [
   { path: '/weekly', label: 'Weekly Test', icon: CalendarCheck, group: 'Assess', blurb: 'Weekly revision test.' },
   { path: '/monthly', label: 'Monthly Assessment', icon: GraduationCap, group: 'Assess', blurb: 'End-of-month assessment.' },
   { path: '/exam', label: 'Exam Simulator', icon: Timer, group: 'Assess', blurb: 'Timed reading-section practice exam (no listening yet).' },
+  { path: '/errors', label: 'Error Review', icon: AlertCircle, group: 'Assess', blurb: 'Your open mistakes, retry them, and a weak-area quiz.' },
+  { path: '/final', label: 'Final Month', icon: Flag, group: 'Assess', blurb: 'Days 151 to 180: practice papers, error analysis and your readiness report.' },
   { path: '/progress', label: 'Progress & Badges', icon: Trophy, group: 'You', blurb: 'Skill progress and milestone badges.' },
   { path: '/notebook', label: 'Notebook', icon: NotebookPen, group: 'You', blurb: 'Your personal notes, saved in this browser.' },
   { path: '/eps-info', label: 'Bangladesh EPS Info', icon: Landmark, group: 'You', blurb: 'Official sources for EPS-TOPIK in Bangladesh.' },

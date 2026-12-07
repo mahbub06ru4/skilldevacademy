@@ -38,7 +38,7 @@ export function ExamRunner({ questions, scopeId, title, minutes, marksMax, onExi
     const bySkill: Record<string, [number, number]> = {};
     for (const x of questions) { const s = (bySkill[x.skill] ??= [0, 0]); s[1]++; if (right(x)) s[0]++; }
     const secondsUsed = Math.min(total, Math.round((Date.now() - startedAt.current) / 1000));
-    await saveAttempt({ id: `${scopeId}-${Date.now()}`, scopeId, takenAt: Date.now(), score, max: questions.length, bySkill, wrongIds: questions.filter((x) => !right(x)).map((x) => x.id) });
+    await saveAttempt({ id: `${scopeId}-${Date.now()}`, scopeId, takenAt: Date.now(), score, max: questions.length, bySkill, wrongIds: questions.filter((x) => !right(x)).map((x) => x.id), rightIds: questions.filter(right).map((x) => x.id) });
     setResult({ score, max: questions.length, marks: Math.round((score / questions.length) * marksMax * 10) / 10, marksMax, secondsUsed, timedOut });
   };
   const handInRef = useRef(handIn);

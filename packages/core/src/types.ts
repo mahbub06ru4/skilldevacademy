@@ -58,6 +58,8 @@ export interface QuizAttempt {
   /** Optional exam detail: [correct, total] per skill, and ids of wrongly answered questions. */
   bySkill?: Record<string, [number, number]>;
   wrongIds?: string[];
+  /** Ids of correctly answered questions (lets a later right answer clear an earlier mistake). */
+  rightIds?: string[];
 }
 
 export interface SrsCard {

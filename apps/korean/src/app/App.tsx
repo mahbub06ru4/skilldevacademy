@@ -22,6 +22,8 @@ const ProgressPage = lazy(() => import('@/features/progress/ProgressPage').then(
 const ReadingPage = lazy(() => import('@/features/topics/TopicPages').then((m) => ({ default: m.ReadingPage })));
 const WorkplacePage = lazy(() => import('@/features/topics/TopicPages').then((m) => ({ default: m.WorkplacePage })));
 const SafetyPage = lazy(() => import('@/features/topics/TopicPages').then((m) => ({ default: m.SafetyPage })));
+const FinalPage = lazy(() => import('@/features/final/FinalPage').then((m) => ({ default: m.FinalPage })));
+const ErrorsPage = lazy(() => import('@/features/final/ErrorsPage').then((m) => ({ default: m.ErrorsPage })));
 const BanglaKorean = lazy(() => import('@/pages/BanglaKorean').then((m) => ({ default: m.BanglaKorean })));
 const Dashboard = lazy(() => import('@/features/progress/Dashboard').then((m) => ({ default: m.Dashboard })));
 const EpsInfo = lazy(() => import('@/pages/EpsInfo').then((m) => ({ default: m.EpsInfo })));
@@ -46,6 +48,8 @@ export function App() {
         <Route path="/reading" element={<ReadingPage />} />
         <Route path="/workplace" element={<WorkplacePage />} />
         <Route path="/safety" element={<SafetyPage />} />
+        <Route path="/final" element={<FinalPage />} />
+        <Route path="/errors" element={<ErrorsPage />} />
         <Route path="/progress" element={<ProgressPage />} />
         <Route path="/notebook" element={<NotebookPage />} />
         <Route path="/flashcards" element={<FlashcardsPage />} />

@@ -7,6 +7,7 @@
 - Preliminary items 1 to 5 take the first 9 teaching days. Each numbered lesson takes 2 teaching days.
 - Months: 1 = lessons 6 to 13; 2 = 14 to 25; 3 = 26 to 35 (+5 skill-drill days); 4 = 36 to 47; 5 = 48 to 59; 6 = lesson 60 plus practice exams, error analysis and weak-area revision. Check: 8 + 12 + 10 + 12 + 12 + 1 = 55.
 - `lessonDay(n)` in bd-edition.ts gives each lesson's first plan day and is tested never to land on a revision or assessment day.
+- Month 6 (days 151 to 180) is laid out day by day in `src/features/final/plan.ts` and shown on the Final Month page: lesson 60 on days 151 and 152; five timed reading papers (days 153, 158, 165, 172, 176), each followed by an error-analysis day; weak-area quizzes, flashcards and topic practice on the other days; weekly tests on 157, 164, 171, 178; monthly assessment 6 on day 180. Day 179 is the readiness report.
 - Mastery gate: a lesson counts as done only after passing its check (70%, our own mark).
 - Open: the lesson plan keeps the books' own order. Industry lessons 41 to 50 are taught to everyone.
 

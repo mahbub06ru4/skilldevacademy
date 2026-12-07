@@ -112,3 +112,6 @@ All of it: unit titles for Book 1 (English titles are ours), culture topics read
 
 ## Content review, pass 1
 See docs/CONTENT_REVIEW_PASS_1.md. Assistant-led read of all Korean/English and all vocabulary Bangla: 14 fixes (one unsafe safety example, two romanization errors, translation and speaker errors, Bangla glosses) and a flashcard de-duplication. All content is still `draft`; native Korean and Bangla review is still needed. Not deployed yet.
+
+## Final month (days 151-180)
+`/final` (plan + readiness report) and `/errors` (open mistakes, retry, weak-area quiz) in `src/features/final`. Day plan in `plan.ts`. Quiz and exam attempts now also save `rightIds` (optional new field on `QuizAttempt` in packages/core) so a later right answer clears a mistake; older attempts can add mistakes but not clear them, and give no per-lesson accuracy. Limits: papers reuse the same 59 reading and 464 total questions, no listening, report is a summary of practice and not a prediction, days 153-179 use existing content only. Not deployed yet.

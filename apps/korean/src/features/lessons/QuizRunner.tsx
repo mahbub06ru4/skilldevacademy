@@ -32,7 +32,7 @@ export function QuizRunner({ questions, scopeId, title, onDone, onExit }: {
     const score = questions.filter(right).length;
     const bySkill: Record<string, [number, number]> = {};
     for (const x of questions) { const s = (bySkill[x.skill] ??= [0, 0]); s[1]++; if (right(x)) s[0]++; }
-    await saveAttempt({ id: `${scopeId}-${Date.now()}`, scopeId, takenAt: Date.now(), score, max: questions.length, bySkill, wrongIds: questions.filter((x) => !right(x)).map((x) => x.id) });
+    await saveAttempt({ id: `${scopeId}-${Date.now()}`, scopeId, takenAt: Date.now(), score, max: questions.length, bySkill, wrongIds: questions.filter((x) => !right(x)).map((x) => x.id), rightIds: questions.filter(right).map((x) => x.id) });
     const pct = Math.round((score / questions.length) * 100);
     onDone?.({ score, max: questions.length, pct, passed: pct >= PASS_PCT });
   };

@@ -31,7 +31,7 @@ export function Curriculum() {
 
       <Card className="space-y-1 text-sm">
         <h2 className="font-semibold">How the 180 days are laid out (draft)</h2>
-        <p>Each month has 30 days: days 7, 14, 21 and 28 are revision days, day 30 is the monthly check, and the other 25 are teaching days. Every lesson takes two teaching days. Month 1 starts with the 5 preliminary items (9 days). Months 1 to 6 cover lessons 6 to 13, 14 to 25, 26 to 35, 36 to 47, 48 to 59 and 60. The spare days, mostly in month 6, go to practice exams and revision.</p>
+        <p>Each month has 30 days: days 7, 14, 21 and 28 are revision days, day 30 is the monthly check, and the other 25 are teaching days. Every lesson takes two teaching days. Month 1 starts with the 5 preliminary items (9 days). Months 1 to 6 cover lessons 6 to 13, 14 to 25, 26 to 35, 36 to 47, 48 to 59 and 60. Month 6 has one new lesson, so its other days go to practice exams, error analysis and revision: see the <Link className="text-primary underline" to="/final">final month plan</Link>.</p>
       </Card>
 
       {byTheme(BD_LESSONS).map((t) => (
