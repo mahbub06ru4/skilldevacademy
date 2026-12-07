@@ -28,7 +28,7 @@ export const NAV: NavItem[] = [
   { path: '/pictures', label: 'Picture Learning', icon: Image, group: 'Practice', phase: 6, blurb: 'Picture and situation questions.' },
   { path: '/workplace', label: 'Workplace Korean', icon: HardHat, group: 'Practice', phase: 5, blurb: 'Work instructions, tools and industry units.' },
   { path: '/safety', label: 'Safety', icon: ShieldAlert, group: 'Practice', phase: 5, blurb: 'Safety signs and instructions.' },
-  { path: '/flashcards', label: 'Flashcards', icon: Layers, group: 'Practice', phase: 8, blurb: 'Spaced-repetition review.' },
+  { path: '/flashcards', label: 'Flashcards', icon: Layers, group: 'Practice', blurb: 'Spaced-repetition review of the lesson words.' },
   { path: '/quiz', label: 'Daily Quiz', icon: ListChecks, group: 'Assess', blurb: 'Short daily check.' },
   { path: '/weekly', label: 'Weekly Test', icon: CalendarCheck, group: 'Assess', blurb: 'Weekly revision test.' },
   { path: '/monthly', label: 'Monthly Assessment', icon: GraduationCap, group: 'Assess', blurb: 'End-of-month assessment.' },

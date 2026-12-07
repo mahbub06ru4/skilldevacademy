@@ -97,3 +97,6 @@ All of it: unit titles for Book 1 (English titles are ours), culture topics read
 - [x] `/exam`: 5 reading-section practice papers, 20 questions in 25 minutes (6 vocabulary, 8 grammar, 6 reading), no feedback until hand-in, auto hand-in at time-out, marks estimated out of 50 (unofficial). Saved as `exam-mock-reading-N`; the dashboard counts them as practice exams.
 - Limits: no listening section (no audio); no official reading passages or pictures; the reading pool is only the 58 short reading questions of the lessons, so papers repeat questions across papers; all questions are our own drafts. Sets are deterministic (same every time).
 - Still not built: Listening, Reading, Picture Learning, Workplace Korean, Safety, Flashcards, Progress and Badges, Notebook.
+
+## Flashcards
+`/flashcards`: spaced repetition over the 696 lesson words (`src/features/flashcards`). SM-2 style scheduler with Again/Hard/Good/Easy; cards saved in the `srs` store as `vocab:<id>` (already counted by the dashboard and the backup). Sessions: due cards first, then up to 10 new words in lesson order, optionally limited to one lesson; "Again" cards return in the same session. Limits: no audio, text cards only (no pictures), intervals are our own scheduler choice, all words are unreviewed drafts. Not deployed yet.
