@@ -34,7 +34,7 @@ export const NAV: NavItem[] = [
   { path: '/monthly', label: 'Monthly Assessment', icon: GraduationCap, group: 'Assess', blurb: 'End-of-month assessment.' },
   { path: '/exam', label: 'Exam Simulator', icon: Timer, group: 'Assess', blurb: 'Timed reading-section practice exam (no listening yet).' },
   { path: '/progress', label: 'Progress & Badges', icon: Trophy, group: 'You', phase: 8, blurb: 'Achievements and skill progress.' },
-  { path: '/notebook', label: 'Notebook', icon: NotebookPen, group: 'You', phase: 8, blurb: 'Your personal notes.' },
+  { path: '/notebook', label: 'Notebook', icon: NotebookPen, group: 'You', blurb: 'Your personal notes, saved in this browser.' },
   { path: '/eps-info', label: 'Bangladesh EPS Info', icon: Landmark, group: 'You', blurb: 'Official sources for EPS-TOPIK in Bangladesh.' },
   { path: '/exam-format', label: 'Exam Format', icon: Info, group: 'You', blurb: 'The regular and Special EPS-TOPIK formats.' },
   { path: '/settings', label: 'Settings', icon: Settings, group: 'You', blurb: 'Theme and display preferences.' },

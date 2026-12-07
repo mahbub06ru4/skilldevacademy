@@ -100,3 +100,6 @@ All of it: unit titles for Book 1 (English titles are ours), culture topics read
 
 ## Flashcards
 `/flashcards`: spaced repetition over the 696 lesson words (`src/features/flashcards`). SM-2 style scheduler with Again/Hard/Good/Easy; cards saved in the `srs` store as `vocab:<id>` (already counted by the dashboard and the backup). Sessions: due cards first, then up to 10 new words in lesson order, optionally limited to one lesson; "Again" cards return in the same session. Limits: no audio, text cards only (no pictures), intervals are our own scheduler choice, all words are unreviewed drafts. Not deployed yet.
+
+## Notebook
+`/notebook` (`src/features/notebook`): personal notes in the `notebook` store (already in backup/restore). Add, edit, search, delete with inline confirmation. A note may name a Korean word; if it matches a lesson word its Bangla/English meaning is shown. Limits: text only, no tags or folders, local to one browser. Not deployed yet.
