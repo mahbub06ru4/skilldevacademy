@@ -2,7 +2,7 @@
 
 Premium, bilingual (বাংলা default + English) static website for **SkillDev Academy** — Abacus, Phonics, Language Learning, Visa Process, Air Ticketing, School Programming and Software Development training.
 
-- Live domain (planned): <https://skilldevacademy.khoozo.com>
+- Live domain (planned): <https://skilldev.org>
 - Hosting: GitHub Pages (static files only — no backend, no build step required)
 - Stack: HTML5, CSS3 (design tokens, no gradients), vanilla ES6+ modules, LocalStorage, Intersection Observer, inline SVG icons
 - Tagline: *Brain আপনার, বিকশিত করার দায়িত্ব আমাদের।*
@@ -15,7 +15,7 @@ Premium, bilingual (বাংলা default + English) static website for **Skil
 .
 ├── index.html                 Home
 ├── 404.html                   Custom 404 (works on custom domain and github.io/<repo>)
-├── CNAME                      skilldevacademy.khoozo.com
+├── CNAME                      skilldev.org
 ├── sitemap.xml, robots.txt, manifest.webmanifest, .nojekyll
 ├── pages/                     about, founder, courses, course (data-driven), free-class,
 │                              cart, favourites, checkout, contact, privacy, terms, refund
@@ -79,17 +79,17 @@ npm test        # every page in both languages + links/assets, cart/pricing/i18n
 2. **Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` / `/ (root)`**.
 3. Wait for the green deployment; the site is available at `https://<user>.github.io/<repo>/` (all links are relative, so project sites work).
 
-### Custom domain `skilldevacademy.khoozo.com`
+### Custom domain `skilldev.org`
 
-1. The `CNAME` file in this repo already contains `skilldevacademy.khoozo.com`.
-2. In the DNS panel for **khoozo.com** add:
+1. The `CNAME` file in this repo already contains `skilldev.org`.
+2. In the DNS panel for **skilldev.org** add (apex domain, so A records, not a CNAME):
 
-   | Type  | Host / Name       | Value                     |
-   |-------|-------------------|---------------------------|
-   | CNAME | `skilldevacademy` | `mahbub06ru4.github.io`   |
+   | Type  | Host / Name | Value                                                                  |
+   |-------|-------------|------------------------------------------------------------------------|
+   | A     | `@`         | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
+   | CNAME | `www`       | `mahbub06ru4.github.io`                                                |
 
-   (Do not add an A record for a sub-domain; use the CNAME.)
-3. In **Settings → Pages → Custom domain** enter `skilldevacademy.khoozo.com`, save, wait for the DNS check, then tick **Enforce HTTPS**.
+3. In **Settings → Pages → Custom domain** enter `skilldev.org`, save, wait for the DNS check, then tick **Enforce HTTPS**.
 4. DNS can take from a few minutes up to 24 hours to propagate.
 
 ## Everyday edits

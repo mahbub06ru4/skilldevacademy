@@ -4,4 +4,4 @@ Disallow: /pages/cart.html
 Disallow: /pages/checkout.html
 Disallow: /pages/favourites.html
 
-Sitemap: https://skilldevacademy.khoozo.com/sitemap.xml
+Sitemap: https://skilldev.org/sitemap.xml

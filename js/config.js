@@ -4,7 +4,7 @@
  */
 export const SITE = {
   name: 'SkillDev Academy',
-  domain: 'https://skilldevacademy.khoozo.com',
+  domain: 'https://skilldev.org',
   founder: 'Mahbub Mahi',
   // Set to e.g. 'assets/images/founder/mahbub-mahi.jpg' after adding the portrait file; '' shows the "MM" monogram.
   founderPhoto: '',

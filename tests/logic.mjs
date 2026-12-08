@@ -136,7 +136,7 @@ test('inquiry message and wa.me link', () => {
 test('contact constants match the specification', () => {
   assert.equal(SITE.bkashNumber, '01719023054');
   assert.equal(SITE.whatsappNumber, '8801818120900');
-  assert.equal(SITE.domain, 'https://skilldevacademy.khoozo.com');
+  assert.equal(SITE.domain, 'https://skilldev.org');
 });
 test('Bangla and English UI dictionaries have identical keys', () => {
   const bn = Object.keys(UI.bn), en = Object.keys(UI.en);

@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 import { COURSES } from '../js/data/courses.js';
 
 const ROOT_DIR = join(dirname(fileURLToPath(import.meta.url)), '..');
-const DOMAIN = 'https://skilldevacademy.khoozo.com';
+const DOMAIN = 'https://skilldev.org';
 const NAME = 'SkillDev Academy';
 
 const PAGES = [
@@ -133,5 +133,5 @@ write(
     2
   ) + '\n'
 );
-write('CNAME', 'skilldevacademy.khoozo.com\n');
+write('CNAME', 'skilldev.org\n');
 write('.nojekyll', '');

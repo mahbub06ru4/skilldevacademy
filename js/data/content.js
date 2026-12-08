@@ -258,7 +258,7 @@ export const CONTACT = {
     { i: 'whatsapp', t: L('WhatsApp হটলাইন', 'WhatsApp hotline') },
     { i: 'building', t: L('ক্লাস: বর্তমানে অনলাইন (অফলাইন ও হাইব্রিড ভবিষ্যতে)', 'Classes: currently online (offline and hybrid later)') },
     { i: 'user', t: L('ফাউন্ডার: মাহবুব মাহি', 'Founder: Mahbub Mahi') },
-    { i: 'globe', t: L('ওয়েবসাইট: skilldevacademy.khoozo.com', 'Website: skilldevacademy.khoozo.com') },
+    { i: 'globe', t: L('ওয়েবসাইট: skilldev.org', 'Website: skilldev.org') },
   ],
   addressTitle: L('অফিসের ঠিকানা', 'Office address'),
   addressNote: L('আসার আগে WhatsApp-এ যোগাযোগ করে নেওয়ার অনুরোধ রইল।', 'Please contact us on WhatsApp before visiting.'),
