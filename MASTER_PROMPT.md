@@ -15,7 +15,7 @@ This must look like a premium professional education platform, not an ordinary c
 
 Build a complete, production-quality static website that can be hosted on GitHub Pages and later connected to:
 
-`https://skilldevacademy.khoozo.com`
+`https://skilldev.org`
 
 ---
 
@@ -27,7 +27,7 @@ Build a complete, production-quality static website that can be hosted on GitHub
 **Founder:** Mahbub Mahi
 **Website Language:** Bangla by default, with English toggle.
 **Hosting:** GitHub Pages.
-**Future Domain:** skilldevacademy.khoozo.com
+**Future Domain:** skilldev.org
 **Business Model:** Initially 100% online training. The academy may introduce physical/offline classes in the future.
 
 ## Brand Identity
@@ -206,7 +206,7 @@ Semantic HTML, SEO titles, meta descriptions, Open Graph, canonical URLs, sitema
 
 # 16. GITHUB PAGES DEPLOYMENT
 
-index.html, assets/, css/, js/, pages/, favicon, 404.html, README.md. Relative paths, no server-side routing, course-detail links must work after refresh. Lightweight, no build step required. CNAME for skilldevacademy.khoozo.com and DNS documentation. Do not assume DNS is configured.
+index.html, assets/, css/, js/, pages/, favicon, 404.html, README.md. Relative paths, no server-side routing, course-detail links must work after refresh. Lightweight, no build step required. CNAME for skilldev.org and DNS documentation. Do not assume DNS is configured.
 
 ---
 
