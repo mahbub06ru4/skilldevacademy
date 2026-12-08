@@ -485,6 +485,14 @@ export const COURSES = [
       { id: 'online', mode: 'online', label: L('অনলাইন', 'Online'), amount: 10000, unit: 'course' },
       { id: 'offline', mode: 'offline', label: L('অফলাইন', 'Offline'), amount: 30000, unit: 'course' },
     ],
+    offer: {
+      was: 30000,
+      now: 5000,
+      text: L(
+        '৩০,০০০ টাকার কোর্স মাত্র ৫,০০০ টাকায়! (অথবা মাসে ১,০০০ টাকা কিস্তি) — শুধু ১৬ ডিসেম্বর, বিজয় দিবস উপলক্ষে। অফারে ভর্তি হতে WhatsApp-এ যোগাযোগ করুন।',
+        'A 30,000 taka course for only 5,000 taka! (or 1,000 taka a month in instalments) — only for 16 December, Victory Day. Contact us on WhatsApp to join at this offer.'
+      ),
+    },
     feesTitle: L('কোর্স ফি', 'Course fees'),
     learn: list(
       ['হাঙ্গুল পড়া, লেখা ও উচ্চারণ', 'Reading, writing and pronouncing Hangul'],
@@ -501,50 +509,50 @@ export const COURSES = [
       {
         t: L('মডিউল ১ — হাঙ্গুল', 'Module 1 — Hangul'),
         items: list(
-          ['স্বরবর্ণ ও ব্যঞ্জনবর্ণ পড়া ও লেখা', 'Reading and writing vowels and consonants'],
-          ['উচ্চারণ ও ধ্বনি-নিয়ম', 'Pronunciation and sound rules']
+          ['হাঙ্গুলের স্বর-ব্যঞ্জন পড়া ও লেখা, উচ্চারণ ও ধ্বনি-নিয়ম (প্রাথমিক ৫টি অংশ)', 'Reading and writing Hangul vowels and consonants, pronunciation and sound rules (the 5 preliminary parts)'],
+          ['অভিবাদন, নিজের পরিচয়, পেশা ও পরিবার নিয়ে প্রথম পাঠ (পাঠ ৬–১৩)', 'First lessons on greetings, introductions, jobs and family (lessons 6–13)']
         ),
       },
       {
         t: L('মডিউল ২ — ভোকাবুলারি', 'Module 2 — Vocabulary'),
         items: list(
-          ['দৈনন্দিন ও কাজ-সংশ্লিষ্ট প্রয়োজনীয় শব্দ', 'Essential everyday and work-related words'],
-          ['নিয়মিত শব্দ রিভিশন ও কুইজ', 'Regular vocabulary revision and quizzes']
+          ['প্রতিটি পাঠের শব্দ, উচ্চারণ ও বাংলা অর্থসহ — মোট ৬৯৬টি শব্দ', 'Words from every lesson with pronunciation and Bangla meaning — 696 words in total'],
+          ['ফ্ল্যাশকার্ডে স্পেসড রিপিটিশন ও নিজের নোটবুক', 'Spaced-repetition flashcards and a personal notebook']
         ),
       },
       {
         t: L('মডিউল ৩ — ব্যাকরণ', 'Module 3 — Grammar'),
         items: list(
-          ['মৌলিক বাক্যগঠন ও কণা (particles)', 'Basic sentence structure and particles'],
-          ['ক্রিয়ার রূপ ও সাধারণ ব্যাকরণ-প্যাটার্ন', 'Verb forms and common grammar patterns']
+          ['প্রতিটি পাঠে ২টি করে ব্যাকরণ-প্যাটার্ন: কণা (particles), ক্রিয়ার রূপ, সময় ও অনুরোধের গঠন', 'Two grammar patterns in every lesson: particles, verb forms, time and request structures'],
+          ['প্রতি পাঠের শেষে ৭০% পাস-মার্কের চেক (আমাদের নিজস্ব মান)', 'A check at the end of each lesson with a 70% pass mark (our own standard)']
         ),
       },
       {
         t: L('মডিউল ৪ — দৈনন্দিন কথোপকথন', 'Module 4 — Daily Conversation'),
         items: list(
-          ['পরিচয়, অভিবাদন ও দৈনন্দিন প্রয়োজনের কথোপকথন', 'Introductions, greetings and everyday conversation'],
-          ['জোড়ায় ও দলে বলার অনুশীলন', 'Pair and group speaking practice']
+          ['দৈনন্দিন জীবন: খাবার, কেনাকাটা, যাতায়াত, দিক, বাসস্থান, ডাক্তার ও উৎসব (পাঠ ১৪–৩৫)', 'Daily life: food, shopping, transport, directions, housing, the doctor and festivals (lessons 14–35)'],
+          ['প্রতি পাঠে কথোপকথন পড়া ও বলার অনুশীলন; শব্দ ও বাক্যে Listen ও Slow বাটনে উচ্চারণ শোনা', 'Dialogue reading and speaking practice in each lesson; Listen and Slow buttons for words and sentences']
         ),
       },
       {
         t: L('মডিউল ৫ — কর্মক্ষেত্রের কোরিয়ান', 'Module 5 — Workplace Korean'),
         items: list(
-          ['কাজের নির্দেশনা, নিরাপত্তা-বার্তা ও সাধারণ কর্মক্ষেত্রের শব্দ', 'Work instructions, safety messages and common workplace words'],
-          ['সহকর্মী ও সুপারভাইজারের সঙ্গে সৌজন্যমূলক কথোপকথন', 'Polite conversation with colleagues and supervisors']
+          ['কাজের নির্দেশনা, যন্ত্র ও কৃষিকাজের শব্দ, সহকর্মী ও সুপারভাইজারের সঙ্গে ভদ্র কথা (পাঠ ৩৬–৪৭, ৫০)', 'Work instructions, machine and farm vocabulary, polite talk with colleagues and supervisors (lessons 36–47 and 50)'],
+          ['নিরাপত্তা-বিষয়ক ভাষা অনুশীলন (পাঠ ৪৮, ৪৯, ৫৯, ৬০) — এটি ভাষা-অনুশীলন, নিরাপত্তা-প্রশিক্ষণ নয়', 'Safety-related language practice (lessons 48, 49, 59, 60) — language practice, not safety training']
         ),
       },
       {
         t: L('মডিউল ৬ — Reading', 'Module 6 — Reading'),
         items: list(
-          ['ছোট বাক্য, নোটিশ ও নির্দেশনা পড়ে বোঝা', 'Understanding short sentences, notices and instructions'],
-          ['পরীক্ষার ধরনের Reading অনুশীলন', 'Exam-style Reading practice']
+          ['ছোট সংলাপ ও নির্দেশনা পড়ে বোঝার ৫৯টি প্রশ্ন, ১০টির সেটে অনুশীলন', '59 short reading-comprehension questions practised in sets of 10'],
+          ['পরীক্ষার ধরনের সময়-ধরা Reading পেপার (৫টি)', 'Timed exam-style Reading papers (5)']
         ),
       },
       {
         t: L('মডিউল ৭ — Listening', 'Module 7 — Listening'),
         items: list(
-          ['কোরিয়ান অডিও শুনে বোঝার অনুশীলন', 'Practising understanding of spoken Korean audio'],
-          ['পরীক্ষার ধরনের Listening অনুশীলন', 'Exam-style Listening practice']
+          ['শব্দ, বাক্য ও সংলাপের উচ্চারণ শোনা — ব্রাউজারের কোরিয়ান কণ্ঠে (কৃত্রিম কণ্ঠ বলে চিহ্নিত)', 'Listening to words, sentences and dialogues with the browser\'s Korean voice (labelled as a synthetic voice)'],
+          ['পরীক্ষার ধরনের Listening অনুশীলন — নেটিভ রেকর্ডিং যোগ হলে চালু হবে', 'Exam-style Listening practice — will open once native recordings are added']
         ),
       },
       {
@@ -557,8 +565,8 @@ export const COURSES = [
       {
         t: L('মডিউল ৯ — EPS-TOPIK মক টেস্ট', 'Module 9 — EPS-TOPIK Mock Tests'),
         items: list(
-          ['সময় ধরে মক টেস্ট অনুশীলন', 'Timed mock-test practice'],
-          ['ভুল বিশ্লেষণ ও ফিডব্যাক', 'Mistake review and feedback']
+          ['শেষ মাসে ৫টি সময়-ধরা মক পেপার, সাপ্তাহিক পরীক্ষা ও মাসিক মূল্যায়ন', 'Five timed mock papers, weekly tests and a monthly assessment in the final month'],
+          ['ভুল বিশ্লেষণ, দুর্বল অংশের কুইজ, প্রস্তুতির রিপোর্ট; অগ্রগতি ও ব্যাজ (আমাদের নিজস্ব মান — অফিসিয়াল স্কোর নয়)', 'Error review, a weak-area quiz, a readiness report, progress and badges (our own marks — not official scores)']
         ),
       },
     ],

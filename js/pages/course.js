@@ -127,7 +127,7 @@ export function render() {
 
         ${c.intro ? `<section class="block reveal" id="intro"><h2>${esc(tr(c.intro.title))}</h2>${c.intro.paras.map((p) => `<p>${esc(tr(p))}</p>`).join('')}</section>` : ''}
 
-        ${c.feesTitle && c.variants ? `<section class="block reveal" id="fees"><h2>${esc(tr(c.feesTitle))}</h2>${feesTable(c)}</section>` : ''}
+        ${c.feesTitle && c.variants ? `<section class="block reveal" id="fees"><h2>${esc(tr(c.feesTitle))}</h2>${c.offer ? `<div class="notice notice--info" role="note"><p><strong>${esc(tr(c.offer.text))}</strong></p></div>` : ''}${feesTable(c)}</section>` : ''}
 
         ${c.id === 'abacus' ? `<div class="free-inline free-inline--lg reveal"><div>${icon('abacus', 28)}<div><strong>${esc(t('sim_promo_title'))}</strong><span>${esc(t('sim_promo_text'))}</span></div></div>
           <a class="btn btn--primary" href="${routes.abacusSim}">${esc(t('sim_try'))}</a></div>` : ''}
