@@ -1,6 +1,6 @@
 import { SITE, url } from '../config.js';
 import { icon } from '../core/icons.js';
-import { t, tr } from '../core/i18n.js';
+import { t, tr, getLang, setLang } from '../core/i18n.js';
 import { CATEGORIES } from '../data/categories.js';
 import { routes, courseUrl, coursesUrl } from '../core/routes.js';
 import { waLink } from '../core/whatsapp.js';
@@ -70,6 +70,10 @@ export function renderFooter() {
     <div class="footer__bottom">
       <div class="container footer__bottom-row">
         <p>${esc(t('copyright').replace('{y}', new Date().getFullYear()))}</p>
+        <div class="lang-toggle" role="group" aria-label="${esc(t('lang_switch'))}">
+          <button type="button" data-lang="bn" aria-pressed="${getLang() === 'bn'}" lang="bn">বাংলা</button>
+          <button type="button" data-lang="en" aria-pressed="${getLang() === 'en'}" lang="en">English</button>
+        </div>
         <ul>
           <li><a href="${routes.privacy}">${esc(t('privacy'))}</a></li>
           <li><a href="${routes.terms}">${esc(t('terms'))}</a></li>
@@ -78,4 +82,5 @@ export function renderFooter() {
       </div>
     </div>
   </footer>`;
+  host.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
 }

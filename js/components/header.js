@@ -1,7 +1,7 @@
 import { url, SITE } from '../config.js';
 import { esc } from '../core/dom.js';
 import { icon } from '../core/icons.js';
-import { t, tr, getLang, setLang } from '../core/i18n.js';
+import { t, tr } from '../core/i18n.js';
 import { routes, coursesUrl, freeUrl } from '../core/routes.js';
 import { cart, favourites } from '../core/store.js';
 import { CATEGORIES } from '../data/categories.js';
@@ -82,7 +82,6 @@ function mobileNavHtml() {
 export function renderHeader() {
   const host = document.getElementById('site-header');
   if (!host) return;
-  const lang = getLang();
   host.innerHTML = `
   <header class="site-header" id="site-header-bar">
     <div class="container header__row">
@@ -105,10 +104,6 @@ export function renderHeader() {
       </nav>
 
       <div class="header__actions">
-        <div class="lang-toggle" role="group" aria-label="${esc(t('lang_switch'))}">
-          <button type="button" data-lang="bn" aria-pressed="${lang === 'bn'}" lang="bn">বাংলা</button>
-          <button type="button" data-lang="en" aria-pressed="${lang === 'en'}" lang="en">English</button>
-        </div>
         <a class="icon-btn" href="${routes.favourites}" aria-label="${esc(t('favourites'))}" title="${esc(t('favourites'))}">
           ${icon('heart', 22)}<span class="count" data-fav-count hidden>0</span></a>
         <button type="button" class="icon-btn" data-open-cart aria-label="${esc(t('cart'))}" title="${esc(t('cart'))}">
@@ -195,9 +190,6 @@ function bind(host) {
     }
     if (e.target.closest('a')) setMobile(false);
   });
-
-  // language
-  host.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
 
   // cart drawer
   host.querySelector('[data-open-cart]').addEventListener('click', openDrawer);
