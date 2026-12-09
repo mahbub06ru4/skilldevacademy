@@ -11,6 +11,7 @@ export const routes = {
   favourites: url('pages/favourites.html'),
   checkout: url('pages/checkout.html'),
   contact: url('pages/contact.html'),
+  careers: url('pages/careers.html'),
   privacy: url('pages/privacy.html'),
   terms: url('pages/terms.html'),
   refund: url('pages/refund.html'),

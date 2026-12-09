@@ -37,6 +37,7 @@ export function renderFooter() {
           <li><a href="${routes.free}">${esc(t('nav_free'))}</a></li>
           <li><a href="${routes.founder}">${esc(t('nav_founder'))}</a></li>
           <li><a href="${routes.contact}">${esc(t('nav_contact'))}</a></li>
+          <li><a href="${routes.careers}">${esc(t('nav_careers'))}</a></li>
         </ul>
       </nav>
       <nav class="footer__col" aria-label="${esc(t('popular_courses'))}">

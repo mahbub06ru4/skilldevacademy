@@ -27,6 +27,7 @@ const PAGES = [
   { file: 'pages/favourites.html', page: 'favourites', title: 'প্রিয় কোর্সসমূহ', desc: 'আপনার সংরক্ষিত প্রিয় কোর্সের তালিকা।', priority: '0.3', noindex: true },
   { file: 'pages/checkout.html', page: 'checkout', title: 'চেকআউট — ম্যানুয়াল bKash পেমেন্ট', desc: 'bKash-এ পেমেন্ট করে WhatsApp-এর মাধ্যমে Enroll Request পাঠান।', priority: '0.3', noindex: true },
   { file: 'pages/contact.html', page: 'contact', title: 'যোগাযোগ করুন', desc: 'SkillDev Academy-এর সাথে যোগাযোগ করুন — WhatsApp হটলাইন +880 1818-120900, উত্তরা, ঢাকা।', priority: '0.7' },
+  { file: 'pages/careers.html', page: 'careers', title: 'ক্যারিয়ার — ট্রেইনার ও শিক্ষক নিয়োগ', desc: 'SkillDev Academy-তে পেশাদার ও অভিজ্ঞ ট্রেইনার ও শিক্ষক নিয়োগ: অ্যাবাকাস, ফনিক্স, IELTS, স্পোকেন ইংলিশ ও সব ভাষা। অনলাইন, অফলাইন ও হাইব্রিড।', priority: '0.6' },
   { file: 'pages/privacy.html', page: 'privacy', title: 'প্রাইভেসি পলিসি', desc: 'SkillDev Academy প্রাইভেসি পলিসি।', priority: '0.2' },
   { file: 'pages/terms.html', page: 'terms', title: 'শর্তাবলি', desc: 'SkillDev Academy শর্তাবলি।', priority: '0.2' },
   { file: 'pages/refund.html', page: 'refund', title: 'রিফান্ড পলিসি', desc: 'SkillDev Academy রিফান্ড পলিসি।', priority: '0.2' },

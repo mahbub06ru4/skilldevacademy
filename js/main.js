@@ -26,6 +26,7 @@ const LOADERS = {
   favourites: () => import('./pages/favourites.js'),
   checkout: () => import('./pages/checkout.js'),
   contact: () => import('./pages/contact.js'),
+  careers: () => import('./pages/careers.js'),
   privacy: () => import('./pages/legal.js'),
   terms: () => import('./pages/legal.js'),
   refund: () => import('./pages/legal.js'),
