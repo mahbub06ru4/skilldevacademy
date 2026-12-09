@@ -126,6 +126,22 @@ test('WhatsApp enroll message contains payment details and no "paid/verified" cl
   assert.match(msg, /x 2 month/);
   assert.doesNotMatch(msg, /payment (is )?(verified|confirmed|successful)/i);
 });
+test('Visa and Air Ticketing carry the Victory Day combo offer with the stated prices, valid until 16 December', async () => {
+  for (const id of ['visa', 'ticketing']) {
+    const o = get(id).offer;
+    assert.equal(o.was, 30000); assert.equal(o.until, '2026-12-16');
+    const t = o.points.map((x) => x.en).join(' ');
+    assert.match(t, /6,000/); assert.match(t, /5,000/); assert.match(t, /2,000/);
+    assert.equal(get(id).variants.find((v) => v.id === 'online').amount, 5000); // base fees unchanged
+  }
+  const { offerActive } = await import('../js/pages/course.js');
+  const real = Date.now;
+  try {
+    Date.now = () => Date.parse('2026-12-16T20:00:00+06:00'); assert.equal(offerActive(get('visa')), true);
+    Date.now = () => Date.parse('2026-12-17T00:00:01+06:00'); assert.equal(offerActive(get('visa')), false);
+    assert.equal(offerActive(get('korean-eps')), true); // that offer has no end date
+  } finally { Date.now = real; }
+});
 test('inquiry message and wa.me link', () => {
   const m = buildInquiryMessage({ kind: 'free', name: 'A', mobile: '017', courseTitle: 'Abacus', time: 'Evening' });
   assert.match(m, /Free Class Request/);

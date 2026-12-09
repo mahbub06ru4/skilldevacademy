@@ -30,6 +30,25 @@ function initialVariant(c) {
   return v?.id ?? defaultVariant(c);
 }
 
+/** Offer notice. offer.until ('YYYY-MM-DD') hides the offer after that day ends in Bangladesh time (UTC+6). */
+export function offerActive(c) {
+  if (!c.offer) return false;
+  if (!c.offer.until) return true;
+  const end = Date.parse(`${c.offer.until}T23:59:59+06:00`);
+  return Number.isNaN(end) || Date.now() <= end;
+}
+
+function offerHtml(c) {
+  if (!offerActive(c)) return '';
+  const o = c.offer;
+  return `<div class="notice notice--info offer" role="note"><div>
+    <p><strong>${esc(tr(o.text))}</strong></p>
+    ${o.was && o.wasLabel ? `<p class="offer__was">${esc(tr(o.wasLabel ?? { bn: 'রেগুলার ফি', en: 'Regular fee' }))}: <s>${esc(money(o.was))}</s></p>` : ''}
+    ${o.points ? `<ul class="check-list offer__points">${o.points.map((x) => `<li>${icon('circle-check', 20)}<span>${esc(tr(x))}</span></li>`).join('')}</ul>` : ''}
+    ${o.note ? `<p class="offer__note">${esc(tr(o.note))}</p>` : ''}
+  </div></div>`;
+}
+
 function feesTable(c) {
   if (!c.variants) return '';
   return `<table class="fee-table"><tbody>${c.variants
@@ -127,7 +146,7 @@ export function render() {
 
         ${c.intro ? `<section class="block reveal" id="intro"><h2>${esc(tr(c.intro.title))}</h2>${c.intro.paras.map((p) => `<p>${esc(tr(p))}</p>`).join('')}</section>` : ''}
 
-        ${c.feesTitle && c.variants ? `<section class="block reveal" id="fees"><h2>${esc(tr(c.feesTitle))}</h2>${c.offer ? `<div class="notice notice--info" role="note"><p><strong>${esc(tr(c.offer.text))}</strong></p></div>` : ''}${feesTable(c)}</section>` : ''}
+        ${c.feesTitle && c.variants ? `<section class="block reveal" id="fees"><h2>${esc(tr(c.feesTitle))}</h2>${offerHtml(c)}${feesTable(c)}</section>` : ''}
 
         ${c.id === 'abacus' ? `<div class="free-inline free-inline--lg reveal"><div>${icon('abacus', 28)}<div><strong>${esc(t('sim_promo_title'))}</strong><span>${esc(t('sim_promo_text'))}</span></div></div>
           <a class="btn btn--primary" href="${routes.abacusSim}">${esc(t('sim_try'))}</a></div>` : ''}

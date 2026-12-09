@@ -1018,6 +1018,19 @@ html[dir='rtl'] .select {
 .notice p:last-child {
   margin: 0;
 }
+.offer p {
+  margin: 0 0 0.4rem;
+}
+.offer__was {
+  color: var(--muted, #667085);
+}
+.offer__points {
+  margin: 0.5rem 0;
+}
+.offer__note {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
 .notice--info {
   background: var(--blue-50);
   border-color: var(--blue-100);

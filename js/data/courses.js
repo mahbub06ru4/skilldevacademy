@@ -701,6 +701,22 @@ export const COURSES = [
       { id: 'online', mode: 'online', label: L('অনলাইন', 'Online'), amount: 5000, unit: 'course' },
       { id: 'offline', mode: 'offline', label: L('অফলাইন', 'Offline'), amount: 15000, unit: 'course' },
     ],
+    feesTitle: L('কোর্স ফি', 'Course fees'),
+    offer: {
+      until: '2026-12-16', // shown through the end of 16 December 2026 (Bangladesh time), then hidden automatically
+      text: L(
+        'বিজয় দিবস (১৬ ডিসেম্বর) উপলক্ষে মেগা ডিসকাউন্ট অফার: ভিসা প্রসেস ও এয়ার টিকেটিং কম্বো কোর্স',
+        'Victory Day (16 December) mega discount offer: the Visa Process and Air Ticketing combo course'
+      ),
+      was: 30000,
+      wasLabel: L('রেগুলার কোর্স ফি', 'Regular course fee'),
+      points: [
+        L('বিশেষ ছাড়ে মাত্র ৬,০০০ টাকা! (৩ মাসের সম্পূর্ণ কম্বো কোর্স)', 'Only 6,000 taka at the special discount! (the complete 3-month combo course)'),
+        L('এককালীন পরিশোধে মাত্র ৫,০০০ টাকা! (বিজয় দিবস স্পেশাল)', 'Only 5,000 taka if you pay in one go! (Victory Day special)'),
+        L('সহজ কিস্তি সুবিধা: প্রতি মাসে মাত্র ২,০০০ টাকা করে পরিশোধের সুযোগ!', 'Easy instalments: pay just 2,000 taka a month!'),
+      ],
+      note: L('এই অফারটি শুধুমাত্র ১৬ ডিসেম্বর পর্যন্ত এবং সীমিত সংখ্যক আসনের জন্য প্রযোজ্য।', 'This offer is valid only until 16 December and for a limited number of seats.'),
+    },
     learn: list(
       ['বিভিন্ন দেশের ভিসা প্রসেস', 'Visa process for different countries'],
       ['ভিসার ধরন (Visa categories)', 'Visa categories'],
@@ -814,6 +830,22 @@ export const COURSES = [
       { id: 'online', mode: 'online', label: L('অনলাইন', 'Online'), amount: 5000, unit: 'course' },
       { id: 'offline', mode: 'offline', label: L('অফলাইন', 'Offline'), amount: 15000, unit: 'course' },
     ],
+    feesTitle: L('কোর্স ফি', 'Course fees'),
+    offer: {
+      until: '2026-12-16', // shown through the end of 16 December 2026 (Bangladesh time), then hidden automatically
+      text: L(
+        'বিজয় দিবস (১৬ ডিসেম্বর) উপলক্ষে মেগা ডিসকাউন্ট অফার: ভিসা প্রসেস ও এয়ার টিকেটিং কম্বো কোর্স',
+        'Victory Day (16 December) mega discount offer: the Visa Process and Air Ticketing combo course'
+      ),
+      was: 30000,
+      wasLabel: L('রেগুলার কোর্স ফি', 'Regular course fee'),
+      points: [
+        L('বিশেষ ছাড়ে মাত্র ৬,০০০ টাকা! (৩ মাসের সম্পূর্ণ কম্বো কোর্স)', 'Only 6,000 taka at the special discount! (the complete 3-month combo course)'),
+        L('এককালীন পরিশোধে মাত্র ৫,০০০ টাকা! (বিজয় দিবস স্পেশাল)', 'Only 5,000 taka if you pay in one go! (Victory Day special)'),
+        L('সহজ কিস্তি সুবিধা: প্রতি মাসে মাত্র ২,০০০ টাকা করে পরিশোধের সুযোগ!', 'Easy instalments: pay just 2,000 taka a month!'),
+      ],
+      note: L('এই অফারটি শুধুমাত্র ১৬ ডিসেম্বর পর্যন্ত এবং সীমিত সংখ্যক আসনের জন্য প্রযোজ্য।', 'This offer is valid only until 16 December and for a limited number of seats.'),
+    },
     learn: list(
       ['এয়ারলাইন রিজার্ভেশনের মৌলিক ধারণা', 'Airline reservation fundamentals'],
       ['Passenger Name Record (PNR)', 'Passenger Name Records (PNR)'],
