@@ -6,6 +6,7 @@ const L = (bn, en) => ({ bn, en });
 
 /** Credential highlights — wording follows the supplied profile exactly. */
 export const BADGES = [
+  { i: 'star', k: 'TALENT', t: L('ট্যালেন্ট স্কলারশিপ — ক্লাস ৫ ও ক্লাস ৮', 'Talent Scholarship — Class 5 and Class 8') },
   { i: 'cap', k: 'BUET', t: L('IAC, BUET', 'IAC, BUET') },
   { i: 'award', k: 'ILO', t: L('সাবেক মাস্টার ট্রেইনার, ILO', 'Former Master Trainer, ILO') },
   { i: 'users', k: 'LICT', t: L('সাবেক ট্রেইনার, LICT প্রজেক্ট', 'Former Trainer, LICT Project') },
@@ -79,7 +80,7 @@ export const HOME = {
 
   founder: {
     eyebrow: L('ফাউন্ডার ও লিড ট্রেইনার', 'Founder & Lead Trainer'),
-    title: L('মাহবুব মাহি', 'Mahbub Mahi'),
+    title: L('ইঞ্জি. মাহবুব মাহি', 'Eng. Mahbub Mahi'),
     text: L(
       'ইউনিভার্সিটি অব রাজশাহী থেকে ইলেকট্রিক্যাল অ্যান্ড ইলেকট্রনিক ইঞ্জিনিয়ারিংয়ে বিএসসি ও এমএসসি। প্রফেশনাল সফটওয়্যার ইঞ্জিনিয়ার ও ট্রেইনার — যার রয়েছে আন্তর্জাতিক পেশাগত অভিজ্ঞতা।',
       'BSc and MSc in Electrical and Electronic Engineering from the University of Rajshahi. A professional software engineer and trainer with international professional experience.'
@@ -172,10 +173,10 @@ export const ABOUT = {
 /* ------------------------------ FOUNDER ------------------------------ */
 export const FOUNDER = {
   role: L('ফাউন্ডার ও লিড ট্রেইনার', 'Founder & Lead Trainer'),
-  name: L('মাহবুব মাহি', 'Mahbub Mahi'),
+  name: L('ইঞ্জি. মাহবুব মাহি', 'Eng. Mahbub Mahi'),
   intro: L(
-    'মাহবুব মাহি একজন অভিজ্ঞ প্রফেশনাল সফটওয়্যার ইঞ্জিনিয়ার, ট্রেইনার ও প্রযুক্তি বিশেষজ্ঞ, যার একাডেমিক ব্যাকগ্রাউন্ড ইউনিভার্সিটি অব রাজশাহী থেকে ইলেকট্রিক্যাল অ্যান্ড ইলেকট্রনিক ইঞ্জিনিয়ারিংয়ে।',
-    'Mahbub Mahi is an experienced professional Software Engineer, trainer, and technology specialist with an academic background in Electrical and Electronic Engineering from the University of Rajshahi.'
+    'ইঞ্জি. মাহবুব মাহি একজন অভিজ্ঞ প্রফেশনাল সফটওয়্যার ইঞ্জিনিয়ার, ট্রেইনার ও প্রযুক্তি বিশেষজ্ঞ, যার একাডেমিক ব্যাকগ্রাউন্ড ইউনিভার্সিটি অব রাজশাহী থেকে ইলেকট্রিক্যাল অ্যান্ড ইলেকট্রনিক ইঞ্জিনিয়ারিংয়ে।',
+    'Eng. Mahbub Mahi is an experienced professional Software Engineer, trainer, and technology specialist with an academic background in Electrical and Electronic Engineering from the University of Rajshahi.'
   ),
   portraitNote: L('প্রফেশনাল পোর্ট্রেট শীঘ্রই যুক্ত হবে', 'Professional portrait coming soon'),
   academicTitle: L('একাডেমিক ব্যাকগ্রাউন্ড', 'Academic background'),
@@ -257,7 +258,7 @@ export const CONTACT = {
   info: [
     { i: 'whatsapp', t: L('WhatsApp হটলাইন', 'WhatsApp hotline') },
     { i: 'building', t: L('ক্লাস: বর্তমানে অনলাইন (অফলাইন ও হাইব্রিড ভবিষ্যতে)', 'Classes: currently online (offline and hybrid later)') },
-    { i: 'user', t: L('ফাউন্ডার: মাহবুব মাহি', 'Founder: Mahbub Mahi') },
+    { i: 'user', t: L('ফাউন্ডার: ইঞ্জি. মাহবুব মাহি', 'Founder: Eng. Mahbub Mahi') },
     { i: 'globe', t: L('ওয়েবসাইট: skilldev.org', 'Website: skilldev.org') },
   ],
   addressTitle: L('অফিসের ঠিকানা', 'Office address'),

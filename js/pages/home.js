@@ -154,7 +154,7 @@ export function render() {
     <div class="container founder-intro">
       <div class="founder-intro__portrait reveal">
         <div class="portrait"><span>MM</span>
-          ${SITE.founderPhoto ? `<img src="${url(SITE.founderPhoto)}" alt="${esc(tr({ bn: 'মাহবুব মাহি', en: 'Mahbub Mahi' }))}" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</div>
+          ${SITE.founderPhoto ? `<img src="${url(SITE.founderPhoto)}" alt="${esc(tr({ bn: 'ইঞ্জি. মাহবুব মাহি', en: 'Eng. Mahbub Mahi' }))}" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</div>
       </div>
       <div class="founder-intro__copy reveal">
         <span class="eyebrow">${esc(tr(h.founder.eyebrow))}</span>
@@ -211,7 +211,7 @@ export const structuredData = () => [
     name: SITE.name,
     url: SITE.domain,
     logo: `${SITE.domain}/assets/logo/skilldev-logo.png`,
-    founder: { '@type': 'Person', name: SITE.founder },
+    founder: { '@type': 'Person', honorificPrefix: 'Eng.', name: SITE.founder },
     telephone: '+8801818120900',
     address: {
       '@type': 'PostalAddress',

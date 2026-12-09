@@ -24,7 +24,7 @@ Build a complete, production-quality static website that can be hosted on GitHub
 **Brand Name:** SkillDev Academy
 **Bangla Tagline:** Brain আপনার, বিকশিত করার দায়িত্ব আমাদের।
 **English Tagline:** Your Brain, Our Responsibility to Develop Your Potential.
-**Founder:** Mahbub Mahi
+**Founder:** Eng. Mahbub Mahi
 **Website Language:** Bangla by default, with English toggle.
 **Hosting:** GitHub Pages.
 **Future Domain:** skilldev.org
@@ -121,7 +121,7 @@ Every course has its own professional detail page: overview, what you will learn
 # 7. FOUNDER PROFILE — MAHBUB MAHI
 
 Elegant Founder & Lead Trainer page.
-Intro: "Mahbub Mahi is an experienced professional Software Engineer, trainer, and technology specialist with an academic background in Electrical and Electronic Engineering from the University of Rajshahi."
+Intro: "Eng. Mahbub Mahi is an experienced professional Software Engineer, trainer, and technology specialist with an academic background in Electrical and Electronic Engineering from the University of Rajshahi."
 
 Credentials exactly as supplied, nothing invented:
 - Talent Scholarship recipient in Class 5.

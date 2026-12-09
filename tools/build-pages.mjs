@@ -18,7 +18,7 @@ const NAME = 'SkillDev Academy';
 const PAGES = [
   { file: 'index.html', page: 'home', title: 'SkillDev Academy — দক্ষতা দিয়ে গড়ুন ভবিষ্যৎ', desc: 'অ্যাবাকাস, ফনিক্স, ভাষা, ভিসা প্রসেস, এয়ার টিকেটিং, প্রোগ্রামিং ও সফটওয়্যার ডেভেলপমেন্টের অনলাইন প্রশিক্ষণ। ফ্রি ইন্ট্রোডাক্টরি ক্লাসের সুযোগ।', priority: '1.0' },
   { file: 'pages/about.html', page: 'about', title: 'SkillDev Academy সম্পর্কে', desc: 'SkillDev Academy একটি স্কিল ট্রেনিং একাডেমি — আমাদের লক্ষ্য, শেখানোর পদ্ধতি ও কোর্সসমূহ সম্পর্কে জানুন।', priority: '0.7' },
-  { file: 'pages/founder.html', page: 'founder', title: 'ফাউন্ডার প্রোফাইল — মাহবুব মাহি', desc: 'মাহবুব মাহি — প্রফেশনাল সফটওয়্যার ইঞ্জিনিয়ার, ট্রেইনার ও SkillDev Academy-র ফাউন্ডার।', priority: '0.7' },
+  { file: 'pages/founder.html', page: 'founder', title: 'ফাউন্ডার প্রোফাইল — ইঞ্জি. মাহবুব মাহি', desc: 'ইঞ্জি. মাহবুব মাহি — প্রফেশনাল সফটওয়্যার ইঞ্জিনিয়ার, ট্রেইনার ও SkillDev Academy-র ফাউন্ডার।', priority: '0.7' },
   { file: 'pages/courses.html', page: 'courses', title: 'সব কোর্স', desc: 'অ্যাবাকাস, ফনিক্স, ভাষা, ভিসা প্রসেস, এয়ার টিকেটিং, স্কুল প্রোগ্রামিং ও সফটওয়্যার ডেভেলপমেন্ট — সব কোর্স।', priority: '0.9' },
   { file: 'pages/course.html', page: 'course', title: 'কোর্সের বিস্তারিত', desc: 'SkillDev Academy কোর্সের বিস্তারিত — কারিকুলাম, ফি, সময়কাল ও ভর্তির তথ্য।', priority: '0.8', noSitemap: true },
   { file: 'pages/abacus-simulator.html', page: 'abacus-simulator', title: 'অ্যাবাকাস সিমুলেটর', desc: 'বিনামূল্যে ইন্টারেক্টিভ সোরোবান অ্যাবাকাস সিমুলেটর: গাইডেড শেখা, সংখ্যা চেনা, যোগ-বিয়োগ অনুশীলন, র‍্যান্ডম প্রশ্ন ও স্কোর।', priority: '0.8', extraCss: ['css/abacus.css'] },

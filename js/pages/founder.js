@@ -7,7 +7,7 @@ import { FOUNDER, BADGES } from '../data/content.js';
 import { pageHero, sectionHead } from '../components/sections.js';
 
 export const meta = () => ({
-  title: { bn: 'ফাউন্ডার প্রোফাইল — মাহবুব মাহি', en: 'Founder Profile — Mahbub Mahi' },
+  title: { bn: 'ফাউন্ডার প্রোফাইল — ইঞ্জি. মাহবুব মাহি', en: 'Founder Profile — Eng. Mahbub Mahi' },
   description: FOUNDER.intro,
 });
 
