@@ -173,7 +173,10 @@ function announceBar() {
       <a href="${document.body.dataset.root ?? ''}pages/free-class.html">${t('announce_cta')} ${icon('arrow-right', 14)}</a>
       <span class="announce__hotline">${icon('phone', 16)} ${t('hotline')}:
         <a href="tel:+${SITE.whatsappNumber}" dir="ltr">${SITE.whatsappDisplay}</a>
-        <a class="announce__wa" href="${waLink()}" target="_blank" rel="noopener noreferrer">${icon('whatsapp', 16)} (${t('whatsapp_available')})</a></span></div>`;
+        <a class="announce__wa" href="${waLink()}" target="_blank" rel="noopener noreferrer">${icon('whatsapp', 16)} (${t('whatsapp_available')})</a></span>
+      <span class="announce__social">
+        <a href="${SITE.facebookGroup}" target="_blank" rel="noopener noreferrer">${icon('users', 16)}<span class="lbl-long">${t('join_forum')}</span><span class="lbl-short">${t('join_forum_short')}</span></a>
+        <a href="${SITE.facebookPage}" target="_blank" rel="noopener noreferrer">${icon('facebook', 16)}${t('follow_page')}</a></span></div>`;
   };
   draw();
   window.addEventListener('langchange', draw);

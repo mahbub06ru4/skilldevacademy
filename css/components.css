@@ -244,7 +244,54 @@ html[lang='bn'] .eyebrow {
 .announce__hotline .announce__wa svg {
   color: currentColor;
 }
+/* Facebook group + page links */
+.announce__row .announce__social {
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-inline-start: 14px;
+  border-inline-start: 1px solid rgba(255, 255, 255, 0.25);
+}
+.announce__social a {
+  color: #fff;
+  font-weight: 600;
+}
+.announce__social a:hover,
+.announce__social a:focus-visible {
+  color: var(--orange);
+}
+.announce__social .lbl-short {
+  display: none;
+}
+.mobile-nav__social {
+  display: grid;
+  gap: 4px;
+  margin: 12px 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border, #e5e7eb);
+}
+.mobile-nav__social strong {
+  font-size: 0.8rem;
+  color: var(--muted, #667085);
+}
+.mobile-nav__social a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 4px;
+  font-weight: 600;
+}
 @media (max-width: 760px) {
+  .announce__row .announce__social {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+  .announce__social .lbl-long {
+    display: none;
+  }
+  .announce__social .lbl-short {
+    display: inline;
+  }
   .announce__row .announce__hotline {
     padding-inline-start: 0;
     border-inline-start: 0;

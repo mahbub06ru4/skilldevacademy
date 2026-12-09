@@ -1,4 +1,4 @@
-import { url } from '../config.js';
+import { url, SITE } from '../config.js';
 import { esc } from '../core/dom.js';
 import { icon } from '../core/icons.js';
 import { t, tr, getLang, setLang } from '../core/i18n.js';
@@ -69,6 +69,11 @@ function mobileNavHtml() {
         <li><a href="${routes.founder}"${current('founder')}>${icon('users', 18, 'nav-ico')}${esc(t('nav_trainers'))}</a></li>
         <li><a href="${routes.contact}"${current('contact')}>${icon('phone', 18, 'nav-ico')}${esc(t('nav_contact'))}</a></li>
       </ul>
+      <div class="mobile-nav__social">
+        <strong>${esc(t('community'))}</strong>
+        <a href="${SITE.facebookGroup}" target="_blank" rel="noopener noreferrer">${icon('users', 18, 'nav-ico')}${esc(t('join_forum'))}</a>
+        <a href="${SITE.facebookPage}" target="_blank" rel="noopener noreferrer">${icon('facebook', 18, 'nav-ico')}${esc(t('follow_page'))}</a>
+      </div>
       <a class="btn btn--primary btn--block" href="${routes.courses}">${esc(t('enroll_now'))}</a>
     </div>
   </div>`;

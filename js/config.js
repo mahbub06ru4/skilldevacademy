@@ -16,6 +16,8 @@ export const SITE = {
   bkashQr: 'assets/payment/bkash-qr.png',
 
   currency: '৳',
+  facebookGroup: 'https://web.facebook.com/groups/skilldevtrainingandforum',
+  facebookPage: 'https://web.facebook.com/skilldevacademybd',
 
   /**
    * Course delivery modes. Everything is built for Online / Offline / Hybrid from day one,
