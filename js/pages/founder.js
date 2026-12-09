@@ -22,8 +22,7 @@ export function render() {
   <section class="section section--flush"><div class="container founder">
     <div class="founder__side reveal">
       <div class="portrait portrait--lg"><span>MM</span>
-        ${SITE.founderPhoto ? `<img src="${url(SITE.founderPhoto)}" alt="${esc(tr(f.name))}" decoding="async" onerror="this.remove()">` : ''}</div>
-      <p class="portrait__note">${icon('info', 14)} ${esc(tr(f.portraitNote))}</p>
+        <img src="${url(SITE.founderPhoto || 'assets/images/founder/avatar.svg')}" alt="${esc(tr(f.name))}" width="400" height="500" decoding="async" onerror="this.remove()"></div>
       <h2 class="founder__name">${esc(tr(f.name))}</h2>
       <p class="founder__role">${esc(tr(f.role))}</p>
       <a class="btn btn--primary btn--block" href="${contactUrl()}">${esc(tr(f.cta))}</a>
