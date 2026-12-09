@@ -332,7 +332,7 @@ html[lang='bn'] .eyebrow {
 .nav-btn svg {
   transition: transform 0.25s var(--ease);
 }
-.mega-open .nav-btn svg {
+.mega-open .nav-btn svg:not(.nav-ico) {
   transform: rotate(180deg);
 }
 .header__actions {
@@ -610,10 +610,46 @@ html[lang='bn'] .eyebrow {
 .mobile-nav [aria-current='page'] {
   color: var(--blue);
 }
+.primary-nav a,
+.nav-btn {
+  white-space: nowrap;
+}
+.header__enroll {
+  white-space: nowrap;
+}
+.nav-ico {
+  flex: none;
+  opacity: 0.85;
+}
+.primary-nav a,
+.nav-btn {
+  gap: 7px;
+}
+.mobile-nav ul li > a {
+  justify-content: flex-start;
+  gap: 10px;
+}
+.nav-lbl {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.primary-nav [aria-current='page'] .nav-ico {
+  opacity: 1;
+}
+@media (max-width: 1199px) {
+  .primary-nav .nav-ico {
+    display: none;
+  }
+  .primary-nav a,
+  .nav-btn {
+    gap: 4px;
+  }
+}
 .acc__btn svg {
   transition: transform 0.25s var(--ease);
 }
-.acc.is-open > .acc__btn svg {
+.acc.is-open > .acc__btn svg:not(.nav-ico) {
   transform: rotate(180deg);
 }
 .acc__panel {

@@ -45,10 +45,10 @@ function mobileNavHtml() {
   <div class="mobile-nav" id="mobile-nav" aria-label="${esc(t('menu'))}">
     <div class="mobile-nav__inner">
       <ul>
-        <li><a href="${routes.home}"${current('home')}>${esc(t('nav_home'))}</a></li>
-        <li><a href="${routes.about}"${current('about')}>${esc(t('nav_about'))}</a></li>
+        <li><a href="${routes.home}"${current('home')}>${icon('home', 18, 'nav-ico')}${esc(t('nav_home'))}</a></li>
+        <li><a href="${routes.about}"${current('about')}>${icon('info', 18, 'nav-ico')}${esc(t('nav_about'))}</a></li>
         <li class="acc">
-          <button type="button" class="acc__btn" aria-expanded="false" aria-controls="m-courses">${esc(t('nav_courses'))}${icon('chevron-down', 18)}</button>
+          <button type="button" class="acc__btn" aria-expanded="false" aria-controls="m-courses"><span class="nav-lbl">${icon('cap', 18, 'nav-ico')}${esc(t('nav_courses'))}</span>${icon('chevron-down', 18)}</button>
           <div class="acc__panel" id="m-courses"><div>
             ${CATEGORIES.map(
               (c) => `
@@ -65,9 +65,9 @@ function mobileNavHtml() {
             <a class="mobile-nav__all" href="${routes.courses}">${esc(t('all_courses_link'))} ${icon('arrow-right', 16)}</a>
           </div></div>
         </li>
-        <li><a href="${routes.free}"${current('free-class')}>${esc(t('nav_free'))}</a></li>
-        <li><a href="${routes.founder}"${current('founder')}>${esc(t('nav_trainers'))}</a></li>
-        <li><a href="${routes.contact}"${current('contact')}>${esc(t('nav_contact'))}</a></li>
+        <li><a href="${routes.free}"${current('free-class')}>${icon('sparkles', 18, 'nav-ico')}${esc(t('nav_free'))}</a></li>
+        <li><a href="${routes.founder}"${current('founder')}>${icon('users', 18, 'nav-ico')}${esc(t('nav_trainers'))}</a></li>
+        <li><a href="${routes.contact}"${current('contact')}>${icon('phone', 18, 'nav-ico')}${esc(t('nav_contact'))}</a></li>
       </ul>
       <a class="btn btn--primary btn--block" href="${routes.courses}">${esc(t('enroll_now'))}</a>
     </div>
@@ -87,15 +87,15 @@ export function renderHeader() {
 
       <nav class="primary-nav" aria-label="${esc(t('main_nav'))}">
         <ul>
-          <li><a href="${routes.home}"${current('home')}>${esc(t('nav_home'))}</a></li>
-          <li><a href="${routes.about}"${current('about')}>${esc(t('nav_about'))}</a></li>
+          <li><a href="${routes.home}"${current('home')}>${icon('home', 18, 'nav-ico')}${esc(t('nav_home'))}</a></li>
+          <li><a href="${routes.about}"${current('about')}>${icon('info', 18, 'nav-ico')}${esc(t('nav_about'))}</a></li>
           <li class="has-mega">
             <button type="button" class="nav-btn" aria-expanded="false" aria-controls="mega-courses" aria-haspopup="true"${current('courses', 'course')}>
-              ${esc(t('nav_courses'))}${icon('chevron-down', 16)}</button>
+              ${icon('cap', 18, 'nav-ico')}${esc(t('nav_courses'))}${icon('chevron-down', 16)}</button>
           </li>
-          <li><a href="${routes.free}"${current('free-class')}>${esc(t('nav_free'))}</a></li>
-          <li><a href="${routes.founder}"${current('founder')}>${esc(t('nav_trainers'))}</a></li>
-          <li><a href="${routes.contact}"${current('contact')}>${esc(t('nav_contact'))}</a></li>
+          <li><a href="${routes.free}"${current('free-class')}>${icon('sparkles', 18, 'nav-ico')}${esc(t('nav_free'))}</a></li>
+          <li><a href="${routes.founder}"${current('founder')}>${icon('users', 18, 'nav-ico')}${esc(t('nav_trainers'))}</a></li>
+          <li><a href="${routes.contact}"${current('contact')}>${icon('phone', 18, 'nav-ico')}${esc(t('nav_contact'))}</a></li>
         </ul>
       </nav>
 
