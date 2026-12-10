@@ -29,7 +29,7 @@ function heroArt() {
     <div class="hero-art__screen">
       <div class="screen__bar"><i></i><i></i><i></i><span>${esc(tr(h.live))}</span></div>
       <div class="screen__body">
-        <img src="${url('assets/logo/skilldev-mark.png')}" alt="" width="120" height="105" decoding="async">
+        <img src="${url('assets/logo/icon-192.png')}" alt="" width="120" height="120" decoding="async">
         <div class="screen__lines"><b></b><b></b><b></b></div>
         <div class="screen__progress"><span>${esc(tr(h.lesson))}</span><div><i></i></div></div>
       </div>

@@ -86,7 +86,7 @@ export function renderHeader() {
   <header class="site-header" id="site-header-bar">
     <div class="container header__row">
       <a class="brand" href="${routes.home}" aria-label="SkillDev Academy — ${esc(t('nav_home'))}">
-        <img src="${url('assets/logo/skilldev-logo-horizontal.png')}" alt="SkillDev Academy" width="136" height="43" decoding="async" fetchpriority="high">
+        <img src="${url('assets/logo/icon-192.png')}" alt="SkillDev Academy" width="52" height="52" decoding="async" fetchpriority="high">
       </a>
 
       <nav class="primary-nav" aria-label="${esc(t('main_nav'))}">

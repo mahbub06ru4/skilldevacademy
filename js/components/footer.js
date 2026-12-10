@@ -21,7 +21,7 @@ export function renderFooter() {
     <div class="container footer__grid">
       <div class="footer__brand">
         <a href="${routes.home}" class="brand" aria-label="SkillDev Academy">
-          <img src="${url('assets/logo/skilldev-logo.png')}" alt="SkillDev Academy" width="220" height="93" loading="lazy" decoding="async"></a>
+          <img src="${url('assets/logo/skilldev-logo.png')}" alt="SkillDev Academy" width="150" height="150" loading="lazy" decoding="async"></a>
         <p>${esc(t('footer_about'))}</p>
         <p class="footer__tagline">${esc(t('footer_tagline'))}</p>
         <ul class="social" aria-label="${esc(t('follow_us'))}">

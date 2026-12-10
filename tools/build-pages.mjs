@@ -64,8 +64,8 @@ ${canonical ? `<meta property="og:url" content="${canonical}">\n` : ''}<meta pro
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(p.desc)}">
 <meta name="twitter:image" content="${DOMAIN}/assets/logo/og-image.jpg">
-<link rel="icon" href="${r}assets/logo/favicon.ico?v=2" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="${r}assets/logo/icon-32.png?v=2">
+<link rel="icon" href="${r}assets/logo/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="${r}assets/logo/icon-32.png?v=3">
 <link rel="apple-touch-icon" href="${r}assets/logo/icon-180.png">
 <link rel="manifest" href="${r}manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -126,8 +126,8 @@ write(
       background_color: '#ffffff',
       theme_color: '#155EEF',
       icons: [
-        { src: 'assets/logo/icon-192.png?v=2', sizes: '192x192', type: 'image/png' },
-        { src: 'assets/logo/icon-512.png?v=2', sizes: '512x512', type: 'image/png' },
+        { src: 'assets/logo/icon-192.png?v=3', sizes: '192x192', type: 'image/png' },
+        { src: 'assets/logo/icon-512.png?v=3', sizes: '512x512', type: 'image/png' },
       ],
     },
     null,
